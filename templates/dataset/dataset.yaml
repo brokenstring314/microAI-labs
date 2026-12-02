@@ -1,0 +1,22 @@
+schema_version: 1
+id: D###
+name: ""
+version: ""
+kind: synthetic
+domains: []
+modalities: []
+source_url: ""
+license: ""
+generator:
+  code_path: ""
+  version: ""
+  seeds: []
+splits:
+  train: ""
+  validation: ""
+  test: ""
+  ood: ""
+preprocessing: ""
+known_leakage_risks: ""
+sha256: ""
+notes: ""
