@@ -83,3 +83,7 @@ D005 MicroProofGen v0.2 generated and checked 605 local states and 48 rollout ce
 ## E007 native pilot handoff
 
 R012–R014 completed seed-42 A/B/C runs; R015 interrupted after 16 epochs. C 78/100 D005 single-step and 8/24 complete proofs; old length extrapolation 0/64. Read E007 report and run summaries. Full checkpoint/source archive is local conversation attachment, not yet committed. No multi-seed or compute-matched claim; next use fresh confirmation split and distinguish all-legal classification from designated paths.
+
+## R016 handoff
+
+Arm C reached epoch 32, 832 updates. Exact epoch-16 replay; 88/100 public local test, 14/24 proof test, 14/64 old flat test. Complete resumable state is in conversation archive peano_v2_epoch32.zip, SHA256 recorded in R016. Do not reset optimizer for future continuation. No claim of grokking. See E007 report.

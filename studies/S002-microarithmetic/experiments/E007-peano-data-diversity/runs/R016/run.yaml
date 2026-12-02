@@ -1,0 +1,17 @@
+schema_version: 1
+id: R016
+experiment_id: E007
+study_id: S002
+status: completed
+parent_run: R015
+base_commit: fec9aa88a859fb5092914ce89f594e12a4e25727
+seed: 42
+arm: C
+trainable_parameters: 9937
+completed_epochs: 32
+completed_optimizer_updates: 832
+checkpoint_sha256: 70bd608b43baaa8b74944d0ef4b6a769f4fbc3a68e2ea9e172fb3c1f15358936
+resume_sha256: 92873d7541eb1b956eb72b2fd8fa3680436205263c167284591c4e1347160844
+archive_sha256: 0530dd3c03222ff69d4c549c68825e886600472c85b499248c170b16c3a02bce
+artifact_location: conversation archive peano_v2_epoch32.zip; not committed
+notes: "Exact first 16 epoch replay; optimizer and RNG restored after interruption; one seed public diagnostic."
