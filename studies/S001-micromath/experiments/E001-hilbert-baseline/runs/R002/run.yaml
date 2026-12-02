@@ -17,7 +17,7 @@ resources:
   frozen_parameters: 0
   total_parameters: 0
   steps: 500
-  wall_time_seconds: 0.00512618199949203
+  wall_time_seconds: 0.00512618199991266
 artifacts:
   metrics: metrics.json
   certificate: "Regenerate using the experiment README command."
