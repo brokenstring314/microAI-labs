@@ -59,3 +59,7 @@ R006 under S002/E003 preserves the exact R004 pilot source and checkpoint and ne
 ## E004 configurable runner
 
 Use E004/play.py for new work; see E004 README for configurable CPU threads, simulations, manual/API play, local checkpointing and limitations. R005 stays immutable; the runner is exploratory and not officially validated. Local mock API tests and a real-weight CPU smoke test passed; no paid API run. Archive new research snapshots per lab standards.
+
+## R007 frozen dynamics handoff
+
+R007 records numerical fixed points and local Jacobian spectra for R004 and three V3 seeds, plus native FP32 propagation and a 101-point state-space slice. PeanoPolicy sampled states converge to a single local root per tested input. V3 seed 43 preserves both carry states for all 48 sampled 100,000-step trajectories; seeds 42/44 show input-dependent memory loss. Seed 43 input 11 remains unresolved. Root solver assignments are not proven basin memberships. All original V3 source, logs and checkpoints are now also archived as the verified original ZIP in M001. Read R007 report and raw metrics before further claims. Next distinguish global switched-system invariance from fixed-input local stability; use finite perturbations, reachable-state transitions and periodic input maps. No retraining or changes to R004/R006/R007.

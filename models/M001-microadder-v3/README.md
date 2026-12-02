@@ -10,7 +10,7 @@ The original archive is named `micro_adder_977_v3.zip` (37,587 bytes), SHA-256:
 
 `9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a`
 
-It contains the three V3 checkpoints (`v3_seed42.pt`, `v3_seed43.pt`, `v3_seed44.pt`), source scripts, training logs and evaluation records. The raw ZIP is attached to the conversation where this baseline was recovered; it is **not** committed as a binary file in this repository. The repository stores the model card, provenance and evaluation summary.
+It contains the three V3 checkpoints (`v3_seed42.pt`, `v3_seed43.pt`, `v3_seed44.pt`), source scripts, training logs and evaluation records. The verified original ZIP is now committed as [micro_adder_977_v3.zip](micro_adder_977_v3.zip).
 
 After saving the attached archive locally, verify it with:
 
@@ -39,4 +39,6 @@ Carry-state probes were post-hoc analyses, not training objectives. Probe scores
 
 ## Verified weight bundle (2026-12-02)
 
-The exact three V3 seed state dicts are now stored in [micro_adder_v3_seeds.safetensors](micro_adder_v3_seeds.safetensors), 13,228 bytes. SHA-256: `35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5`. Git blob SHA-1: `beab1c6fafd7011fba3fe2ec70cb7fb4caf1dd07`. The Git blob hash matches the verified local bundle exactly. This is the native binary bundle, not a split text export. The original ZIP remains external.
+The exact three V3 seed state dicts are now stored in [micro_adder_v3_seeds.safetensors](micro_adder_v3_seeds.safetensors), 13,228 bytes. SHA-256: `35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5`. Git blob SHA-1: `beab1c6fafd7011fba3fe2ec70cb7fb4caf1dd07`. The Git blob hash matches the verified local bundle exactly. This is the native binary bundle, not a split text export. The original ZIP is also preserved unchanged in this directory.
+
+R007 archived the exact original ZIP, Git blob SHA-1 `0e3cf71d33950c26a0519d1136a4ae249039dfaf`. The ZIP contains all original training and evaluation artifacts.

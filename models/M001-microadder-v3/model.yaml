@@ -36,7 +36,8 @@ artifacts:
   original_archive: micro_adder_977_v3.zip
   archive_bytes: 37587
   archive_sha256: "9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a"
-  storage: conversation_attachment_not_committed_to_repository
+  storage: repository_binary_archive
+  original_archive_git_blob: 0e3cf71d33950c26a0519d1136a4ae249039dfaf
   checkpoint_files: [v3_seed42.pt, v3_seed43.pt, v3_seed44.pt]
   verified_v3_bundle: micro_adder_v3_seeds.safetensors
   bundle_sha256: "35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5"

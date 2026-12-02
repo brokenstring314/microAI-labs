@@ -1,0 +1,66 @@
+schema_version: 1
+id: R007
+study_id: S002
+experiment_id: E003
+status: exploratory
+parent_run: R006
+model_ids: [M001, M002]
+date_utc: "2026-12-02"
+source:
+  repository_base_commit: 02f94f95079711505330180e468fd1d7d3bccbde
+  execution_checkout: standalone_local_artifacts
+  dirty_tree: null
+  scripts:
+    - path: R007_dynamics/experiment.py
+      sha256: db3c7ef3669270ce44bdf023291290d6ca40dc08e1a20d3493cdc1645e09aed7
+    - path: R007_dynamics/long_test.py
+      sha256: 6edc7e06afb97f654f9341f3110b1101cf086ca37083dd69bc13880b526890f4
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [arithmetic, representation_learning]
+  capabilities: [memory, reasoning, generalization]
+  modalities: [symbolic, numeric]
+  architectures: [gru]
+  training_methods: [not_applicable]
+  scale: [lt_1k, 1k_10k]
+model:
+  m002_parameters_frozen: 9937
+  m001_parameters_frozen_per_seed: 977
+  m001_seeds: [42, 43, 44]
+  trainable_parameters_during_analysis: 0
+  optimizer_updates: 0
+  parent_checkpoint_sha256: f47aa008f2db9c4ec610ab195623cc8ef752d7346cbe523dbe6fe240c085f3e8
+  v3_archive_sha256: 9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a
+  hashes_unchanged: true
+config:
+  rng_seeds: [42, 43]
+  peano_starts_per_input: 128
+  adder_starts_per_input: 192
+  fixed_input_iterations: 2048
+  root_residual_threshold: 1.0e-8
+  root_cluster_radius: 1.0e-5
+  long_propagation_states_per_seed: 16
+  propagation_steps: 100000
+  propagation_patterns: [01, 10, alternating]
+  line_slice_points: 101
+  line_slice_iterations: 4096
+environment:
+  device: cpu
+  threads: 1
+  python: "3.13.5"
+  torch: "2.10.0+cpu"
+  numpy: "2.3.5"
+  scipy: "1.17.0"
+  precision: "FP64 analysis; native FP32 propagation"
+resources:
+  successful_wall_time_seconds: [14.760885017999954, 19.064731147999737]
+  checked_output_bits: 14400000
+  peak_memory: not_measured
+  flops: not_measured
+  initial_serialization_failure: true
+artifacts:
+  summary: R007_dynamics/summary.json
+  report: R007_dynamics/README.md
+  raw_results: R007_dynamics/raw-results.zip
+  raw_results_git_blob: a260e3859fedfcf3b94b343d0cff461269075491
+  original_v3_zip_git_blob: 0e3cf71d33950c26a0519d1136a4ae249039dfaf
