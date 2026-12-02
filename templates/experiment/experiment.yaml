@@ -1,0 +1,43 @@
+schema_version: 1
+id: E###
+study_id: S###
+title: "Short, falsifiable experiment title"
+status: planned
+research:
+  question: ""
+  hypothesis: ""
+  rationale: ""
+classification:
+  domains: []
+  tasks: []
+  capabilities: []
+  modalities: []
+  architectures: []
+  training_methods: []
+model:
+  model_ids: []
+  trainable_parameters_max: 0
+  frozen_parameters: 0
+  external_learned_components: []
+data:
+  dataset_ids: []
+  generation_or_preprocessing: ""
+  split_policy: ""
+evaluation:
+  benchmark_ids: []
+  primary_metrics: []
+  secondary_metrics: []
+  leakage_controls: ""
+resources:
+  device: ""
+  precision: ""
+  max_wall_time_seconds: 0
+  max_memory_mb: 0
+  max_environment_steps: 0
+  max_tokens: 0
+  other_budget: ""
+method:
+  baseline_ids: []
+  controls: []
+  procedure: ""
+notes: ""
