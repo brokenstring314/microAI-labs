@@ -1,0 +1,24 @@
+{
+  "steps": 500,
+  "ax_steps": 361,
+  "mp_steps": 139,
+  "unique_proof_records": 445,
+  "unique_mp_derived_conclusions": 84,
+  "duplicates": 55,
+  "mp_candidates": 139,
+  "mp_index_checks": 527,
+  "choice_entries": 917806,
+  "policy_scores": 666148,
+  "wall_time_seconds": 0.3091302380007619,
+  "public_smoke_targets_hit": 3,
+  "public_smoke_targets_total": 7,
+  "target_proofs": {
+    "identity_p": 11,
+    "identity_q": 11,
+    "double_neg_intro": null,
+    "double_neg_elim": null,
+    "explosion": 9,
+    "contraposition": null,
+    "swap": null
+  }
+}
