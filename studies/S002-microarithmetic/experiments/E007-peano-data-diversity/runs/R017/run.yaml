@@ -1,0 +1,17 @@
+schema_version: 1
+id: R017
+experiment_id: E007
+study_id: S002
+status: completed
+parent_run: R016
+base_commit: 7e4ef89f97499c16ff3e582deda56bba9f7bb64b
+seed: 42
+arm: C
+trainable_parameters: 9937
+completed_epochs: 64
+completed_optimizer_updates: 1664
+checkpoint_sha256: e41ce0350ece673ba111043a047338b3e44070dc89bbeb100a48604ae5ee19b7
+resume_sha256: cc680103155428d7f539e03e6a7839a5c7ab358300956fe18885962cf13b2b04
+archive_sha256: 7f90d99064a876187b5a42b8dfab0b1ca66348ce74f63cb8520620b829da0df7
+artifact_location: conversation archive peano_v2_epoch64.zip; not committed
+notes: "Native exact continuation; D005 improves, B002 length transfer regresses. One seed public diagnostic."

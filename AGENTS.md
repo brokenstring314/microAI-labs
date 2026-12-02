@@ -87,3 +87,7 @@ R012–R014 completed seed-42 A/B/C runs; R015 interrupted after 16 epochs. C 78
 ## R016 handoff
 
 Arm C reached epoch 32, 832 updates. Exact epoch-16 replay; 88/100 public local test, 14/24 proof test, 14/64 old flat test. Complete resumable state is in conversation archive peano_v2_epoch32.zip, SHA256 recorded in R016. Do not reset optimizer for future continuation. No claim of grokking. See E007 report.
+
+## R017 handoff
+
+C continued to epoch 64 with exact optimizer/RNG restoration. D005 local 94/100 and rollout test 18/24; old flat test regressed 14/64 to 0/64. Preserve epoch32 and epoch64; compare intermediate checkpoints and error dynamics before attributing to grokking. Full resume in peano_v2_epoch64.zip, hashes in R017. No parameter/data/optimizer changes.
