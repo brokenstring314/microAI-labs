@@ -1,0 +1,24 @@
+schema_version: 1
+id: M###
+name: ""
+family: ""
+version: ""
+architecture: []
+parameter_count:
+  trainable: 0
+  frozen: 0
+  total: 0
+  active: 0
+modalities: []
+input_interface: ""
+output_interface: ""
+tokenizer_or_encoder: ""
+initialization: ""
+training_method: []
+source:
+  repository: ""
+  commit: ""
+artifacts:
+  checkpoint: ""
+  sha256: ""
+notes: ""
