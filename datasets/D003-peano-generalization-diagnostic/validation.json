@@ -1,0 +1,19 @@
+{
+  "cases": 346,
+  "panels": {
+    "operand_factorial": 64,
+    "alpha_matched": 48,
+    "depth_matched": 96,
+    "rule_matched": 30,
+    "branch_matched_open": 36,
+    "nested_ground": 72
+  },
+  "local_cases": 162,
+  "rollout_cases": 184,
+  "symbolic_verified_rollout_cases": 184,
+  "symbolic_verified_steps": 2384,
+  "local_labels_checked": 162,
+  "term_seen_in_R004_train": 89,
+  "matched_groups": 125,
+  "status": "pass"
+}

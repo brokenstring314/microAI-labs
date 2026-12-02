@@ -1,0 +1,21 @@
+schema_version: 1
+id: D003
+name: Peano Generalization Diagnostic v2
+version: "2.0.0"
+kind: synthetic
+domains: [mathematics]
+modalities: [symbolic]
+license: MIT
+generator:
+  code_path: datasets/D003-peano-generalization-diagnostic/generate.mjs
+  version: "2.0.0"
+  seeds: []
+splits:
+  train: none
+  validation: none
+  test: public controlled diagnostic panels; seen terms flagged
+  ood: operand_factorial, alpha_matched, depth_matched, rule_matched, branch_matched_open, nested_ground
+preprocessing: "Prefix AST and R004 token mapping documented in README"
+known_leakage_risks: "Post-hoc public diagnostics; calibration overlaps R004 training terms; overlap between panels is intentional"
+git_blob_sha1: bef986f7035134e8d640dba8a9805188731e8431
+notes: "Do not optimize on these cases; use a new sealed set for confirmation."

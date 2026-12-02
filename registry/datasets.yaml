@@ -10,3 +10,9 @@ datasets:
     name: "Peano addition recursive-rewrite teacher traces"
     path: datasets/D002-peano-addition-proof-traces/
     status: planned
+
+  - id: D003
+    slug: peano-generalization-diagnostic
+    name: "Controlled Peano Generalization Diagnostic v2"
+    path: datasets/D003-peano-generalization-diagnostic/
+    status: exploratory

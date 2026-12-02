@@ -10,3 +10,9 @@ benchmarks:
     name: "Peano addition proof-policy and certificate-replay benchmark"
     path: benchmarks/B002-peano-addition-proof-policy/
     status: planned
+
+  - id: B003
+    slug: peano-generalization-diagnostic
+    name: "Controlled Peano Generalization Diagnostic v2"
+    path: benchmarks/B003-peano-generalization-diagnostic/
+    status: exploratory

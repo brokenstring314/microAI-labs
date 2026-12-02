@@ -63,3 +63,7 @@ Use E004/play.py for new work; see E004 README for configurable CPU threads, sim
 ## R007 frozen dynamics handoff
 
 R007 records numerical fixed points and local Jacobian spectra for R004 and three V3 seeds, plus native FP32 propagation and a 101-point state-space slice. PeanoPolicy sampled states converge to a single local root per tested input. V3 seed 43 preserves both carry states for all 48 sampled 100,000-step trajectories; seeds 42/44 show input-dependent memory loss. Seed 43 input 11 remains unresolved. Root solver assignments are not proven basin memberships. All original V3 source, logs and checkpoints are now also archived as the verified original ZIP in M001. Read R007 report and raw metrics before further claims. Next distinguish global switched-system invariance from fixed-input local stability; use finite perturbations, reachable-state transitions and periodic input maps. No retraining or changes to R004/R006/R007.
+
+## E005 controlled diagnostic handoff
+
+D003/B003 created and symbolically validated (346 cases). Read the dataset and benchmark READMEs before any frozen evaluation. E005 is planned: implement R004 checkpoint adapter, no training, no legality masking, per-panel metrics. Treat seen-term cases as calibration and public data as exploratory; do not tune on it or overwrite old runs. The earlier no-training and no-archive statements above are superseded by R004/R006/R007 and M001 archival updates.

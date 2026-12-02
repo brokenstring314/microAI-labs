@@ -34,3 +34,7 @@ These are the recursive definition of addition over Peano terms. E003 does **not
 - Candidate actions are not filtered by legality before scoring.
 - Symbolic compute and teacher-trace generation are reported separately.
 - No training run is recorded until an actual execution produces a checkpoint and metrics.
+
+## Controlled diagnostic update
+
+[E005](experiments/E005-controlled-generalization/README.md) uses new D003/B003 to isolate operand size, depth, alpha renaming, rule choice and nested structure. Dataset generation and symbolic verification complete; frozen model evaluation pending. E003/R004 remains a failed generalization pilot; R006/R007 preserved.

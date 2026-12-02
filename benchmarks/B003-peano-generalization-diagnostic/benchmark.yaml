@@ -1,0 +1,18 @@
+schema_version: 1
+id: B003
+name: Peano Generalization Diagnostic v2
+version: "2.0.0"
+tasks: [arithmetic, formal_search]
+capabilities: [reasoning, systematic_generalization, compositional_reasoning]
+modalities: [symbolic]
+dataset_ids: [D003]
+splits:
+  public_smoke: operand_factorial seen_seen (calibration)
+  validation: none
+  test: public controlled panels
+  ood: per-cell structural and length contrasts
+metrics: [local_top1_legality, paired_both_correct, teacher_forced_legality, verified_completion, exact_sum, first_invalid_step, candidate_entries, wall_time]
+target_visibility: public
+scoring_script: "Frozen-model adapter pending; see README for protocol. Generator validates symbolic labels."
+leakage_controls: "No training on D003; never pool overlapping panels; retain B002"
+known_limitations: "Post-hoc public, no new rule semantics, no hidden test"

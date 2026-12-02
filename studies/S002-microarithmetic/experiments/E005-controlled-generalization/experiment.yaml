@@ -1,0 +1,37 @@
+schema_version: 1
+id: E005
+study_id: S002
+title: Controlled diagnostic of frozen PeanoPolicy generalization
+status: planned
+research:
+  question: "Which input factors explain R004 failure?"
+  hypothesis: "The effect of recursive depth, input size and alpha renaming differs under matched contrasts."
+  rationale: "B002 changes both operands and variable names simultaneously."
+classification:
+  domains: [mathematics]
+  tasks: [arithmetic, formal_search]
+  capabilities: [reasoning, systematic_generalization, compositional_reasoning]
+  modalities: [symbolic]
+  architectures: [gru, neuro_symbolic]
+  training_methods: [not_applicable]
+model:
+  model_ids: [M002, M001]
+  trainable_parameters_max: 0
+  frozen_parameters: 9937
+  external_learned_components: []
+data:
+  dataset_ids: [D003]
+  split_policy: "public evaluation only; per-panel overlaps flagged"
+evaluation:
+  benchmark_ids: [B003]
+  primary_metrics: [local_top1_legality, verified_completion]
+  secondary_metrics: [teacher_forced_legality, paired_both_correct, first_invalid_step]
+  leakage_controls: "Freeze R004; no tuning; public exploratory diagnostic"
+resources:
+  device: cpu
+  precision: float32
+  other_budget: "512 steps per rollout; all candidates per step; record actual cost"
+method:
+  controls: [symbolic, random, untrained, axiom_zero, M001_on_flat_pairs]
+  procedure: "Use exact R004 pilot checkpoint and scorer; implement adapter to D003 and B003 protocol. No retraining."
+notes: "Dataset generated and symbolically verified; no neural run yet. M001 frozen comparison has 977 parameters per seed; count separately."
