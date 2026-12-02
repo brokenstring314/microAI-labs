@@ -1,0 +1,27 @@
+schema_version: 1
+id: E008
+study_id: S002
+title: LocalRuleScorer fixed Peano rule applicability
+status: exploratory
+research:
+  question: Can generic local AST access support length-independent fixed-rule scoring?
+  hypothesis: A small shared MLP learns local applicability with the original set loss.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [arithmetic, formal_search]
+  capabilities: [systematic_generalization]
+  modalities: [symbolic]
+  architectures: [mlp]
+  training_methods: [supervised]
+model:
+  model_ids: [M004]
+  trainable_parameters_max: 593
+data:
+  dataset_ids: [D005]
+evaluation:
+  benchmark_ids: [B002]
+  primary_metrics: [local_top1_legality, verified_completion, local_score_dominance]
+resources:
+  device: cpu
+  other_budget: 832 updates and 572096 candidates per seed; no neural search or validity mask
+notes: "Separate local scorer, not PeanoPolicy V3. Public exploratory comparisons, fixed rule IDs."

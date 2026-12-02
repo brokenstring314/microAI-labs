@@ -39,3 +39,10 @@ experiments:
     title: "PeanoPolicy data diversity and supervision"
     path: studies/S002-microarithmetic/experiments/E007-peano-data-diversity/
     status: exploratory
+
+  - id: E008
+    study_id: S002
+    slug: local-rule-scorer
+    title: "LocalRuleScorer fixed Peano rule applicability"
+    path: studies/S002-microarithmetic/experiments/E008-local-rule-scorer/
+    status: exploratory

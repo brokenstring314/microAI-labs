@@ -19,3 +19,10 @@ models:
     parameters_trainable: 0
     parameters_frozen: 24021352
     status: external_reference
+
+  - id: M004
+    slug: local-rule-scorer
+    name: "LocalRuleScorer"
+    path: models/M004-local-rule-scorer/
+    parameters_trainable: 593
+    status: exploratory

@@ -1,0 +1,19 @@
+schema_version: 1
+id: R020
+experiment_id: E008
+study_id: S002
+status: completed
+base_commit: c80a7c7ce04e4421e1a0a7b81011a00afa41bd02
+seed: 43
+model_id: M004
+trainable_parameters: 593
+epochs: 32
+optimizer_updates: 832
+candidate_entries: 572096
+wall_time_seconds: 6.54857585100001
+wall_time_scope: training and evaluation, excluding input preparation and final archive creation
+checkpoint_sha256: 8b64682acb1b86b11dd8eaf40ff501989a3d6ccf0d754b75853217f07f3c3f0c
+source_sha256: d326422d8391361b155b2a4fa54992a0e12e092d70b0bac6092664c804f31ae7
+archive_sha256: 72a9aad62f92328947436d07e376a567585f7fe32bb55f561f9c75726abe089a
+artifact_location: conversation archive local_rule_scorer_experiment.zip
+notes: "Completed seed run, public exploratory tests; see E008 report. No validity mask or axiom input."

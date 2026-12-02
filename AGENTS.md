@@ -95,3 +95,7 @@ C continued to epoch 64 with exact optimizer/RNG restoration. D005 local 94/100 
 ## R018 handoff
 
 Arm C continued exactly to 128 epochs. D005 proof test peaked at 20/24 in sampled 88–112 snapshots, then 9/24 at 128; old flat 13–20 test 0/64 at all eight new snapshots. No demonstrated grokking. Keep all checkpoints and complete resume in peano_v2_epoch128.zip, hashes in R018. Diagnose late optimization instability and length-specific failures before changing hyperparameters.
+
+## E008 LocalRuleScorer handoff
+
+User explicitly names local scorer separately, not PeanoPolicy V3. M004 593-param shared MLP trained with exact D005 and E007/C set loss; R019–R021 seeds42/43/44 all pass D005 and old OOD at epoch32. Finite 26-input dominance analysis establishes sufficient fixed-rule conditions (including seed44 despite overlapping global illegal/valid scores). This is not axiom reading or navigation. Full archive local_rule_scorer_experiment.zip contains source/weights/metrics, checksum in E008; archive not committed. Next matched GRU local-read control, then rule-ID randomization and deeper patterns. No change to V2/R018.

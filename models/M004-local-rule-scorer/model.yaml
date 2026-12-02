@@ -1,0 +1,33 @@
+id: M004
+slug: local-rule-scorer
+name: LocalRuleScorer
+status: exploratory
+family: feedforward_neural_network
+architecture:
+  type: shared_local_candidate_mlp
+  node_embedding: [4, 8]
+  rule_embedding: [2, 8]
+  input_dim: 32
+  hidden_dim: 16
+  activation: relu
+  output_dim: 1
+parameters:
+  node_embedding: 32
+  rule_embedding: 16
+  hidden: 528
+  head: 17
+  trainable: 593
+  frozen: 0
+  total: 593
+input:
+  representation: "node type, first child type, second child type, fixed rule ID"
+output:
+  representation: scalar_candidate_score
+training:
+  method: multi_positive_set_loss
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0
+  epochs: 32
+  group_batch_size: 16
+  seeds: [42, 43, 44]
