@@ -30,10 +30,10 @@ IDs are unique within type, permanent and never reused. Slugs may change; IDs do
 Initial vocabulary: `mathematics`, `computer_science`, `language`, `vision`, `audio`, `video`, `physics`, `cognition`, `general_ai`, `other`. Multiple domains are allowed.
 
 ### Task — what is the system asked to do?
-Examples: `classification`, `regression`, `generation`, `prediction`, `arithmetic`, `theorem_proving`, `program_synthesis`, `planning`, `control`, `retrieval`, `translation`, `representation_learning`, `world_modeling`.
+Examples: `classification`, `regression`, `generation`, `prediction`, `arithmetic`, `theorem_proving`, `program_synthesis`, `formal_search`, `planning`, `control`, `retrieval`, `translation`, `representation_learning`, `world_modeling`.
 
 ### Capability — what general ability is tested?
-Examples: `reasoning`, `compositionality`, `abstraction`, `generalization`, `systematic_generalization`, `memory`, `planning`, `learning_to_learn`, `transfer`, `continual_learning`, `self_correction`, `causal_modeling`, `perception`, `tool_use`.
+Examples: `reasoning`, `compositionality`, `compositional_reasoning`, `algorithmic_search`, `abstraction`, `generalization`, `systematic_generalization`, `memory`, `planning`, `learning_to_learn`, `transfer`, `continual_learning`, `self_correction`, `causal_modeling`, `perception`, `tool_use`.
 
 Capability tags describe hypotheses, not achieved properties.
 
