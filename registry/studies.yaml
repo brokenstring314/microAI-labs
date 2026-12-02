@@ -1,0 +1,7 @@
+schema_version: 1
+studies:
+  - id: S001
+    slug: micromath
+    title: "MicroMath — formal reasoning in tiny models"
+    path: studies/S001-micromath/
+    status: active
