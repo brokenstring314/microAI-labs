@@ -7,3 +7,18 @@ Audited all forward-reachable nonterminal ASTs from ground D003 and D005 rollout
 First generation attempt exceeded its retry limit with maxDepth=24 and goals 26/27, which cannot initiate inverse expansion from those numerals. Corrected maxDepth to 40 and added preflight guard. Failed attempt emitted no corpus; no neural training occurred. Successful generation performed 967 attempts and checked 967 certificates, 143909 inverse candidates; 3 rollout and 311 local rejects. Runtime 5.783 s in V8 isolate, hardware/memory unmeasured. CLI Node wrapper and native Python adapter still need independent execution. Original E003/R004 and D003 unchanged.
 
 Important compute confound: D005 train has 17878 candidates per full epoch versus R004 average 9990 per epoch (79920 over 8); matched 405 groups and 208 updates are not matched candidate/sequence compute. Report separate candidate-budget and update-budget comparisons; no inference of causality until runs are complete.
+
+## Seed-42 native PyTorch pilot (R012–R015)
+
+Reconstructed exact D005 JSONL blobs (local 27d8b97ca05360ffa3fa58bcef9117b5a09cb21b, rollout 5d6b5ffcdac88ca0e47db944a2d7c685a8880e06); native direct Peano kernel checked labels and replayed all 48 certificates. Reimplemented the exact R004 model and training procedure locally (same architecture, 9937 parameters, seed 42, CPU, PyTorch 2.10.0+cpu, Python 3.13.5, AdamW lr 0.001, batch 16, clip 1). A's historical completion counts reproduced exactly; loss agrees to about 1e-5, not bitwise-identical weights. All local scores are top-1 legality, not designated-teacher agreement.
+
+| Arm | Train legal | D005 validation | D005 test | D005 proof test | B002 old validation/test |
+|---|---:|---:|---:|---:|---:|
+| A flat/single | 403/405 | 62/100 | 64/100 | 0/24 | 12/16; 0/64 |
+| B diverse/single | 169/405 | 42/100 | 33/100 | 0/24 | 0/16; 0/64 |
+| C diverse/multi | 319/405 | 76/100 | 78/100 | 8/24 | 0/16; 0/64 |
+| C-long | 328/405 | 80/100 | not run | not run | not run |
+
+C uses negative log total probability of legal candidates (logsumexp(all)-logsumexp(legal)), no legality mask at inference. B and C match data and candidate budgets; A uses 79920 candidates/691200 unpadded recurrent tokens versus B/C 143024/1779056. Equal updates, not compute matched. B/C difference is an exploratory supervision effect at one seed. C has no obvious aggregate D005 train/test gap but fails numerical extrapolation. C-long stopped at 16 completed epochs of planned 24 due to tool timeout; last validation 80%, max 81%, no final test. The RIGHT designated subset remains weak (C 7/20 legal top-1); because multiple legal actions exist, designated cell scores do not demonstrate path-specific mastery. D005 is public and its rollout closures overlap D003, not a blind final test. D003 neural evaluation, further seeds, compute-matched runs and final independent confirmatory set remain pending. No DeepSeek calls.
+
+Full local archive peano_v2_pilot.zip (202650 bytes, SHA256 1dda8e6a583cceb3d3bb44057151ec49cb12c19b58699223d1cb8938bf964470) contains exact training source, packed/reconstructed datasets, checkpoints, complete-run detailed metrics and interrupted history. GitHub stores summarized metrics and checkpoint hashes only; binary archive has not been uploaded to GitHub. The archive was verified readable. Use its train.py with --arm A/B/C --seed 42 --epochs 8 in a fresh extracted directory (remove/move prior run output directories first). train_long.py uses separate output suffix. Curve entries in repository summaries are [epoch, mean batch loss rounded to 7 decimals, train legal count, validation legal count].

@@ -1,0 +1,15 @@
+schema_version: 1
+id: R015
+experiment_id: E007
+study_id: S002
+status: interrupted
+base_commit: a1dcb966d67d7b76d6530b1d0a73cf293094a93b
+seed: 42
+arm: C-long
+trainable_parameters: 9937
+completed_epochs: 16
+completed_optimizer_updates: 416
+checkpoint_sha256: 232ba3336789345c198a21628cc69200bc34de75d81afa72bfce358d36507e30
+artifact_location: conversation archive peano_v2_pilot.zip; not in GitHub
+archive_sha256: 1dda8e6a583cceb3d3bb44057151ec49cb12c19b58699223d1cb8938bf964470
+notes: exploratory native pilot, one seed, no external teacher; see report and summary.json

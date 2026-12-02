@@ -79,3 +79,7 @@ E006/R010 implements generic bounded first-order inverse generation and forward 
 ## E007 / R011 handoff
 
 D005 MicroProofGen v0.2 generated and checked 605 local states and 48 rollout certificates; all designated path/rule cells balanced. Read E007 DESIGN/report and run metadata. Do not train from D004 or D003. Run native adapter audit first, then train fresh 9937-param controls A/B/C. Match updates and separately compare candidate budgets. D005 is public, not a sealed confirmation test. Deferred LLM teacher route recorded in docs/microproofgen-roadmap.md; no DeepSeek/API calls for current addition experiment.
+
+## E007 native pilot handoff
+
+R012–R014 completed seed-42 A/B/C runs; R015 interrupted after 16 epochs. C 78/100 D005 single-step and 8/24 complete proofs; old length extrapolation 0/64. Read E007 report and run summaries. Full checkpoint/source archive is local conversation attachment, not yet committed. No multi-seed or compute-matched claim; next use fresh confirmation split and distinguish all-legal classification from designated paths.

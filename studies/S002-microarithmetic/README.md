@@ -46,3 +46,5 @@ These are the recursive definition of addition over Peano terms. E003 does **not
 ## Addition V2
 
 [E007](experiments/E007-peano-data-diversity/README.md) contains D005 balanced generator, training adapter and experimental plan. R011 is completed data preparation; model training pending. LLM distillation deferred until later capability studies.
+
+R012–R015: native seed-42 controlled pilot; see E007 report. Multi-positive supervision improves local legality and some proof completion, but numerical extrapolation remains failed.
