@@ -1,0 +1,32 @@
+id: M002
+slug: peano-policy-10k
+name: "PeanoPolicy-10K"
+status: planned
+family: recurrent_neural_network
+architecture:
+  type: shared_candidate_GRU_scorer
+  vocabulary_size: 24
+  embedding_dim: 16
+  gru_input_size: 16
+  gru_hidden_size: 48
+  output_head: "Linear(48, 1)"
+parameters:
+  embedding: 384
+  gru: 9504
+  output_head: 49
+  trainable: 9937
+  frozen: 0
+  total: 9937
+input:
+  representation: "serialized recursive definitions + current Peano term + candidate rewrite action"
+output:
+  representation: scalar_candidate_score
+training:
+  method: teacher_trace_behavior_cloning
+  loss: cross_entropy_over_candidate_actions
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0
+  epochs: 100
+  group_batch_size: 16
+  seed: 42

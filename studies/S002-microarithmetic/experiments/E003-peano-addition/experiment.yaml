@@ -1,0 +1,34 @@
+id: E003
+study_id: S002
+slug: peano-addition
+title: "Axiom-conditioned Peano addition by recursive rewriting"
+status: planned
+hypothesis: "A 9,937-parameter GRU policy can select recursive addition rewrites and generalize beyond training operand sizes."
+model_ids: [M001, M002]
+dataset_ids: [D002]
+benchmark_ids: [B002]
+formal_system:
+  signature: ["Zero", "Succ", "Add"]
+  recursive_definitions:
+    - "Add(x, Zero) -> x"
+    - "Add(x, Succ(y)) -> Succ(Add(x, y))"
+splits:
+  train: {operand_min: 0, operand_max: 8, all_ordered_pairs: true}
+  validation: {operand_min: 9, operand_max: 12, all_ordered_pairs: true}
+  test: {operand_min: 13, operand_max: 20, all_ordered_pairs: true}
+  ood: {operand_min: 21, operand_max: 64, ordered_pair_sample_count: 128, seed: 45}
+training:
+  seed: 42
+  epochs: 100
+  group_batch_size: 16
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0
+  gradient_clip_norm: 1.0
+  loss: cross_entropy_over_candidate_actions
+resources:
+  device: cpu
+  threads: 1
+  wall_time_budget_seconds: 300
+  memory_budget_mb: 1024
+runs_path: runs/

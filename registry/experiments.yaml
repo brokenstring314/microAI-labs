@@ -6,3 +6,9 @@ experiments:
     title: "Bounded propositional Hilbert-system baseline"
     path: studies/S001-micromath/experiments/E001-hilbert-baseline/
     status: completed
+  - id: E003
+    study_id: S002
+    slug: peano-addition
+    title: "Axiom-conditioned Peano addition by recursive rewriting"
+    path: studies/S002-microarithmetic/experiments/E003-peano-addition/
+    status: planned

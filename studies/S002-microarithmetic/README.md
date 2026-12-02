@@ -1,0 +1,36 @@
+# S002 — MicroArithmetic
+
+**Question:** Can a very small neural network learn to select and compose formal arithmetic rewrite steps when the recursive definitions are explicitly provided?
+
+This study connects two complementary approaches:
+
+- **M001 MicroAdder V3 (977 parameters):** direct binary addition from answer-bit supervision.
+- **M002 PeanoPolicy-10K (9,937 parameters):** a planned GRU policy that scores candidate rewrite actions over Peano terms.
+
+The central comparison is not simply whether both produce correct sums. Their input representations and interfaces differ. We will compare arithmetic generalization on shared operand pairs, then investigate whether their recurrent states encode analogous task-relevant variables.
+
+## Formal scope
+
+Natural-number terms use the signature:
+
+`N ::= 0 | S(N) | Add(N,N)`
+
+Addition is introduced by the recursive defining equations:
+
+`Add(x, 0) -> x`
+
+`Add(x, S(y)) -> S(Add(x, y))`
+
+These are the recursive definition of addition over Peano terms. E003 does **not** claim that the addition equations are derived from the Peano axioms alone, nor does it yet train a model to discover induction. It tests whether a small neural policy can apply the supplied definitions compositionally.
+
+## Experiments
+
+- [E003 — Peano addition by recursive rewriting](experiments/E003-peano-addition/README.md)
+
+## Principles
+
+- Every accepted proof step is replayed by a trusted rewrite kernel.
+- The kernel, teacher trace generator and neural policy are separate components.
+- Candidate actions are not filtered by legality before scoring.
+- Symbolic compute and teacher-trace generation are reported separately.
+- No training run is recorded until an actual execution produces a checkpoint and metrics.

@@ -1,2 +1,12 @@
 schema_version: 1
-datasets: []
+datasets:
+  - id: D001
+    slug: microadder-v3-online-binary-addition
+    name: "MicroAdder V3 online-generated binary addition stream"
+    path: datasets/D001-microadder-v3-online-binary-addition/
+    status: archived_specification
+  - id: D002
+    slug: peano-addition-proof-traces
+    name: "Peano addition recursive-rewrite teacher traces"
+    path: datasets/D002-peano-addition-proof-traces/
+    status: planned

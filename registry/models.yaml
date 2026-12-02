@@ -1,2 +1,14 @@
 schema_version: 1
-models: []
+models:
+  - id: M001
+    slug: microadder-v3
+    name: "MicroAdder V3"
+    path: models/M001-microadder-v3/
+    parameters_trainable: 977
+    status: archived_baseline
+  - id: M002
+    slug: peano-policy-10k
+    name: "PeanoPolicy-10K"
+    path: models/M002-peano-policy-10k/
+    parameters_trainable: 9937
+    status: planned

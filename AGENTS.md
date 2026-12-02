@@ -31,12 +31,15 @@ Do not assume a phase transition or claim "emergence" without operational criter
 
 ## Current state
 
-S001 MicroMath is active. E001 migrates MicroMath v0.1: a bounded classical propositional Hilbert testbed with a trusted kernel, proof replay, three zero-parameter policies and four unit tests. Its fixed formula pool is a declared v0.1 restriction. Dynamic expression pools, theorem macros and a neural policy interface are not implemented. No neural model has been trained in MicroMath v0.1.
+S001 MicroMath is active. E001 migrates MicroMath v0.1: a bounded classical propositional Hilbert testbed with a trusted kernel, proof replay, three zero-parameter policies and four unit tests. Its fixed formula pool is a declared v0.1 restriction. E002 is reserved for the next S001 dynamic-expression experiment. No neural model has been trained in MicroMath v0.1.
+
+S002 MicroArithmetic is active. E003 studies whether a 9,937-parameter GRU policy can select recursive rewrite actions from explicitly serialized Peano addition definitions. Its verifier and teacher-trace generator are symbolic and must be costed separately. M001 MicroAdder V3 is registered as a 977-parameter direct-addition baseline; its three V3 seed checkpoints are preserved in a checksummed safetensors bundle. No S002 training run has been executed yet.
 
 ## Next steps
 
-1. Validate this repository migration.
-2. Design E002: dynamic bounded expression pool and reusable theorem schemas/macros.
-3. Add a read-only observation/action interface for neural policies.
-4. Build stronger symbolic baselines and fair cost accounting.
-5. Only then design parameter sweeps, transfer tests and mechanistic analysis.
+1. Verify the M001 checkpoint bundle restoration against its SHA-256.
+2. Run E003 unit tests and inspect generated proof certificates.
+3. Train PeanoPolicy with the declared seed/config; create immutable R001.
+4. Evaluate validation, held-out and OOD splits with random, untrained and symbolic baselines.
+5. Compare M001 and M002 on shared operand pairs, while clearly separating their different input representations and task interfaces.
+6. Only then perform representation probes, ablations and causal interventions.

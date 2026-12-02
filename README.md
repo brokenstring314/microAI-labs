@@ -18,6 +18,7 @@ This repository studies how small neural networks acquire capabilities, how thos
 | ID | Study | Status |
 |---|---|---|
 | S001 | [MicroMath — formal reasoning in tiny models](studies/S001-micromath/README.md) | Active |
+| S002 | [MicroArithmetic — axiom-conditioned arithmetic in tiny models](studies/S002-microarithmetic/README.md) | Active |
 
 ## Repository map
 
@@ -58,7 +59,7 @@ The current small-model programme uses **50,000 trainable neural parameters as a
 - D### — Dataset specification
 - B### — Benchmark/evaluation suite
 
-IDs are permanent and never reused. Human-readable slugs may change; IDs do not.
+IDs are permanent and never reused. Human-readable slugs may change; IDs do not. E002 remains reserved for the planned S001 dynamic-expression experiment; S002 therefore starts at E003.
 
 ## First experiment
 

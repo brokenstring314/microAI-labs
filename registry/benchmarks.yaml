@@ -5,3 +5,8 @@ benchmarks:
     name: "Seven public propositional-logic smoke-test targets"
     path: benchmarks/B001-public-smoke/
     status: exploratory
+  - id: B002
+    slug: peano-addition-proof-policy
+    name: "Peano addition proof-policy and certificate-replay benchmark"
+    path: benchmarks/B002-peano-addition-proof-policy/
+    status: planned

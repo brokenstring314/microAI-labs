@@ -1,0 +1,43 @@
+id: M001
+slug: microadder-v3
+name: "MicroAdder V3"
+status: archived_baseline
+family: recurrent_neural_network
+architecture:
+  type: GRU
+  layers: 1
+  input_size: 2
+  hidden_size: 16
+  output_head: "Linear(16, 1)"
+parameters:
+  trainable: 977
+  frozen: 0
+  total: 977
+input:
+  representation: binary_operand_bit_pairs
+  bit_order: least_significant_bit_first
+  final_carry_step: trailing_zero_pair
+output:
+  representation: answer_bit_logits
+  supervision: every_answer_bit
+training:
+  seeds: [42, 43, 44]
+  steps_per_seed: 3000
+  batch_size: 64
+  curriculum_max_bits: [8, 16, 32, 64]
+  optimizer: AdamW
+  learning_rate: 0.006
+  weight_decay: 0
+  loss: "BCE + 0.3 * top-5%-hard-output margin loss"
+  distributions: [uniform, propagate, biased, sticky]
+  carry_labels: false
+  hidden_state_loss: false
+artifacts:
+  checkpoint_bundle: checkpoints.safetensors
+  encoded_parts:
+    - checkpoints.safetensors.b64.part01
+    - checkpoints.safetensors.b64.part02
+    - checkpoints.safetensors.b64.part03
+    - checkpoints.safetensors.b64.part04
+  restored_sha256: "35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5"
+  original_archive_sha256: "9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a"

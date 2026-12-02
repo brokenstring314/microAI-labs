@@ -5,3 +5,8 @@ studies:
     title: "MicroMath — formal reasoning in tiny models"
     path: studies/S001-micromath/
     status: active
+  - id: S002
+    slug: microarithmetic
+    title: "MicroArithmetic — axiom-conditioned arithmetic in tiny models"
+    path: studies/S002-microarithmetic/
+    status: active
