@@ -1,0 +1,48 @@
+schema_version: 1
+id: R008
+experiment_id: E004
+status: exploratory
+created_utc: "2026-12-02T06:02:46.756920+00:00"
+game_id: E004-G001
+parent_run: R005
+source:
+  commit: "02f94f95079711505330180e468fd1d7d3bccbde"
+  dirty_tree: null
+  runner_sha256: e5f04091aa8d0286d12452d5326f6dbb2c4165a0125e0cbd43b36cd238fedb6a
+  engine_sha256: e79343b9818eab32716cb2fe9b2455014e0683a540e335c9840e7bb97def3554
+  config_sha256: null
+random_seeds: []
+environment:
+  os: Linux chat sandbox
+  python: "3.13.5"
+  framework: "PyTorch 2.10.0+cpu; NumPy 2.3.5"
+  hardware: CPU, 5 torch threads
+  precision: FP32 ELF
+resources:
+  trainable_parameters: 0
+  frozen_parameters: 24021352
+  total_parameters: 24021352
+  external_learned_parameters: null
+  steps: 4
+  tokens: null
+  candidate_inspections: null
+  wall_time_seconds: null
+  elf_search_seconds: 9.3474
+  configured_mcts_iterations: 128
+  peak_memory_mb: null
+data:
+  dataset_ids: []
+  split_versions: ["public smoke pilot"]
+evaluation:
+  benchmark_ids: []
+  metrics_file: metrics.json
+artifacts:
+  - path: game.json
+    sha256: ff38ce11d5d1af8e84da47577f1b90a803e8afb30c4911777b47b284c460d9cb
+  - path: game.sgf
+    sha256: 629849bae4499d893fe130f8103f5d9b3bceefe72289ecd024b07cb4c4d069d9
+  - path: "external:pretrained-go-19x19-v2.bin"
+    sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+failure:
+  reason: ""
+  notes: "Game unfinished; legacy CPU port not validated against official implementation. Budget changed from 32 to 64 at ply 14."

@@ -73,3 +73,7 @@ python -m unittest discover -s tests -v
 ```
 
 2026-12-02: four tests passed using a local mock HTTP server (no paid API calls); tests cover coordinates, R005 replay, API payload/response, resumption, illegal moves, resignation and two-pass termination. CPU smoke test used the actual V2 weight: R005 replay, G3 then G2, 4 simulations, 2 threads. This was a disposable test, not a continuation of the research game. No actual third-party API, i5-12500H, complete match or original-engine parity test was performed.
+
+## Latest archived game snapshot
+
+E004-G001: [R008](runs/R008/README.md), 16 plies, next Black 17. Copy its game.json and game.sgf into a writable directory outside the experiment and resume with play.py (without --from-pilot). White used 64 MCTS iterations at plies 14 and 16; earlier plies used 32. Keep R005 and R008 immutable.
