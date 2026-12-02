@@ -46,4 +46,4 @@ Equal action counts do not imply equal policy-side compute. The small policy sco
 
 ## Reproduction
 
-Run the commands in the experiment README. The original full certificates are preserved in the initial MicroMath v0.1 archive; regenerate certificates rather than treating summary metrics as a substitute for proof replay.
+Run the commands in the experiment README. Full proof certificates are not duplicated in Git history; they are deterministic run artifacts and can be regenerated with the commands in the experiment README. Each generated certificate must be checked with the independent replay command.
