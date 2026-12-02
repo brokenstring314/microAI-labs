@@ -12,3 +12,10 @@ models:
     path: models/M002-peano-policy-10k/
     parameters_trainable: 9937
     status: planned
+  - id: M003
+    slug: elf-opengo-v2
+    name: "ELF OpenGo V2"
+    path: models/M003-elf-opengo-v2/
+    parameters_trainable: 0
+    parameters_frozen: 24021352
+    status: external_reference

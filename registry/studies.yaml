@@ -10,3 +10,8 @@ studies:
     title: "MicroArithmetic — axiom-conditioned arithmetic in tiny models"
     path: studies/S002-microarithmetic/
     status: active
+  - id: S003
+    slug: microgo
+    title: "MicroGo — general versus specialized Go intelligence"
+    path: studies/S003-microgo/
+    status: active

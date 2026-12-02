@@ -1,0 +1,48 @@
+schema_version: 1
+id: R005
+experiment_id: E004
+status: exploratory
+created_utc: null
+source:
+  commit: null
+  dirty_tree: null
+  config_sha256: null
+  note: "Original chat run outside Git; hardcoded configuration in adjacent original code."
+random_seeds: []
+environment:
+  os: "Linux chat sandbox"
+  python: "3.13.5"
+  framework: "PyTorch 2.10.0+cpu"
+  hardware: "CPU, torch threads=5; hosted LLM hardware unknown"
+  precision: "ELF float32; LLM unknown"
+resources:
+  trainable_parameters: 0
+  frozen_parameters: 24021352
+  total_parameters: 24021352
+  external_learned_parameters: null
+  steps: 12
+  tokens: null
+  candidate_inspections: null
+  wall_time_seconds: null
+  peak_memory_mb: null
+  configured_mcts_iterations: 192
+data:
+  dataset_ids: []
+  split_versions: ["public smoke pilot"]
+evaluation:
+  benchmark_ids: []
+  metrics_file: metrics.json
+artifacts:
+  - path: elf_match.py
+    sha256: e79343b9818eab32716cb2fe9b2455014e0683a540e335c9840e7bb97def3554
+  - path: elf_match.sgf
+    sha256: bfc77959d65af3ea1e684ffa5ad197435a4678b0cf727e292719e59570597255
+  - path: elf_moves.json
+    sha256: 53d2c50bd847c5fab5bd39c80a4f0534da70ebe0d737dca87a861224892d1d10
+  - path: "external:pretrained-go-19x19-v2.bin"
+    sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+failure:
+  reason: "Unfinished game, low search budget, unvalidated CPU port"
+  notes: "Archived 2026-12-02; original execution timestamp unavailable."
+game_id: E004-G001
+parent_run: null

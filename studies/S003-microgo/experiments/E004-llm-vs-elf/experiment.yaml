@@ -1,0 +1,43 @@
+schema_version: 1
+id: E004
+study_id: S003
+title: "General LLM versus historical ELF OpenGo V2"
+status: exploratory
+research:
+  question: "Can a general LLM defeat a historical superhuman Go system without external engine advice?"
+  hypothesis: "Under a fixed validated 19x19 protocol, the LLM wins at least half of paired-color games."
+  rationale: "Direct comparison with a fixed historical reference."
+classification:
+  domains: [computer_science, cognition, general_ai]
+  tasks: [planning, control]
+  capabilities: [reasoning, planning, algorithmic_search]
+  modalities: [text, symbolic, spatial]
+  architectures: [cnn, hybrid]
+  training_methods: [not_applicable]
+model:
+  model_ids: [M003]
+  trainable_parameters_max: 0
+  frozen_parameters: 24021352
+  external_learned_components: ["Hosted GPT-6.2; exact model checkpoint, parameters and compute undisclosed", "Frozen ELF V2"]
+data:
+  dataset_ids: []
+  generation_or_preprocessing: "Standard empty board, move history and legal board state"
+  split_policy: "R005 public smoke pilot excluded from confirmatory games"
+evaluation:
+  benchmark_ids: []
+  primary_metrics: [paired_color_win_rate]
+  secondary_metrics: [score_margin, illegal_moves, move_count, wall_time, mcts_iterations, neural_forward_passes]
+  leakage_controls: "No ELF policy/value/search or other Go engine advice to LLM; rule checking permitted."
+resources:
+  device: "ELF CPU pilot; hosted LLM hardware unknown"
+  precision: "ELF float32; LLM unknown"
+  max_wall_time_seconds: null
+  max_memory_mb: null
+  max_environment_steps: null
+  max_tokens: null
+  other_budget: "R005: 32 PUCT iterations per white move; formal budgets not yet fixed."
+method:
+  baseline_ids: [M003]
+  controls: ["19x19, intended Chinese area scoring, 7.5 komi", "Paired colors in formal evaluation", "Validate feature encoding, value perspective, rules and search against upstream"]
+  procedure: "Log model identities, prompts, budgets, move history, SGF, errors and results. Freeze sample size and budgets before confirmatory games."
+notes: "Hypothesis recorded after pilot began; no formal claim. R005 is GPT-6.2, not Astra Pro."

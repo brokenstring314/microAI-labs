@@ -47,3 +47,7 @@ S002 MicroArithmetic is active. E003 studies whether a 9,937-parameter GRU polic
 ## 2026-12-02 update
 
 M001's three seed weights are now verified and committed as a native safetensors bundle. E003/R004 is an exploratory 8-epoch pilot; see its run README. It failed length generalization and nearly retained performance under an axiom-prefix ablation. Do not mistake this for successful rule understanding. Preserve R004 and the original experiment plan. Full pilot artifacts remain local; commit them before claiming repository-complete reproducibility.
+
+## S003 MicroGo handoff
+
+E004/R005 preserves game E004-G001: 12 moves, GPT-6.2 Black, ELF V2 CPU port White, 32 iterations per white move, next Black 13. Read studies/S003-microgo/experiments/E004-llm-vs-elf/README.md and report.md. Copy immutable artifacts into a writable workspace and preserve later sessions as new globally unused R### snapshots linked by game_id and parent_run. Do not claim Astra Pro or professional-level results. Validate port and predeclare protocol before formal games. M003 is an external frozen reference; obtain and verify checkpoint separately.

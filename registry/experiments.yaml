@@ -12,3 +12,9 @@ experiments:
     title: "Axiom-conditioned Peano addition by recursive rewriting"
     path: studies/S002-microarithmetic/experiments/E003-peano-addition/
     status: planned
+  - id: E004
+    study_id: S003
+    slug: llm-vs-elf
+    title: "General LLM versus historical ELF OpenGo V2"
+    path: studies/S003-microgo/experiments/E004-llm-vs-elf/
+    status: exploratory

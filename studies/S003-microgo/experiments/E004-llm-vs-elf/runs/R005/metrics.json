@@ -1,0 +1,18 @@
+{
+  "game_id": "E004-G001",
+  "status": "in_progress",
+  "moves": 12,
+  "black_moves": 6,
+  "white_moves": 6,
+  "next_player": "black",
+  "next_move": 13,
+  "winner": null,
+  "score_margin": null,
+  "legal_replay_passed": true,
+  "strict_weights_load_passed": true,
+  "elf_parameters": 24021352,
+  "white_mcts_iterations_per_move": 32,
+  "configured_total_white_iterations": 192,
+  "white_seconds_per_move_approx_reported": 2.1,
+  "formal_validated": false
+}

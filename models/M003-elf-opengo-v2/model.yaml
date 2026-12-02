@@ -1,0 +1,24 @@
+schema_version: 1
+id: M003
+name: "ELF OpenGo V2"
+family: ELF OpenGo
+version: "2019 V2"
+architecture: [cnn]
+parameter_count:
+  trainable: 0
+  frozen: 24021352
+  total: 24021352
+  active: 24021352
+modalities: [spatial, symbolic]
+input_interface: "18 x 19 x 19 board features in experimental CPU port"
+output_interface: "362 policy actions and scalar value"
+tokenizer_or_encoder: "Board history; parity unverified"
+initialization: "Supplied pretrained checkpoint"
+training_method: [self_play, reinforcement_learning]
+source:
+  repository: "https://github.com/pytorch/ELF"
+  commit: null
+artifacts:
+  checkpoint: "https://github.com/pytorch/ELF/releases/tag/pretrained-go-19x19-v2"
+  sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+notes: "External frozen reference."
