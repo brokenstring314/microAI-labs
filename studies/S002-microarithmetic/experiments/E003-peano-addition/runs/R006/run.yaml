@@ -1,0 +1,62 @@
+schema_version: 1
+id: R006
+experiment_id: E003
+study_id: S002
+status: exploratory
+parent_run: R004
+model_id: M002
+date_utc: "2026-12-02"
+source:
+  repository_base_commit: cbd4947c36744b21fa24c88f61111a98c7642b37
+  execution_source: R006_mechanism/experiment.py
+  source_sha256: ff8aa49223f8dfc45d412b5d3a447e182f64014fbd6d3e73e3fa9eb12a4021be
+  execution_checkout: standalone_local_artifact
+  dirty_tree: null
+  config: "constants and seed embedded in exact source; no separate config file"
+seed: 42
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [arithmetic, representation_learning, classification, regression]
+  capabilities: [reasoning, generalization, memory]
+  modalities: [symbolic, numeric]
+  architectures: [gru]
+  training_methods: [not_applicable]
+  scale: 1k_10k
+model:
+  trainable_parameters_during_parent_run: 9937
+  trainable_parameters_during_analysis: 0
+  frozen_parameters: 9937
+  total_parameters: 9937
+  optimizer_updates: 0
+  checkpoint: E003_R004/checkpoint.pt
+  checkpoint_sha256_before: f47aa008f2db9c4ec610ab195623cc8ef752d7346cbe523dbe6fe240c085f3e8
+  checkpoint_sha256_after: f47aa008f2db9c4ec610ab195623cc8ef752d7346cbe523dbe6fe240c085f3e8
+analysis:
+  linear_probes: 2
+  parameters_per_probe_including_intercept: 49
+  fit_states: 64
+  near_states: 64
+  far_states: 48
+  single_coordinate_ablations: 48
+  rule_patch_pairs: 16
+  depth_patch_pairs: 32
+  random_four_coordinate_controls_per_task: 20
+  gate_trajectory_pairs: 16
+  repeated_inner_steps: 64
+  scope: "Post-hoc synthetic diagnostic states, not proof-completion benchmark"
+environment:
+  device: cpu
+  threads: 1
+  precision: float32_model
+  python: "3.13.5"
+  torch: "2.10.0+cpu"
+  numpy: "2.3.5"
+resources:
+  wall_time_seconds: 2.4855800770001224
+  peak_memory: not_measured
+  flops: not_measured
+  proxy: "48 ablation passes over 64 states; 20 random 4-coordinate controls per contrast; 16 paired trajectories"
+artifacts:
+  metrics: R006_mechanism/metrics.json
+  report: R006_mechanism/README.md
+  checksums: R006_mechanism/SHA256SUMS

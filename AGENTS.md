@@ -51,3 +51,7 @@ M001's three seed weights are now verified and committed as a native safetensors
 ## S003 MicroGo handoff
 
 E004/R005 preserves game E004-G001: 12 moves, GPT-6.2 Black, ELF V2 CPU port White, 32 iterations per white move, next Black 13. Read studies/S003-microgo/experiments/E004-llm-vs-elf/README.md and report.md. Copy immutable artifacts into a writable workspace and preserve later sessions as new globally unused R### snapshots linked by game_id and parent_run. Do not claim Astra Pro or professional-level results. Validate port and predeclare protocol before formal games. M003 is an external frozen reference; obtain and verify checkpoint separately.
+
+## R006 MicroArithmetic diagnostic handoff
+
+R006 under S002/E003 preserves the exact R004 pilot source and checkpoint and new executable mechanistic diagnostics. Verify the run's SHA256SUMS before reproducing on a copy. The rule type is linearly decodable on all sampled splits, but a linear depth readout fails exact extrapolation. Top-probe coordinate patching does not outperform random controls, and counterfactual candidate-path tests reveal a strong length bias. Repeated inner tokens initially amplify then attenuate matched state differences. These are exploratory single-seed findings, not a discovered circuit. Keep R004/R006 immutable; test candidate-length confounds and distributed causal subspaces before modifying M002. Prior R004 archive provenance is superseded only in the sense that its exact checkpoint and training script are now also stored under R006.
