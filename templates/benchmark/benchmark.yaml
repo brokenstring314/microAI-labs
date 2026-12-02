@@ -1,0 +1,18 @@
+schema_version: 1
+id: B###
+name: ""
+version: ""
+tasks: []
+capabilities: []
+modalities: []
+splits:
+  public_smoke: ""
+  validation: ""
+  test: ""
+  ood: ""
+metrics: []
+target_visibility: hidden
+scoring_script: ""
+leakage_controls: ""
+known_limitations: ""
+notes: ""
