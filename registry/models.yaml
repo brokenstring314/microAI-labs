@@ -26,3 +26,10 @@ models:
     path: models/M004-local-rule-scorer/
     parameters_trainable: 593
     status: exploratory
+
+  - id: M005
+    slug: neural-rule-matcher
+    name: "Neural Rule Matcher phase 1"
+    path: models/M005-neural-rule-matcher/
+    parameters_trainable: 985
+    status: exploratory

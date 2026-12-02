@@ -1,0 +1,23 @@
+id: M005
+slug: neural-rule-matcher
+name: Neural Rule Matcher phase 1
+status: exploratory
+architecture:
+  type: local_pattern_conditioned_mlp
+  shared_symbol_embedding: [5, 8]
+  rule_id_embedding: [2, 8]
+  input_dim: 56
+  hidden_dim: 16
+  output_dim: 1
+  activation: relu
+parameters:
+  trainable: 985
+  frozen: 0
+training:
+  epochs: 16
+  seeds: [42, 43, 44]
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0
+  group_batch_size: 16
+  loss: multi_positive_set_loss

@@ -1,0 +1,18 @@
+schema_version: 1
+id: R026
+experiment_id: E009
+study_id: S002
+status: completed
+base_commit: 0340f017a2d794323085afe61bde642a362f0fa4
+model_id: M005
+seed: 43
+arm: blank_pattern
+trainable_parameters: 985
+epochs: 16
+optimizer_updates: 416
+candidate_entries: 286048
+wall_time_seconds: 1.4422964359999924
+checkpoint_sha256: 167a3bc29bb1e415c4394e9f799cfc6ee14d238fdc1e908ea0b6a81c263598be
+source_sha256: a20106c526fd75d60ef7ca06d25ef3f269609a02e223e19d1a9546b50f8d22e3
+archive_sha256: 86b08c1bfcb8125e801a665ef17a733e26c28e77fb67136ea859952def036296
+artifact_location: conversation archive neural_rule_matcher_phase1.zip; not committed

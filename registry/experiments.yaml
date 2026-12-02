@@ -46,3 +46,10 @@ experiments:
     title: "LocalRuleScorer fixed Peano rule applicability"
     path: studies/S002-microarithmetic/experiments/E008-local-rule-scorer/
     status: exploratory
+
+  - id: E009
+    study_id: S002
+    slug: rule-conditioned-matcher
+    title: "Rule-conditioned neural matcher phase 1"
+    path: studies/S002-microarithmetic/experiments/E009-rule-conditioned-matcher/
+    status: exploratory

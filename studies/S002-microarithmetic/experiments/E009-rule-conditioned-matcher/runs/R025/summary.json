@@ -1,0 +1,56 @@
+{
+  "id": "R025",
+  "seed": 42,
+  "blind": true,
+  "parameters": 985,
+  "epochs": 16,
+  "updates": 416,
+  "candidate_entries": 286048,
+  "test": {
+    "normal": [
+      21,
+      100
+    ],
+    "swapped": [
+      79,
+      100
+    ],
+    "both": [
+      0,
+      100
+    ]
+  },
+  "proof": {
+    "normal": [
+      1,
+      24
+    ],
+    "swapped": [
+      0,
+      24
+    ]
+  },
+  "old": {
+    "normal": [
+      0,
+      64
+    ],
+    "swapped": [
+      0,
+      64
+    ]
+  },
+  "finite": {
+    "paired_rule_flip": [
+      0,
+      6
+    ],
+    "min_within": -0.26992082595825195,
+    "min_legal_minus_blocked": 2.21304851770401
+  },
+  "loss": 0.6896458772512583,
+  "seconds": 1.4909638309999877,
+  "checkpoint_sha256": "54954c61b510c2e602dc4f6d916ed8a073f703d07e16b715e4b63b569dc5bc0f",
+  "source_sha256": "a20106c526fd75d60ef7ca06d25ef3f269609a02e223e19d1a9546b50f8d22e3",
+  "archive_sha256": "86b08c1bfcb8125e801a665ef17a733e26c28e77fb67136ea859952def036296"
+}

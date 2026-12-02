@@ -1,0 +1,19 @@
+schema_version: 1
+id: E009
+study_id: S002
+title: Rule-conditioned neural matcher phase 1
+status: exploratory
+research:
+  question: Does rule-pattern input determine applicability beyond fixed rule IDs?
+  hypothesis: Pattern-conditioned model beats matched blank-pattern control on paired swapped mappings.
+model:
+  model_ids: [M005]
+  trainable_parameters_max: 985
+data:
+  dataset_ids: [D005]
+evaluation:
+  benchmark_ids: [B002]
+  primary_metrics: [paired_local_legality, paired_mapping_completion, finite_rule_flip]
+resources:
+  device: cpu
+  other_budget: 416 updates and 286048 candidate scores per run

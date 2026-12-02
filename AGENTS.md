@@ -99,3 +99,7 @@ Arm C continued exactly to 128 epochs. D005 proof test peaked at 20/24 in sample
 ## E008 LocalRuleScorer handoff
 
 User explicitly names local scorer separately, not PeanoPolicy V3. M004 593-param shared MLP trained with exact D005 and E007/C set loss; R019–R021 seeds42/43/44 all pass D005 and old OOD at epoch32. Finite 26-input dominance analysis establishes sufficient fixed-rule conditions (including seed44 despite overlapping global illegal/valid scores). This is not axiom reading or navigation. Full archive local_rule_scorer_experiment.zip contains source/weights/metrics, checksum in E008; archive not committed. Next matched GRU local-read control, then rule-ID randomization and deeper patterns. No change to V2/R018.
+
+## E009 rule-conditioned matcher handoff
+
+M005 phase 1, 985 parameters, R022–R027: all 3 pattern-arm seeds pass both rule-ID assignments on D005 and old 13–20 tests; matched blank-pattern controls fail paired correctness. Only two fixed LHS shapes projected one hop, not general matching. Next shared recursive pattern matcher, held-out pattern structure and depth; separate variable binding. Archive neural_rule_matcher_phase1.zip source/weights/metrics, hashes in E009. No changes to M002/M004.
