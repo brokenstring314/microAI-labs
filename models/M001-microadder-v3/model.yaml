@@ -38,3 +38,6 @@ artifacts:
   archive_sha256: "9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a"
   storage: conversation_attachment_not_committed_to_repository
   checkpoint_files: [v3_seed42.pt, v3_seed43.pt, v3_seed44.pt]
+  verified_v3_bundle: micro_adder_v3_seeds.safetensors
+  bundle_sha256: "35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5"
+  bundle_git_blob: beab1c6fafd7011fba3fe2ec70cb7fb4caf1dd07

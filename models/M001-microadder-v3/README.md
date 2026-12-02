@@ -36,3 +36,7 @@ python verify_archive.py /path/to/micro_adder_977_v3.zip
 All three seeds passed the archived uniform tests from 8 through 16,384 bits. All three also passed the small sampled 65,536-bit and 100,000-bit uniform stress tests. On 4,096-bit propagate stress, seeds 42 and 44 each solved 22/32 examples while seed 43 solved 32/32. At 65,536-bit propagate stress, seeds 42 and 44 solved 2/4 each while seed 43 solved 4/4. Seed 43 passed all sampled stress tests in the archive; this is not a formal correctness proof.
 
 Carry-state probes were post-hoc analyses, not training objectives. Probe scores and sampled hidden-state transition tests are descriptive evidence, not causal proof of an internal carry circuit.
+
+## Verified weight bundle (2026-12-02)
+
+The exact three V3 seed state dicts are now stored in [micro_adder_v3_seeds.safetensors](micro_adder_v3_seeds.safetensors), 13,228 bytes. SHA-256: `35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5`. Git blob SHA-1: `beab1c6fafd7011fba3fe2ec70cb7fb4caf1dd07`. The Git blob hash matches the verified local bundle exactly. This is the native binary bundle, not a split text export. The original ZIP remains external.

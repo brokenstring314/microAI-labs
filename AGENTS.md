@@ -43,3 +43,7 @@ S002 MicroArithmetic is active. E003 studies whether a 9,937-parameter GRU polic
 4. Evaluate validation, held-out and OOD splits with random, untrained and symbolic baselines.
 5. Compare M001 and M002 on shared operand pairs, while clearly separating their different input representations and task interfaces.
 6. Only then perform representation probes, ablations and causal interventions.
+
+## 2026-12-02 update
+
+M001's three seed weights are now verified and committed as a native safetensors bundle. E003/R004 is an exploratory 8-epoch pilot; see its run README. It failed length generalization and nearly retained performance under an axiom-prefix ablation. Do not mistake this for successful rule understanding. Preserve R004 and the original experiment plan. Full pilot artifacts remain local; commit them before claiming repository-complete reproducibility.

@@ -1,0 +1,95 @@
+{
+  "id": "R004",
+  "status": "exploratory",
+  "seed": 42,
+  "parameters": 9937,
+  "epochs": 8,
+  "updates": 208,
+  "train_groups": 405,
+  "validation_groups": 184,
+  "threads": 1,
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "train_seconds": 6.9874589549999655,
+  "train_candidate_entries": 79920,
+  "peak_rss_kib": 458740,
+  "loss": [
+    3.0426232539690456,
+    2.5472052418268643,
+    1.6092985295332396,
+    0.8391798711740054,
+    0.5193151562259748,
+    0.3809170230076863,
+    0.29101188251605403,
+    0.2577795452223374
+  ],
+  "validation_action_accuracy": [
+    0.08695652173913043,
+    0.2608695652173913,
+    0.9130434782608695,
+    0.8695652173913043,
+    0.3858695652173913,
+    0.9728260869565217,
+    0.9891304347826086,
+    0.9782608695652174
+  ],
+  "splits": {
+    "train": {
+      "n": 81,
+      "neural": 79,
+      "untrained": 0,
+      "random": 1,
+      "symbolic": 81,
+      "microadder_each": 81,
+      "neural_verified_steps": 401,
+      "neural_candidate_entries": 9966
+    },
+    "validation": {
+      "n": 16,
+      "neural": 12,
+      "untrained": 0,
+      "random": 0,
+      "symbolic": 16,
+      "microadder_each": 16,
+      "neural_verified_steps": 180,
+      "neural_candidate_entries": 8872
+    },
+    "test": {
+      "n": 64,
+      "neural": 0,
+      "untrained": 0,
+      "random": 0,
+      "symbolic": 64,
+      "microadder_each": 64,
+      "neural_verified_steps": 456,
+      "neural_candidate_entries": 36856
+    },
+    "ood": {
+      "n": 128,
+      "neural": 0,
+      "untrained": 0,
+      "random": 0,
+      "symbolic": 128,
+      "microadder_each": 128,
+      "neural_verified_steps": 29,
+      "neural_candidate_entries": 25754
+    }
+  },
+  "diagnostic_zeroed_axioms": {
+    "train": [
+      78,
+      81
+    ],
+    "validation": [
+      12,
+      16
+    ],
+    "test": [
+      0,
+      64
+    ]
+  },
+  "source_sha256": "9696d2f4a7ec392e39f88e8a83b9f4b56067b3bae07bf5d31ce3ba8cdffc0fee",
+  "checkpoint_sha256": "f47aa008f2db9c4ec610ab195623cc8ef752d7346cbe523dbe6fe240c085f3e8",
+  "storage": "Full exact pilot source, checkpoint and metrics are in local archive; only summary committed."
+}
