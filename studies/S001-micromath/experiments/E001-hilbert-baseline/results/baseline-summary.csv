@@ -1,4 +1,4 @@
 run_id,policy,seed,steps,ax_steps,mp_steps,unique_proof_records,unique_mp_derived_conclusions,duplicates,mp_candidates,mp_index_checks,choice_entries,policy_scores,wall_time_seconds,public_smoke_targets_hit,public_smoke_targets_total
 R001,random,42,500,489,11,500,11,0,11,505,885099,0,0.07829967299949203,1,7
-R002,agenda,42,500,436,64,482,46,18,64,511,895487,0,0.00512618199949203,2,7
+R002,agenda,42,500,436,64,482,46,18,64,511,895487,0,0.00512618199991266,2,7
 R003,small,42,500,361,139,445,84,55,139,527,917806,666148,0.3091302380007619,3,7
