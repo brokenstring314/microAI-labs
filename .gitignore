@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Experiment outputs and large artifacts (keep manifests/metrics in Git)
+checkpoints/
+weights/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.bin
+*.npy
+*.npz
+
+# Local runtime files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
