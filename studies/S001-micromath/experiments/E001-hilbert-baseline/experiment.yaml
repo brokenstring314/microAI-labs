@@ -1,0 +1,44 @@
+schema_version: 1
+id: E001
+study_id: S001
+title: "Bounded propositional Hilbert-system baseline"
+status: completed
+research:
+  question: "Can a minimal trusted formal environment execute and replay short proof-search runs, and how do simple zero-parameter policies behave under the same action budget?"
+  hypothesis: "A compact kernel can validate proof steps independently of the exploration policy; simple policies will produce different discovery profiles under a fixed 500-action budget."
+  rationale: "Establish a reproducible environment and symbolic baselines before introducing a neural policy."
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [theorem_proving, formal_search]
+  capabilities: [compositional_reasoning, algorithmic_search]
+  modalities: [symbolic]
+  architectures: [symbolic_search]
+  training_methods: [untrained_search]
+model:
+  model_ids: []
+  trainable_parameters_max: 0
+  frozen_parameters: 0
+  external_learned_components: []
+  note: "No neural model is used. These are zero-parameter reference policies."
+data:
+  dataset_ids: []
+  generation_or_preprocessing: "Procedurally constructed formulas over p, q and bottom; fixed 12-formula axiom-instantiation pool in v0.1."
+  split_policy: "No learning split. Seven public targets are post-run smoke tests only."
+evaluation:
+  benchmark_ids: [B001]
+  primary_metrics: [unique_mp_derived_conclusions, verified_proof_certificates]
+  secondary_metrics: [axiom_steps, mp_steps, duplicates, candidate_counts, wall_time_seconds]
+  leakage_controls: "Policies do not receive the seven target formulas; targets are evaluated after exploration. Public debugging targets are not hidden generalization tests."
+resources:
+  device: "CPU"
+  precision: "Python integer IDs; no tensor precision"
+  max_wall_time_seconds: 60
+  max_memory_mb: 256
+  max_environment_steps: 500
+  max_tokens: 0
+  other_budget: "500 primitive actions per run"
+method:
+  baseline_ids: [random, agenda, small]
+  controls: [same bounded action environment, same seed 42, same 500-action budget]
+  procedure: "Run each zero-parameter policy, export proof DAG certificate, independently replay certificate, then evaluate public smoke-test targets."
+notes: "Fixed candidate pool is a search restriction. MP candidate indexing is a symbolic prior exposed equally to all policies. See DESIGN.md."
