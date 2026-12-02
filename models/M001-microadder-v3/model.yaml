@@ -33,11 +33,8 @@ training:
   carry_labels: false
   hidden_state_loss: false
 artifacts:
-  checkpoint_bundle: checkpoints.safetensors
-  encoded_parts:
-    - checkpoints.safetensors.b64.part01
-    - checkpoints.safetensors.b64.part02
-    - checkpoints.safetensors.b64.part03
-    - checkpoints.safetensors.b64.part04
-  restored_sha256: "35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5"
-  original_archive_sha256: "9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a"
+  original_archive: micro_adder_977_v3.zip
+  archive_bytes: 37587
+  archive_sha256: "9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a"
+  storage: conversation_attachment_not_committed_to_repository
+  checkpoint_files: [v3_seed42.pt, v3_seed43.pt, v3_seed44.pt]

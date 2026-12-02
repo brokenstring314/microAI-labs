@@ -4,20 +4,19 @@
 
 MicroAdder V3 is the direct-answer baseline for S002/E003. It has **977 trainable parameters**: a single-layer GRU with input size 2 and hidden size 16, followed by a 16-to-1 linear output head.
 
-## Checkpoints
+## Original checkpoint archive
 
-The three V3 seeds are preserved as one FP32 safetensors bundle, split into four text fragments to keep the repository artifact transportable:
+The original archive is named `micro_adder_977_v3.zip` (37,587 bytes), SHA-256:
 
-- `checkpoints.safetensors.b64.part01`
-- `checkpoints.safetensors.b64.part02`
-- `checkpoints.safetensors.b64.part03`
-- `checkpoints.safetensors.b64.part04`
+`9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a`
 
-Run `python restore_checkpoint.py` in this directory to reconstruct `checkpoints.safetensors`. The restored file must have SHA-256:
+It contains the three V3 checkpoints (`v3_seed42.pt`, `v3_seed43.pt`, `v3_seed44.pt`), source scripts, training logs and evaluation records. The raw ZIP is attached to the conversation where this baseline was recovered; it is **not** committed as a binary file in this repository. The repository stores the model card, provenance and evaluation summary.
 
-`35ea8c9f20b61b14ad78e613a7ee6e19e3c676ac3755f57d72d38d9c5845a3b5`
+After saving the attached archive locally, verify it with:
 
-The bundle contains tensor keys prefixed by `v3_seed42.`, `v3_seed43.`, and `v3_seed44.`. Each seed has 977 FP32 parameters. The original archive also contained a V2 reference checkpoint and source/evaluation files; its SHA-256 was `9cd9f697150a50c76d61cb4d719d81f443052da6ba096a5ffa3a681ef75c0e7a`. The original archive is retained as a conversation attachment; the bundle in this repository preserves the three V3 checkpoints, not the original ZIP byte stream.
+```bash
+python verify_archive.py /path/to/micro_adder_977_v3.zip
+```
 
 ## Training record
 
