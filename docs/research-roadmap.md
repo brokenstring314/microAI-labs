@@ -37,3 +37,7 @@ Potential topics include tiny language models, algorithmic reasoning, continual 
 ## MicroProofGen
 
 See [design and roadmap](microproofgen-roadmap.md). E006/R010 provides a generic rewrite generator pilot. Move to shared src only when a second study uses it. Next: controlled V2 dataset and frozen confirmatory evaluation; later goal relabeling and lemma reuse.
+
+## Future verified LLM distillation
+
+See [MicroProofGen roadmap](microproofgen-roadmap.md#deferred-capability-distillation). Deferred until additional capabilities require richer teachers; current Peano work remains symbolic-only.

@@ -42,3 +42,7 @@ These are the recursive definition of addition over Peano terms. E003 does **not
 ## MicroProofGen
 
 [E006](experiments/E006-microproofgen/README.md) implements the first generator and D004 public smoke corpus. Do not train on D004; design V2 corpus and independent confirmation suite next.
+
+## Addition V2
+
+[E007](experiments/E007-peano-data-diversity/README.md) contains D005 balanced generator, training adapter and experimental plan. R011 is completed data preparation; model training pending. LLM distillation deferred until later capability studies.

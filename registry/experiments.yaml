@@ -32,3 +32,10 @@ experiments:
     title: "MicroProofGen bounded rewrite infrastructure"
     path: studies/S002-microarithmetic/experiments/E006-microproofgen/
     status: exploratory
+
+  - id: E007
+    study_id: S002
+    slug: peano-data-diversity
+    title: "PeanoPolicy data diversity and supervision"
+    path: studies/S002-microarithmetic/experiments/E007-peano-data-diversity/
+    status: exploratory

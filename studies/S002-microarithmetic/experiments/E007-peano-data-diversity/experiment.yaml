@@ -1,0 +1,29 @@
+schema_version: 1
+id: E007
+study_id: S002
+title: PeanoPolicy data diversity and supervision
+status: exploratory
+research:
+  question: Does structural diversity reduce shortcut learning at fixed model size?
+  hypothesis: Diverse ground addition states improve held-out legal action and proof completion.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [arithmetic, formal_search]
+  capabilities: [reasoning, systematic_generalization, compositional_reasoning]
+  modalities: [symbolic]
+  architectures: [gru, neuro_symbolic]
+  training_methods: [supervised]
+model:
+  model_ids: [M002]
+  trainable_parameters_max: 9937
+data:
+  dataset_ids: [D002, D005]
+  split_policy: exact AST disjoint local states; audit forward-reachable rollout states
+evaluation:
+  benchmark_ids: [B002, B003]
+  primary_metrics: [local_top1_legality, verified_completion]
+  leakage_controls: public exploratory only; future sealed confirmation required
+resources:
+  device: cpu
+  other_budget: compare update-matched and candidate-budget-matched arms; record actual compute
+notes: R011 data preparation complete; neural training pending.

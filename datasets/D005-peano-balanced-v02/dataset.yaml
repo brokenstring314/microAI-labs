@@ -1,0 +1,20 @@
+schema_version: 1
+id: D005
+name: Peano balanced v0.2
+version: "0.2.0"
+kind: synthetic
+domains: [mathematics]
+modalities: [symbolic]
+license: MIT
+generator:
+  code_path: studies/S002-microarithmetic/experiments/E007-peano-data-diversity/generate.mjs
+  version: "0.2.0"
+  seeds: [20261202]
+splits:
+  train: 405 local
+  validation: 100 local and 24 complete proofs
+  test: 100 local and 24 complete proofs; public exploratory
+  ood: none separately sealed
+local_git_blob: 27d8b97ca05360ffa3fa58bcef9117b5a09cb21b
+rollout_git_blob: 5d6b5ffcdac88ca0e47db944a2d7c685a8880e06
+known_leakage_risks: "public; D003 shares 33 rollout-closure states; exact local state isolation is not schema isolation"

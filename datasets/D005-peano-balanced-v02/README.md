@@ -1,0 +1,3 @@
+# D005 — Peano balanced v0.2
+
+Public exploratory corpus. local.jsonl: 405 train, 100 validation, 100 test. Each stores nested ground term, alpha pair, candidate count, designated teacher index and all positive indices. Index order is preorder node traversal, ZERO then SUCC. Only term/alpha/unfiltered candidate list enter neural policy. rollout.jsonl: 24 validation, 24 test, complete forward proof certificates. See E007 README and report. Zero exact local/closure leakage under recorded ground systems, but public rollout closures overlap D003 and all sets may share abstract schemas. No hidden test, no external teacher.

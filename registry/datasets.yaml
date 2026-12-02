@@ -22,3 +22,9 @@ datasets:
     name: "MicroProofGen public smoke corpus"
     path: datasets/D004-microproofgen-smoke/
     status: exploratory
+
+  - id: D005
+    slug: peano-balanced-v02
+    name: "Peano balanced v0.2"
+    path: datasets/D005-peano-balanced-v02/
+    status: exploratory

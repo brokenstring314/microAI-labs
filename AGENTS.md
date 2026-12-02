@@ -75,3 +75,7 @@ E005/R009 evaluated the frozen R004 checkpoint on all D003 panels with a scalar 
 ## MicroProofGen handoff
 
 E006/R010 implements generic bounded first-order inverse generation and forward certificate replay. D004 is a verified public smoke corpus, not V2 training data; exact overlap with D003 is recorded. Read docs/microproofgen-roadmap.md and E006 README. Before training V2, implement R004-compatible adapter and independently cross-check with native Peano kernel, choose balanced structural sampling and a disjoint sealed confirmation suite; keep original model architecture fixed in the controlled comparison. No autonomous theorem discovery or neural training yet.
+
+## E007 / R011 handoff
+
+D005 MicroProofGen v0.2 generated and checked 605 local states and 48 rollout certificates; all designated path/rule cells balanced. Read E007 DESIGN/report and run metadata. Do not train from D004 or D003. Run native adapter audit first, then train fresh 9937-param controls A/B/C. Match updates and separately compare candidate budgets. D005 is public, not a sealed confirmation test. Deferred LLM teacher route recorded in docs/microproofgen-roadmap.md; no DeepSeek/API calls for current addition experiment.

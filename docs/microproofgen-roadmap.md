@@ -19,3 +19,11 @@ A diversified, certificate-backed generation process can remove shortcuts while 
 
 ## Placement
 Per repository rules, incubate generic implementation in S002/E006 until a second study actually uses it. Then promote to src/ with immutable version/provenance. No historical run overwritten. No neural model trained in this infrastructure run.
+
+## Deferred capability distillation
+
+Decision (2026-12-02): keep current work exclusively on Peano addition. No LLM API calls or teacher-generated examples for V2. For later capabilities where symbolic enumeration is insufficient, add a pluggable teacher (e.g. DeepSeek 4.1, exact model/version to be recorded when used). Teacher proposes task distributions, strategies, counterexamples, candidate lemmas and formal traces; MicroProofGen checks every claimed step, filters duplicates, and enforces split isolation. Compare symbolic-only, LLM-only verified, and hybrid data under matched student architecture, training compute and multiple seeds. Separate teacher token/API/search costs from student parameters. Behavior distillation does not imply a capability corresponds to a separable subset of teacher weights or that 10K parameters suffice. No provider integration or external code imported now.
+
+## v0.2 addition update
+
+E007/R011 created D005, 405 training states with balanced designated rule/path cells, all legal positive labels, and 48 full proof holdouts with exact reachability-based train exclusion. Native adapter audit and student training next.

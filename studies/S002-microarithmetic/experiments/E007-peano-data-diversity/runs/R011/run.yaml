@@ -1,0 +1,18 @@
+schema_version: 1
+id: R011
+experiment_id: E007
+study_id: S002
+status: exploratory
+created_utc_date: "2026-12-02"
+base_commit: 1a47d0d9a61ae151ba4cd38b8d0fb932dd529dc5
+seed: 20261202
+runtime: V8 JS isolate
+trainable_parameters: 0
+optimizer_updates: 0
+dataset_id: D005
+wall_time_seconds: 5.783
+local_git_blob: 27d8b97ca05360ffa3fa58bcef9117b5a09cb21b
+rollout_git_blob: 5d6b5ffcdac88ca0e47db944a2d7c685a8880e06
+generator_git_blob: 4378706db29dd25b22c995c1a85bc99b807e2b70
+config_git_blob: 61e61e4e75203823b36e80b842ff985d5d7534a3
+notes: "Data generation only; first attempt failed due to incompatible depth bound; corrected configuration and completed. Native adapter pending verification."
