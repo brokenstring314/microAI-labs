@@ -1,0 +1,7 @@
+schema_version: 1
+benchmarks:
+  - id: B001
+    slug: public-smoke
+    name: "Seven public propositional-logic smoke-test targets"
+    path: benchmarks/B001-public-smoke/
+    status: exploratory
