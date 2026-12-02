@@ -1,0 +1,36 @@
+schema_version: 1
+id: R###
+experiment_id: E###
+status: planned
+created_utc: ""
+source:
+  commit: ""
+  dirty_tree: false
+  config_sha256: ""
+random_seeds: []
+environment:
+  os: ""
+  python: ""
+  framework: ""
+  hardware: ""
+  precision: ""
+resources:
+  trainable_parameters: 0
+  frozen_parameters: 0
+  total_parameters: 0
+  external_learned_parameters: 0
+  steps: 0
+  tokens: 0
+  candidate_inspections: 0
+  wall_time_seconds: 0
+  peak_memory_mb: 0
+data:
+  dataset_ids: []
+  split_versions: []
+evaluation:
+  benchmark_ids: []
+  metrics_file: metrics.json
+artifacts: []
+failure:
+  reason: ""
+  notes: ""
