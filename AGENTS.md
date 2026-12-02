@@ -55,3 +55,7 @@ E004/R005 preserves game E004-G001: 12 moves, GPT-6.2 Black, ELF V2 CPU port Whi
 ## R006 MicroArithmetic diagnostic handoff
 
 R006 under S002/E003 preserves the exact R004 pilot source and checkpoint and new executable mechanistic diagnostics. Verify the run's SHA256SUMS before reproducing on a copy. The rule type is linearly decodable on all sampled splits, but a linear depth readout fails exact extrapolation. Top-probe coordinate patching does not outperform random controls, and counterfactual candidate-path tests reveal a strong length bias. Repeated inner tokens initially amplify then attenuate matched state differences. These are exploratory single-seed findings, not a discovered circuit. Keep R004/R006 immutable; test candidate-length confounds and distributed causal subspaces before modifying M002. Prior R004 archive provenance is superseded only in the sense that its exact checkpoint and training script are now also stored under R006.
+
+## E004 configurable runner
+
+Use E004/play.py for new work; see E004 README for configurable CPU threads, simulations, manual/API play, local checkpointing and limitations. R005 stays immutable; the runner is exploratory and not officially validated. Local mock API tests and a real-weight CPU smoke test passed; no paid API run. Archive new research snapshots per lab standards.

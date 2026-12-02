@@ -22,3 +22,54 @@ Replace BLACK_COORDINATE with the LLM's independently chosen legal GTP coordinat
 Before playing confirmatory games, freeze model/API identity, prompt interface, time/search budget, paired-color sample size and termination rules. Verify official inference parity (including board encoding, value perspective, search and scoring); use official runtime if possible. Record actual time, search iterations, network passes, device and token usage if available. Equal wall time does not imply equal FLOPs. Read [report.md](report.md).
 
 External checkpoint is not in Git; upstream terms apply.
+
+
+## Configurable runner (recommended for new local work)
+
+The original R005 snapshot remains immutable. From the E004 directory, install Python >=3.11 and dependencies (tested with Python 3.13.5, CPU PyTorch 2.10 and NumPy 2.3.5):
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+pip install numpy
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+python play.py --help
+```
+
+### Manual move / restore
+
+```sh
+python play.py --game-dir ~/microgo/E004-G001 \
+  --weights ~/weights/pretrained-go-19x19-v2.bin \
+  --from-pilot --threads 8 --simulations 400 --move G3
+```
+
+G3 is only an example. Omit --from-pilot on subsequent invocations and supply the next manually chosen LLM move. If interrupted after the LLM move, omit --move to finish the pending ELF turn. Every ELF turn uses the specified simulations and thread count. A fresh workspace without --from-pilot starts from the empty board.
+
+### Automatic API play
+
+Use an OpenAI-compatible Chat Completions endpoint. Supply the actual provider base URL and supported model ID (not a ChatGPT subscription name). The API key is read from LLM_API_KEY, or the environment variable named by --api-key-env. Do not commit it. For example:
+
+```sh
+export LLM_API_BASE='https://YOUR-PROVIDER/v1'
+export LLM_MODEL='YOUR-MODEL-ID'
+read -rsp 'API key: ' LLM_API_KEY; echo
+export LLM_API_KEY
+python play.py --mode auto --game-dir ~/microgo/E004-G002 \
+  --weights ~/weights/pretrained-go-19x19-v2.bin \
+  --threads 8 --simulations 400 --max-plies 20
+```
+
+The explicit --max-plies bounds total moves per invocation (both colors), limiting automatic API usage; costs depend on the provider. Repeat against the same directory to resume, or choose a new directory for a new game. --llm-color white is supported; repeat the same color on resume. --reasoning-effort and --max-completion-tokens are optional and only work with providers that accept those fields. --api-timeout defaults to 180 seconds. No external tools or engine values are sent to the LLM. Server-side behavior is not independently verifiable.
+
+JSON is the canonical local state; SGF is regenerated after accepted moves. Each move logs actor, color, timing, search/threads or model and provider token usage when returned. Invalid replies/illegal moves stop play rather than substituting a move; API failures may still incur provider charges. Resignation ends the game; two passes stop with awaiting_scoring (no automatic winner claim). A lock prevents concurrent writers. Remove stale .lock only after confirming the process is dead. Workspaces are local, not automatically pushed to Git. For research archival, copy a snapshot into a new globally unused R### per lab rules, with source commit, parent run, game ID, configuration, metrics and checksums. Do not commit secrets.
+
+The runner reuses the R005 exploratory engine; it does not repair or validate the legacy feature encoding, value backup or terminal scoring. Do not interpret high simulation counts as verified historical strength. Any model or budget changes are experimental; use fresh games and a fixed protocol for formal evaluation.
+
+### Validation
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+2026-12-02: four tests passed using a local mock HTTP server (no paid API calls); tests cover coordinates, R005 replay, API payload/response, resumption, illegal moves, resignation and two-pass termination. CPU smoke test used the actual V2 weight: R005 replay, G3 then G2, 4 simulations, 2 threads. This was a disposable test, not a continuation of the research game. No actual third-party API, i5-12500H, complete match or original-engine parity test was performed.
