@@ -71,3 +71,7 @@ D003/B003 created and symbolically validated (346 cases). Read the dataset and b
 ## R009 update
 
 E005/R009 evaluated the frozen R004 checkpoint on all D003 panels with a scalar JS GRU adapter. Historical train/validation/test greedy counts, steps and candidate totals reproduced. Read E005/report.md and R009 metrics; do not infer semantic understanding, or attribute failure only to recursion depth. Native PyTorch and comparison controls remain pending. No retraining.
+
+## MicroProofGen handoff
+
+E006/R010 implements generic bounded first-order inverse generation and forward certificate replay. D004 is a verified public smoke corpus, not V2 training data; exact overlap with D003 is recorded. Read docs/microproofgen-roadmap.md and E006 README. Before training V2, implement R004-compatible adapter and independently cross-check with native Peano kernel, choose balanced structural sampling and a disjoint sealed confirmation suite; keep original model architecture fixed in the controlled comparison. No autonomous theorem discovery or neural training yet.

@@ -1,0 +1,19 @@
+schema_version: 1
+id: D004
+name: MicroProofGen public smoke corpus
+version: "0.1.0"
+kind: synthetic
+domains: [mathematics]
+modalities: [symbolic]
+license: MIT
+generator:
+  code_path: studies/S002-microarithmetic/experiments/E006-microproofgen/src/
+  version: "0.1.0"
+  seeds: [42]
+splits:
+  train: demonstration only, 40
+  validation: demonstration only, 40
+  test: demonstration only, 40
+  ood: none
+known_leakage_risks: "Public and overlaps D003 inputs; do not use as V2 training or final evaluation"
+git_blob_sha1: 28d150bdf077c5790a2e83a6d56ce570832064e7

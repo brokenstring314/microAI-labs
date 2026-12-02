@@ -1,0 +1,40 @@
+{
+  "id": "peano-addition-v1",
+  "signature": {
+    "Z": 0,
+    "S": 1,
+    "A": 2
+  },
+  "rules": [
+    {
+      "id": "ADD_ZERO",
+      "lhs": [
+        "A",
+        "?x",
+        [
+          "Z"
+        ]
+      ],
+      "rhs": "?x"
+    },
+    {
+      "id": "ADD_SUCC",
+      "lhs": [
+        "A",
+        "?x",
+        [
+          "S",
+          "?y"
+        ]
+      ],
+      "rhs": [
+        "S",
+        [
+          "A",
+          "?x",
+          "?y"
+        ]
+      ]
+    }
+  ]
+}

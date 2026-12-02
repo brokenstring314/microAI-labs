@@ -33,3 +33,7 @@ Do not begin a scale sweep until symbolic baselines are stronger and fairly budg
 ## Future studies
 
 Potential topics include tiny language models, algorithmic reasoning, continual learning, modular architectures, world models and micro-evaluation. Create a new S### only when a coherent research question exists.
+
+## MicroProofGen
+
+See [design and roadmap](microproofgen-roadmap.md). E006/R010 provides a generic rewrite generator pilot. Move to shared src only when a second study uses it. Next: controlled V2 dataset and frozen confirmatory evaluation; later goal relabeling and lemma reuse.

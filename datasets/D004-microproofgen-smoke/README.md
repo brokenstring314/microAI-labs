@@ -1,0 +1,3 @@
+# D004 — MicroProofGen public smoke corpus
+
+120 certificate-backed Peano examples from E006/R010, 40 per split. Each record stores initial expression, goal, forward certificate, per-state all legal actions, unfiltered candidate count and complexity. Splits are demonstration partitions only, grouped by invariant numeric value, not approved train/validation/test for V2. Cross-split exact AST state audit includes intermediate and terminal states. Within-split overlap is allowed and recorded. D003 exact input overlap is measured, not removed; do not use this corpus to train or tune against D003. No hidden test. See validation.json and E006 README.

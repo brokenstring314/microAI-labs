@@ -16,3 +16,9 @@ datasets:
     name: "Controlled Peano Generalization Diagnostic v2"
     path: datasets/D003-peano-generalization-diagnostic/
     status: exploratory
+
+  - id: D004
+    slug: microproofgen-smoke
+    name: "MicroProofGen public smoke corpus"
+    path: datasets/D004-microproofgen-smoke/
+    status: exploratory

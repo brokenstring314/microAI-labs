@@ -1,0 +1,18 @@
+schema_version: 1
+id: R010
+experiment_id: E006
+study_id: S002
+status: exploratory
+created_utc_date: "2026-12-02"
+base_commit: 9a12b47d21e837804025b2c99f916b23ce1ebcab
+seed: 42
+runtime: V8 JS isolate
+trainable_parameters: 0
+frozen_parameters: 0
+optimizer_updates: 0
+dataset_id: D004
+source_path: studies/S002-microarithmetic/experiments/E006-microproofgen/src/
+config_path: studies/S002-microarithmetic/experiments/E006-microproofgen/src/smoke-config.json
+corpus_git_blob: 28d150bdf077c5790a2e83a6d56ce570832064e7
+wall_time_seconds: 0.704
+notes: "New source and results committed together; hardware/memory not measured; public smoke."

@@ -1,0 +1,27 @@
+schema_version: 1
+id: E006
+study_id: S002
+title: MicroProofGen bounded rewrite infrastructure
+status: exploratory
+research:
+  question: "Can a declarative rewrite kernel generate diverse certificate-backed examples with controlled bounds and disjoint state groups?"
+  hypothesis: "Reverse expansion from a normal form yields replayable forward traces and branch diversity."
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [formal_search, generation]
+  capabilities: [compositional_reasoning]
+  modalities: [symbolic]
+  architectures: [symbolic_search]
+  training_methods: [not_applicable]
+model:
+  trainable_parameters_max: 0
+  frozen_parameters: 0
+data:
+  dataset_ids: [D004]
+  split_policy: "public smoke only; invariant value groups, all-state exact dedup audit"
+evaluation:
+  primary_metrics: [certificate_replay, label_correctness, cross_split_state_collisions]
+resources:
+  device: cpu
+  other_budget: "4000 generation attempts, 100 AST nodes, depth 40, 3-12 reverse steps"
+notes: "No neural training. V2 data and sealed confirmation suite pending."

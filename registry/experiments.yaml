@@ -25,3 +25,10 @@ experiments:
     title: "Controlled diagnostic of frozen PeanoPolicy generalization"
     path: studies/S002-microarithmetic/experiments/E005-controlled-generalization/
     status: exploratory
+
+  - id: E006
+    study_id: S002
+    slug: microproofgen
+    title: "MicroProofGen bounded rewrite infrastructure"
+    path: studies/S002-microarithmetic/experiments/E006-microproofgen/
+    status: exploratory

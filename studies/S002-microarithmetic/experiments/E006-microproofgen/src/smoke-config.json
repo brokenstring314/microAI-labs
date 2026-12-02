@@ -1,0 +1,42 @@
+{
+  "version": "0.1.0",
+  "seed": 42,
+  "recordsPerSplit": 40,
+  "maxAttempts": 4000,
+  "maxNodes": 100,
+  "maxDepth": 40,
+  "reverseStepsMin": 3,
+  "reverseStepsMax": 12,
+  "goalValues": {
+    "train": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21
+    ],
+    "validation": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      16,
+      19,
+      22
+    ],
+    "test": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      20,
+      23
+    ]
+  }
+}

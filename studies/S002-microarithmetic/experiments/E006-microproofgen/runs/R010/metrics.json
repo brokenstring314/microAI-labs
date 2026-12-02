@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "test_count": 9,
+  "tests": [
+    "forward zero and successor",
+    "reject invalid paths, rules and malformed arity",
+    "generic second signature and repeated variable matching",
+    "reject unbound variables and unsafe inversion",
+    "seed reproducibility and bounds",
+    "all certificates replay and arithmetic invariant",
+    "independent Peano action labels and candidate counts",
+    "tampered certificates rejected",
+    "cross split exact state leakage rejected"
+  ],
+  "records": 120,
+  "by_split": {
+    "train": 40,
+    "validation": 40,
+    "test": 40
+  },
+  "proof_steps": 885,
+  "unique_labeled_states": 836,
+  "nested_start_terms": 115,
+  "multiple_legal_action_states": 679,
+  "legal_action_labels": 2553,
+  "unfiltered_candidate_entries": 33970,
+  "rule_counts": {
+    "ADD_ZERO": 1744,
+    "ADD_SUCC": 809
+  },
+  "teacher_path_families": {
+    "root": 84,
+    "right": 49,
+    "left": 369,
+    "both_branches": 95,
+    "inner_only": 288
+  },
+  "proof_length_range": [
+    3,
+    12
+  ],
+  "split_audit": {
+    "distinct_states": 860,
+    "within_split_repeated_states": 145,
+    "cross_split_exact_state_collisions": 0
+  },
+  "d003_exact_input_overlap": 27,
+  "d003_overlap_terms": [
+    "++000",
+    "++0S00",
+    "++SS000",
+    "++SS0S00",
+    "+0+00",
+    "+0+S00",
+    "+00",
+    "+0S0",
+    "+S00",
+    "+S0S0",
+    "+SS0S0",
+    "+SSS00",
+    "+SSSS0S0",
+    "+SSSSS00",
+    "+SSSSSSSSSSSSSSSS00",
+    "+SSSSSSSSSSSSSSSSSSSS0S0",
+    "S+00",
+    "S+0S0",
+    "S+SSSS00",
+    "SSSS+00",
+    "SSSS+S00",
+    "SSSS+SS0S0",
+    "SSSS+SSS00",
+    "SSSS+SSSS00",
+    "SSSSSSSS+SSSSSSS0S0",
+    "SSSSSSSSSSSSSSSS+00",
+    "SSSSSSSSSSSSSSSS+SSS00"
+  ],
+  "counters": {
+    "inverse_candidates": 17046,
+    "certificates_checked": 120,
+    "attempts": 120,
+    "duplicates": 0,
+    "stalled": 0
+  },
+  "elapsed_ms": 704
+}
