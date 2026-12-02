@@ -91,3 +91,7 @@ Arm C reached epoch 32, 832 updates. Exact epoch-16 replay; 88/100 public local 
 ## R017 handoff
 
 C continued to epoch 64 with exact optimizer/RNG restoration. D005 local 94/100 and rollout test 18/24; old flat test regressed 14/64 to 0/64. Preserve epoch32 and epoch64; compare intermediate checkpoints and error dynamics before attributing to grokking. Full resume in peano_v2_epoch64.zip, hashes in R017. No parameter/data/optimizer changes.
+
+## R018 handoff
+
+Arm C continued exactly to 128 epochs. D005 proof test peaked at 20/24 in sampled 88–112 snapshots, then 9/24 at 128; old flat 13–20 test 0/64 at all eight new snapshots. No demonstrated grokking. Keep all checkpoints and complete resume in peano_v2_epoch128.zip, hashes in R018. Diagnose late optimization instability and length-specific failures before changing hyperparameters.

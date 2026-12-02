@@ -1,0 +1,17 @@
+schema_version: 1
+id: R018
+experiment_id: E007
+study_id: S002
+status: completed
+parent_run: R017
+base_commit: 9217aaf66f35c43517bcee2669a284a84edb9016
+seed: 42
+arm: C
+trainable_parameters: 9937
+completed_epochs: 128
+completed_optimizer_updates: 3328
+checkpoint_sha256: 80972fb0814bf2ff74a2cff522993ce0c9b6f48728a635b964a1868928997a1a
+resume_sha256: a911425c18d58cfb2bd5503c31b17124f1bfacc8cd5a4b78f833d1ae7260cad5
+archive_sha256: 72c008bbdb36b8b84807dbebbd275e57fa24ec5b4ef7bf6819f4078a68ac009e
+artifact_location: conversation archive peano_v2_epoch128.zip; not committed
+notes: "Exact continuation; no length recovery on sampled checkpoints. Final epoch disturbance unresolved."
