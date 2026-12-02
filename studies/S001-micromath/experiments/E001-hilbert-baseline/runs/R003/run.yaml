@@ -1,0 +1,23 @@
+schema_version: 1
+id: R003
+experiment_id: E001
+status: completed
+policy: small
+created_utc: "2026-12-02"
+source:
+  snapshot: "MicroMath v0.1"
+  archive_sha256: "a754ad42543a31bd2854fcf285560316378f8e556c2c968f2cf0b942c3567d47"
+random_seeds: [42]
+environment:
+  python: "3.13.5"
+  framework: "Python standard library"
+  hardware: "CPU"
+resources:
+  trainable_parameters: 0
+  frozen_parameters: 0
+  total_parameters: 0
+  steps: 500
+  wall_time_seconds: 0.3091302380007619
+artifacts:
+  metrics: metrics.json
+  certificate: "Regenerate using the experiment README command."
