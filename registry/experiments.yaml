@@ -24,4 +24,4 @@ experiments:
     slug: controlled-generalization
     title: "Controlled diagnostic of frozen PeanoPolicy generalization"
     path: studies/S002-microarithmetic/experiments/E005-controlled-generalization/
-    status: planned
+    status: exploratory

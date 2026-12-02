@@ -67,3 +67,7 @@ R007 records numerical fixed points and local Jacobian spectra for R004 and thre
 ## E005 controlled diagnostic handoff
 
 D003/B003 created and symbolically validated (346 cases). Read the dataset and benchmark READMEs before any frozen evaluation. E005 is planned: implement R004 checkpoint adapter, no training, no legality masking, per-panel metrics. Treat seen-term cases as calibration and public data as exploratory; do not tune on it or overwrite old runs. The earlier no-training and no-archive statements above are superseded by R004/R006/R007 and M001 archival updates.
+
+## R009 update
+
+E005/R009 evaluated the frozen R004 checkpoint on all D003 panels with a scalar JS GRU adapter. Historical train/validation/test greedy counts, steps and candidate totals reproduced. Read E005/report.md and R009 metrics; do not infer semantic understanding, or attribute failure only to recursion depth. Native PyTorch and comparison controls remain pending. No retraining.

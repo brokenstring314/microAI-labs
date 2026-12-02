@@ -2,7 +2,7 @@ schema_version: 1
 id: E005
 study_id: S002
 title: Controlled diagnostic of frozen PeanoPolicy generalization
-status: planned
+status: exploratory
 research:
   question: "Which input factors explain R004 failure?"
   hypothesis: "The effect of recursive depth, input size and alpha renaming differs under matched contrasts."
@@ -34,4 +34,4 @@ resources:
 method:
   controls: [symbolic, random, untrained, axiom_zero, M001_on_flat_pairs]
   procedure: "Use exact R004 pilot checkpoint and scorer; implement adapter to D003 and B003 protocol. No retraining."
-notes: "Dataset generated and symbolically verified; no neural run yet. M001 frozen comparison has 977 parameters per seed; count separately."
+notes: "R009 frozen V1 diagnostic executed with JS GRU adapter; native PyTorch confirmation and planned controls pending. M001 comparison not executed."

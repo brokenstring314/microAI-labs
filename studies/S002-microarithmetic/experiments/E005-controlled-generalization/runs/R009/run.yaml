@@ -1,0 +1,24 @@
+schema_version: 1
+id: R009
+experiment_id: E005
+study_id: S002
+status: exploratory
+source_commit: 5f1155dcea377188f47ada0a2eaf9ca35df888d1
+model_id: M002
+parent_training_run: R004
+seed: 42
+optimizer_updates: 0
+trainable_parameters: 0
+frozen_parameters: 9937
+dataset_id: D003
+benchmark_id: B003
+checkpoint_git_blob: 19c8308b475b622e757492e86710bb596106cc5d
+dataset_git_blob: bef986f7035134e8d640dba8a9805188731e8431
+metrics_git_blob: 742a2afbad62ae7c44911ad29ad0c659a142b522
+adapter_git_blob: 7e5d4c0a77f6ac62e620f119edee29431b8a71b5
+runtime: JS V8 isolate, scalar GRU adapter
+precision: mixed Float64 accumulation and Float32 rounding
+wall_time_seconds: 186.437
+gru_transitions: 613492
+unique_scored_states: 3236
+notes: Hardware and memory not measured; native PyTorch and additional controls pending. No new training.

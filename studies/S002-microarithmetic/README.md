@@ -37,4 +37,4 @@ These are the recursive definition of addition over Peano terms. E003 does **not
 
 ## Controlled diagnostic update
 
-[E005](experiments/E005-controlled-generalization/README.md) uses new D003/B003 to isolate operand size, depth, alpha renaming, rule choice and nested structure. Dataset generation and symbolic verification complete; frozen model evaluation pending. E003/R004 remains a failed generalization pilot; R006/R007 preserved.
+[E005](experiments/E005-controlled-generalization/README.md) uses new D003/B003 to isolate operand size, depth, alpha renaming, rule choice and nested structure. Dataset generation and symbolic verification complete; R009 frozen-model diagnostic executed (JS adapter; native PyTorch confirmation and controls pending). E003/R004 remains a failed generalization pilot; R006/R007 preserved.
