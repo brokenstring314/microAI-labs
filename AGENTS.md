@@ -111,3 +111,7 @@ M006 recursive matcher 713 params and M007 min-pooled matcher 329 params trained
 ## E011 PeanoPolicy memory-readout handoff
 
 A/B/C/D 9937-param variants, R034–R045, all three seeds resumed epoch8→32 without changes. B repeated global state injection best (local267/300, proof61/72, old184/192, RIGHT26/42); A256/35/32/7, C251/32/0/7, D234/35/64/12. All twelve correct paired rule rankings at specified RIGHT, but navigation incomplete. B43 old64/64 yet RIGHT2/14; do not equate flat length extrapolation with generic addressing. Archive peano_attention_abcd_epoch32.zip SHA256 14a2d3c923cd09b65e7e7ec2dea6be65aa04e163b7ffa1220d9a66ebad947d0a, source and final full resume states in conversation archive, not committed. E011 metadata records both epoch8 and32. No V3 naming or architecture changes. Next consider B frozen diagnostics or longer continuation, only if requested.
+
+## R046 frozen B43 diagnostic
+
+R038 epoch32 unchanged. R046 exact replay of 14 RIGHT probes, 1190 candidates; five b=0 errors select terminal left ZERO, seven b=1 errors select ROOT. Sampled residual injection trace norm grows to129, gain-zero same weights stays bounded but still fails. Archive b43_frozen_diagnostic.zip, full raw data/source/checkpoint; report limits causal claims. No new training.

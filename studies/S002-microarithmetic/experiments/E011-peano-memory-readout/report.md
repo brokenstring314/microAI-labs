@@ -14,3 +14,7 @@ B best at matched 32-epoch budget, all seeds local89/100, proof17/24,22/24,22/24
 Continuation segment times sum 2279.2946 seconds (training and per-epoch train/val, excluding final test evaluation; concurrent runs, not end-to-end elapsed). A 205.231, B 387.046, C 799.244, D 887.773 seconds aggregate. No equal-compute claim.
 
 Archive: peano_attention_abcd_epoch32.zip, 3488336 bytes, SHA256 14a2d3c923cd09b65e7e7ec2dea6be65aa04e163b7ffa1220d9a66ebad947d0a. Includes exact code, D005, logs, epoch4/8/16/32 weights, complete epoch32 optimizer/RNG, epoch8 and epoch32 metrics, summary. ZIP integrity and original source hashes checked. Prior archive SHA256 2030c761b090fb6a84ea6ef8e7eea92c407b162ca3e01aef46a8d1593d2e57f0. attention.py SHA256 8cf6ffe7508f893586bd9d8294d1bac51e7688b0f617d63ed85f531d3e9bb748; train32.py SHA256 79b9814ad32aa529a1353bf7522175472c48f39e30ecf8d9e44737ca8ac46743. ZIP remains conversation attachment; not uploaded to repository. Extract and run python attention.py B --seed 42 --resume --epochs 64 --evaluate in a copy for future continuation (not executed). All previous runs preserved.
+
+## Frozen B43 diagnostic
+
+[R046](runs/R046/README.md) identifies two distinct RIGHT failure modes: terminal left-ZERO score growth for b=0 and stable ROOT preference for b=1. Gain-zero frozen intervention suppresses state norm growth but does not fix navigation. No new training.

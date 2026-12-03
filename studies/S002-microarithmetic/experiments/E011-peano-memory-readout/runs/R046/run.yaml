@@ -1,0 +1,17 @@
+schema_version: 1
+id: R046
+experiment_id: E011
+status: completed
+base_commit: db2088e5a5ba2c94ed86ca9750d92dd9405e6a4a
+parent_run: R038
+arm: B
+seed: 43
+checkpoint_epoch: 32
+trainable_parameters: 9937
+training_updates: 0
+audit_candidates: 1190
+torch: "2.10.0+cpu"
+threads: 1
+checkpoint_sha256: 892e7a5f610d442117a79e6716514619acec05820f333a386bfb3b1858b66451
+archive_sha256: 56dcac7a9c02d90ef27dd4e3f89b895b363ea97b1520e31f5fbabe5271dcdcf9
+artifact_location: conversation archive b43_frozen_diagnostic.zip
