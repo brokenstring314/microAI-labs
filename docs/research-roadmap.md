@@ -41,3 +41,7 @@ See [design and roadmap](microproofgen-roadmap.md). E006/R010 provides a generic
 ## Future verified LLM distillation
 
 See [MicroProofGen roadmap](microproofgen-roadmap.md#deferred-capability-distillation). Deferred until additional capabilities require richer teachers; current Peano work remains symbolic-only.
+
+## Adaptive information injection / prospective MicroDynamics
+
+[E012](../studies/S002-microarithmetic/experiments/E012-adaptive-information-injection/README.md) studies adaptive memory read timing, strength, recurrent state bounds and generalization within S002. Initial evidence must come from frozen interventions and matched multi-seed training, not correlation of gates with tokens. If transfer to Recursive Matcher and MicroAdder is demonstrated, consider a separate MicroDynamics study on stable recurrent computation. No new study ID allocated.

@@ -1,0 +1,30 @@
+schema_version: 1
+status: proposed_pilot_defaults
+base_model: M002
+dataset: D005
+reference_experiment: E011
+frozen_parent_runs: [R037, R038, R039]
+seeds: [42, 43, 44]
+epochs: 32
+batch_size: 16
+optimizer: AdamW
+learning_rate: 0.001
+weight_decay: 0
+gradient_clip: 1.0
+hidden_dim: 48
+injection_tokens: [ROOT, LEFT, RIGHT, INNER]
+no_injection_tokens: [RULE, END]
+training_arms:
+  B2: {fusion: convex, gain: 0.5, parameters: 9937}
+  B4: {fusion: stochastic_convex, probability: 0.5, event_gain: 0.5, deterministic_eval_gain: 0.25, parameters: 9937}
+  B5: {fusion: rms_distance_triggered_convex, threshold: 0.5, event_gain: 0.5, parameters: 9937}
+  B6: {fusion: learned_scalar_convex, gate_init: 0.5, read_penalty: 0.0, parameters: 10034}
+  B7: {fusion: learned_scalar_convex, gate_init: 0.5, read_penalty: 0.01, parameters: 10034}
+frozen_scan:
+  fusion: [additive, tanh, convex]
+  gains: [0, 0.05, 0.1, 0.25, 0.5, 0.75, 1]
+checkpoint_epochs: [4, 8, 16, 32]
+planned_new_training_runs: 15
+updates_per_run: 832
+candidate_scores_per_run: 572096
+notes: "Proposed defaults, no run executed. Freeze implementation, data and diagnostic specification before training."

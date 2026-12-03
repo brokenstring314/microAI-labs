@@ -115,3 +115,7 @@ A/B/C/D 9937-param variants, R034–R045, all three seeds resumed epoch8→32 wi
 ## R046 frozen B43 diagnostic
 
 R038 epoch32 unchanged. R046 exact replay of 14 RIGHT probes, 1190 candidates; five b=0 errors select terminal left ZERO, seven b=1 errors select ROOT. Sampled residual injection trace norm grows to129, gain-zero same weights stays bounded but still fails. Archive b43_frozen_diagnostic.zip, full raw data/source/checkpoint; report limits causal claims. No new training.
+
+## E012 adaptive information injection handoff (planned)
+
+User approved separate E012 and requested registration of the plan, not execution. Read studies/S002-microarithmetic/experiments/E012-adaptive-information-injection/DESIGN.md and pilot-config.yaml. Verify E011 archive and B checkpoint hashes before frozen gain/fusion sweep; record blockers if unavailable. Then lock new diagnostics and run B2/B4/B5/B6/B7 × seeds42/43/44 ×32 epochs. Preserve 9937 or 10034 parameter accounting, identical unmasked observation/action interface, D005 set loss (B7 adds cost), common batch order and separate gate RNG. Proposed p=.5, event gain=.5, B5 RMS threshold=.5, lambda=.01 are pilot defaults to freeze before execution, not tuned results. No R IDs allocated, no E012 runs, no V3 naming, no changes to old run records. Potential MicroDynamics study deferred until cross-task evidence.

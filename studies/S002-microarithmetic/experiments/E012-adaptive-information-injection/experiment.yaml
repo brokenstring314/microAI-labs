@@ -1,0 +1,36 @@
+schema_version: 1
+id: E012
+study_id: S002
+slug: adaptive-information-injection
+title: Adaptive Information Injection
+status: planned
+research:
+  question: Can tiny recurrent networks learn when and how strongly to read fixed expression memory while maintaining state stability and generalization?
+  hypothesis: Bounded and selective fusion can preserve task-relevant information without residual state accumulation; learned gating may improve addressing.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [formal_search, arithmetic]
+  capabilities: [memory, systematic_generalization, control]
+  modalities: [symbolic]
+  architectures: [gru, hybrid]
+  training_methods: [supervised]
+model:
+  base_model_id: M002
+  trainable_parameters_max: 10034
+  planned_arms: [B2, B4, B5, B6, B7]
+data:
+  dataset_ids: [D005]
+evaluation:
+  benchmark_ids: [B002]
+  primary_metrics: [local_legality, verified_completion, right_address_probe, state_bound, gate_mass]
+  new_diagnostics: planned
+resources:
+  device: cpu
+  planned_new_training_runs: 15
+  epochs_per_run: 32
+  updates_per_run: 832
+  candidate_scores_per_run: 572096
+references:
+  experiment: E011
+  diagnostic: R046
+notes: "Planned only; no run IDs allocated, no model version release. Numeric pilot defaults subject to pre-run freeze."

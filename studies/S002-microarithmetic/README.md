@@ -60,3 +60,7 @@ R012–R015: native seed-42 controlled pilot; see E007 report. Multi-positive su
 ## PeanoPolicy memory readout
 
 [E011](experiments/E011-peano-memory-readout/README.md) compares parameter-matched A/B/C/D recurrent readout variants. At 32 epochs repeated global injection B outperforms A and both attention arms in public diagnostics. R034–R045 preserve three seeds per arm; generic tree addressing not solved.
+
+## Adaptive information injection (planned)
+
+[E012](experiments/E012-adaptive-information-injection/README.md) is a separate architecture research branch, motivated by E011 and R046. Compare bounded fixed, random, metric-triggered and learned scalar gates, including read-cost regularization, while preserving the end-to-end unmasked GRU interface. First frozen intervention, then five new arms × three seeds × 32 epochs. No E012 runs yet; see DESIGN.md for proposed defaults and controls.
