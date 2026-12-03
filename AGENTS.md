@@ -103,3 +103,7 @@ User explicitly names local scorer separately, not PeanoPolicy V3. M004 593-para
 ## E009 rule-conditioned matcher handoff
 
 M005 phase 1, 985 parameters, R022–R027: all 3 pattern-arm seeds pass both rule-ID assignments on D005 and old 13–20 tests; matched blank-pattern controls fail paired correctness. Only two fixed LHS shapes projected one hop, not general matching. Next shared recursive pattern matcher, held-out pattern structure and depth; separate variable binding. Archive neural_rule_matcher_phase1.zip source/weights/metrics, hashes in E009. No changes to M002/M004.
+
+## E010 phase 2 handoff
+
+M006 recursive matcher 713 params and M007 min-pooled matcher 329 params trained on D006 (depth3 only) in R028–R033. Recursive42/43 perfect primary panels, 43 fails unary at79, 44 at6; native FP32 merge at85/14. Seed42 preserves two distinct states for sampled 4096 repeated unary contexts. Pool42/43 pass finite sufficient fixed-signature score inequalities, pool44 fails; explicit min supplies conjunction, not learned aggregation. All wildcard instances independent, no equality or substitution. Full archive neural_rule_matcher_phase2.zip SHA256 f7c205053ce849b534297e5165ae63bde5cce37d6d7d4a2464c71da06cf4d645; actual source/checkpoints/data remain in archive; repo summaries and metadata. See E010 and B004, preserve prior runs. Next test binary/context switching invariance, then repeated variables separately. Not PeanoPolicy V3.

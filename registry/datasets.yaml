@@ -28,3 +28,9 @@ datasets:
     name: "Peano balanced v0.2"
     path: datasets/D005-peano-balanced-v02/
     status: exploratory
+
+  - id: D006
+    slug: tree-pattern-pairs
+    name: "Tree-pattern pairs"
+    path: datasets/D006-tree-pattern-pairs/
+    status: exploratory

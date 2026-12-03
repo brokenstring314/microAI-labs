@@ -33,3 +33,16 @@ models:
     path: models/M005-neural-rule-matcher/
     parameters_trainable: 985
     status: exploratory
+
+  - id: M006
+    slug: recursive-matcher
+    name: "Recursive Matcher"
+    path: models/M006-recursive-matcher/
+    parameters_trainable: 713
+    status: exploratory
+  - id: M007
+    slug: pooled-matcher
+    name: "Pooled Matcher"
+    path: models/M007-pooled-matcher/
+    parameters_trainable: 329
+    status: exploratory

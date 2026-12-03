@@ -1,0 +1,3 @@
+# D006 — Tree-pattern pairs
+
+Public synthetic fixed-signature pattern/ground pairs, generated in E010 experiment.py. Train/validation/test disjoint exact pattern shapes at depth3: 160/48/64, rows 1280/384/512, unique rows 1215/368/486. Primary depth4/6/8/16/32/64 panels, branch96 rows and unary4 rows per depth. Each pair changes one deepest concrete leaf in depth panels. Independent wildcards, no variable equality. Post hoc diagnostic extension seed20261204 and exhaustive shallow product. Source and data in full E010 ZIP, not uploaded to GitHub. All labels verified against independent symbolic oracle. SHA256 622e3dea1f2c49a18d70b8606482342b75270078b6f8741c5b664dc2fc1f9d5f.

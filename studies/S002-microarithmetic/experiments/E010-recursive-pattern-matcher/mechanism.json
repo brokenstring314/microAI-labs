@@ -1,0 +1,58 @@
+{
+  "recursive": {
+    "42": {
+      "first_positive_failure_depth": null,
+      "bitwise_merge_depth": null,
+      "distance_4096": 5.367127895355225,
+      "logits_4096": [
+        5.730655670166016,
+        -6.8510236740112305,
+        -6.8510236740112305
+      ]
+    },
+    "43": {
+      "first_positive_failure_depth": 79,
+      "bitwise_merge_depth": 85,
+      "distance_4096": 0,
+      "logits_4096": [
+        -6.802376747131348,
+        -6.802376747131348,
+        -6.802376747131348
+      ]
+    },
+    "44": {
+      "first_positive_failure_depth": 6,
+      "bitwise_merge_depth": 14,
+      "distance_4096": 0,
+      "logits_4096": [
+        -6.950943470001221,
+        -6.950943470001221,
+        -6.950943470001221
+      ]
+    }
+  },
+  "pool": {
+    "42": {
+      "sufficient_margins": [
+        6.058034420013428,
+        5.4580397605896,
+        4.352602005004883
+      ]
+    },
+    "43": {
+      "sufficient_margins": [
+        4.500209808349609,
+        5.318032264709473,
+        2.5424001216888428
+      ]
+    },
+    "44": {
+      "sufficient_margins": [
+        2.6447103023529053,
+        5.739983081817627,
+        -3.6684410572052
+      ]
+    }
+  },
+  "notes": "Pool sufficient margins: minimum valid pair score, negative maximum missing-target score, negative maximum concrete mismatch score when target arity exceeds pattern arity. Lower-target-arity mismatch forces a missing child. Fixed grammar only. Unary failure depth checked from depth 3; leaf readout not always valid."
+}

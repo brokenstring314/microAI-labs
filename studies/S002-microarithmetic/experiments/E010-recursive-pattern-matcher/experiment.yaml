@@ -1,0 +1,27 @@
+schema_version: 1
+id: E010
+study_id: S002
+title: Recursive and pooled neural tree-pattern matching
+status: exploratory
+research:
+  question: Can shared tiny networks match unseen patterns and extrapolate depth?
+  hypothesis: Local symbol alignment and reusable computation permit structural generalization.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [classification]
+  capabilities: [compositional_reasoning, systematic_generalization]
+  modalities: [symbolic]
+  architectures: [mlp, custom]
+  training_methods: [supervised]
+model:
+  model_ids: [M006, M007]
+  trainable_parameters_max: 713
+data:
+  dataset_ids: [D006]
+evaluation:
+  benchmark_ids: [B004]
+  primary_metrics: [classification_accuracy, paired_correctness, depth_generalization]
+resources:
+  device: cpu
+  other_budget: 640 updates and 325120 aligned-cell visits per run
+notes: "Post hoc dynamics and finite score conditions explicitly exploratory."

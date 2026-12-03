@@ -1,0 +1,122 @@
+{
+  "id": "R029",
+  "arm": "recursive",
+  "seed": 43,
+  "model_id": "M006",
+  "parameters": 713,
+  "epochs": 32,
+  "updates": 640,
+  "aligned_cell_visits": 325120,
+  "seconds": 2.1874237150000226,
+  "peak_rss_kib": 334620,
+  "history_columns": [
+    "epoch",
+    "train_correct_of_1280",
+    "validation_correct_of_384",
+    "loss_rounded"
+  ],
+  "history": [
+    [
+      1,
+      773,
+      226,
+      0.6881005
+    ],
+    [
+      2,
+      865,
+      249,
+      0.6536841
+    ],
+    [
+      4,
+      1115,
+      327,
+      0.4588688
+    ],
+    [
+      8,
+      1175,
+      359,
+      0.1573535
+    ],
+    [
+      16,
+      1279,
+      384,
+      0.0127269
+    ],
+    [
+      32,
+      1280,
+      384,
+      0.0017974
+    ]
+  ],
+  "test_unseen": [
+    512,
+    512
+  ],
+  "primary_depths": [
+    4,
+    6,
+    8,
+    16,
+    32,
+    64
+  ],
+  "branch_correct": [
+    96,
+    96,
+    96,
+    96,
+    96,
+    96
+  ],
+  "branch_n_per_depth": 96,
+  "chain_correct": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "chain_n_per_depth": 4,
+  "posthoc_depths": [
+    128,
+    256
+  ],
+  "posthoc_branch_correct": [
+    48,
+    48
+  ],
+  "posthoc_branch_n_per_depth": 48,
+  "posthoc_chain_correct": [
+    2,
+    2
+  ],
+  "posthoc_chain_n_per_depth": 4,
+  "posthoc_full_binary_depth6_and8": [
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      32
+    ]
+  ],
+  "exhaustive_positive": [
+    1374,
+    1374
+  ],
+  "exhaustive_negative": [
+    12168,
+    12168
+  ],
+  "checkpoint_sha256": "a503e8af82ba7ac48dcd2bbfb81b1ed43c5e1ca1fa68c413194ef2c9da7f9bc7",
+  "source_sha256": "f9aebace224adff39105129ea1617ad015cf85069a92a67dc61440fec8315d08",
+  "data_sha256": "622e3dea1f2c49a18d70b8606482342b75270078b6f8741c5b664dc2fc1f9d5f",
+  "archive_sha256": "f7c205053ce849b534297e5165ae63bde5cce37d6d7d4a2464c71da06cf4d645"
+}

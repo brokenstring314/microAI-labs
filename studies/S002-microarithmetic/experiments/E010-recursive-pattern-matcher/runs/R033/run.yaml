@@ -1,0 +1,25 @@
+schema_version: 1
+id: R033
+experiment_id: E010
+study_id: S002
+model_id: M007
+status: completed
+base_commit: 7db2e51642fb1a0fc3e1d01eedf062e837896d44
+seed: 44
+trainable_parameters: 329
+epochs: 32
+optimizer_updates: 640
+aligned_cell_visits: 325120
+python: "3.13.5"
+torch: "2.10.0+cpu"
+hardware: x86_64 CPU
+threads: 1
+precision: float32
+wall_time_seconds: 1.6551517850000437
+peak_rss_kib: 335144
+checkpoint_sha256: c74c30af996664dff62a3de0c65e0a4078129eb62838e7df3bff758efed3db70
+source_sha256: f9aebace224adff39105129ea1617ad015cf85069a92a67dc61440fec8315d08
+data_sha256: 622e3dea1f2c49a18d70b8606482342b75270078b6f8741c5b664dc2fc1f9d5f
+archive_sha256: f7c205053ce849b534297e5165ae63bde5cce37d6d7d4a2464c71da06cf4d645
+artifact_location: conversation archive neural_rule_matcher_phase2.zip; not committed
+notes: "Public exploratory pilot; model trained in local workspace, source archived by checksum. Exact hardware model and UTC start unavailable."

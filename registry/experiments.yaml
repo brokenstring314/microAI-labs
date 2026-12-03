@@ -53,3 +53,10 @@ experiments:
     title: "Rule-conditioned neural matcher phase 1"
     path: studies/S002-microarithmetic/experiments/E009-rule-conditioned-matcher/
     status: exploratory
+
+  - id: E010
+    study_id: S002
+    slug: recursive-pattern-matcher
+    title: "Recursive and pooled neural tree-pattern matching"
+    path: studies/S002-microarithmetic/experiments/E010-recursive-pattern-matcher/
+    status: exploratory

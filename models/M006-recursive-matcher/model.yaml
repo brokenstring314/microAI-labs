@@ -1,0 +1,20 @@
+id: M006
+slug: recursive-matcher
+name: Recursive Matcher
+status: exploratory
+architecture:
+  type: shared_recursive_mlp
+  symbol_embedding: [5, 8]
+  cell: [32, 16, 8]
+  head: [8, 1]
+  activation: tanh
+parameters:
+  trainable: 713
+  frozen: 0
+training:
+  epochs: 32
+  seeds: [42,43,44]
+  optimizer: AdamW
+  learning_rate: 0.003
+  batch_size: 64
+  loss: binary_cross_entropy_with_logits

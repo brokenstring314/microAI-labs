@@ -1,0 +1,18 @@
+schema_version: 1
+id: D006
+name: Tree-pattern pairs
+version: "1.0"
+kind: synthetic
+generator:
+  experiment_id: E010
+  archive: neural_rule_matcher_phase2.zip
+  seed: 20261203
+  diagnostic_seed: 20261204
+  source_sha256: f9aebace224adff39105129ea1617ad015cf85069a92a67dc61440fec8315d08
+data_sha256: 622e3dea1f2c49a18d70b8606482342b75270078b6f8741c5b664dc2fc1f9d5f
+splits:
+  train: 1280
+  validation: 384
+  test_unseen: 512
+  ood: 600 primary rows (6 depths, 96 branch plus 4 unary each)
+notes: public exploratory, duplicate rows within split retained

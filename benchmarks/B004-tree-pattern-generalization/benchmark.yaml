@@ -1,0 +1,7 @@
+schema_version: 1
+id: B004
+name: Tree-pattern generalization
+dataset_ids: [D006]
+status: exploratory
+metrics: [accuracy, positive_accuracy, negative_accuracy, paired_correctness]
+notes: "Public primary and post hoc panels reported separately."

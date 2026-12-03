@@ -16,3 +16,9 @@ benchmarks:
     name: "Controlled Peano Generalization Diagnostic v2"
     path: benchmarks/B003-peano-generalization-diagnostic/
     status: exploratory
+
+  - id: B004
+    slug: tree-pattern-generalization
+    name: "Tree-pattern generalization"
+    path: benchmarks/B004-tree-pattern-generalization/
+    status: exploratory
