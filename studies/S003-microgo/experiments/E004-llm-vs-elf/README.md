@@ -77,3 +77,7 @@ python -m unittest discover -s tests -v
 ## Latest archived game snapshot
 
 E004-G001: [R008](runs/R008/README.md), 16 plies, next Black 17. Copy its game.json and game.sgf into a writable directory outside the experiment and resume with play.py (without --from-pilot). White used 64 MCTS iterations at plies 14 and 16; earlier plies used 32. Keep R005 and R008 immutable.
+
+## Game snapshot update — 2026-12-03
+
+E004-G001: [R047](runs/R047/README.md), 20 plies, next Black 21. Copy its game.json and game.sgf into a writable workspace; continue at 64 simulations, 5 threads. Preserve R005, R008 and R047.

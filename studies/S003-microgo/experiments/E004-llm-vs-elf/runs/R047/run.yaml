@@ -1,0 +1,32 @@
+schema_version: 1
+id: R047
+experiment_id: E004
+status: exploratory
+created_utc: "2026-12-03T03:30:09.623144+00:00"
+game_id: E004-G001
+parent_run: R008
+source:
+  commit: "cbd4947c36744b21fa24c88f61111a98c7642b37"
+  engine_sha256: e79343b9818eab32716cb2fe9b2455014e0683a540e335c9840e7bb97def3554
+  notes: "Executed original R005 engine directly via temporary continuation script, using load() and search(model,state,64). No engine modifications."
+environment:
+  os: Linux chat sandbox
+  framework: "PyTorch 2.10.0+cpu; NumPy 2.3.5"
+  hardware: CPU, 5 torch threads
+  precision: FP32 ELF
+resources:
+  frozen_parameters: 24021352
+  steps: 4
+  configured_mcts_iterations: 128
+  elf_search_seconds: 7.7689
+  wall_time_seconds: null
+evaluation:
+  metrics_file: metrics.json
+artifacts:
+  - path: game.json
+    sha256: b9db48f481a8a4f306a9925db5af6783a65b19e7ee856d37c8dba8df9d21f465
+  - path: game.sgf
+    sha256: 06d606db70d6aa8a6276ebbf7e77f170ec8ca1568e9090edd12ce5b69448da02
+  - path: "external:pretrained-go-19x19-v2.bin"
+    sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+notes: "Game incomplete; CPU port not validated against official implementation. Same 64 simulation budget as R008."
