@@ -1,15 +1,14 @@
 # E012 — Adaptive Information Injection / 自适应信息注入
 
-**Status: exploratory; partial pilot executed, B44 mechanism tracing closed.** Independent research branch of S002, not PeanoPolicy V3.
+**Status: closed at owner's request; exploratory partial pilot completed.** Independent research branch of S002, not PeanoPolicy V3. Further research direction is handed over to another AI.
 
-- [DESIGN.md](DESIGN.md): original preregistered plan, retained unchanged.
-- [pilot-config.yaml](pilot-config.yaml): original proposed pilot defaults, retained unchanged.
-- [RELATED_WORK.md](RELATED_WORK.md): literature and prospective mechanisms.
-- [report.md](report.md): Stage 0, B2, B4/B025 and initial frozen B mechanism audit.
-- [MECHANISM_CLOSURE.md](MECHANISM_CLOSURE.md): four subsequent frozen audits, reproduction instructions, archive digests, counterexamples, and closing interpretation.
+- [HANDOFF.md](HANDOFF.md): final results, archive inventory, reproduction handoff, completed and unexecuted work.
+- [DESIGN.md](DESIGN.md) and [pilot-config.yaml](pilot-config.yaml): original plan, unchanged.
+- [RELATED_WORK.md](RELATED_WORK.md): earlier literature notes.
+- [report.md](report.md): Stage0, B2, B4/B025 and initial frozen B audit.
+- [MECHANISM_CLOSURE.md](MECHANISM_CLOSURE.md): subsequent four frozen audits and counterexamples.
+- [STAGE1_B5_REPORT.md](STAGE1_B5_REPORT.md): B5/B5-R matched six-run pilot.
 
-Stage 0 completed 84 frozen fusion configurations and 336 perturbation trajectories. Nine fresh 32-epoch runs (B2, B4 and additional fixed-.25 control B025, seeds42/43/44) completed. Initial frozen audit recorded 252 state traces, 66 interventions and 324 depth-addressing evaluations. B5/B6/B7 remain pending.
+Fifteen fresh 32-epoch runs completed. Original additive B remains the strongest joint historical baseline; no new arm demonstrates comprehensive improvement. Mechanistic findings support distributed recurrent computation but do not establish a unique reasoning circuit or strict emergence. Public exploratory diagnostics are not sealed confirmation.
 
-Original additive B leads the joint historical outcomes. Targeted accumulator and edge ablations, restoration, token-conditioned downstream masks and final paired-expression interventions support distributed recurrent computation, not a unique counter or legality circuit. The final panel corrects the earlier illegal-only suppression hypothesis and reveals a shared RIGHT preference across all three seeds. See closure report for scope and limitations. No strict emergence claim: lack of a complete local explanation does not establish a phase transition or irreducibility.
-
-Close incremental B44 tracing. Future direction: residual-preserving adaptive injection and structurally balanced navigation training/evaluation; register new arms before execution. No training or ablation is implied by this documentation update. Full ZIP archives remain external to Git; see reports for exact hashes. Individual run IDs remain pending registration; preserve immutable historical results.
+B6/B7 and proposed residual variants were not executed. E013 has not been initiated. No new run IDs allocated. Full ZIPs remain external to Git; the handoff inventory records verified SHA256 digests and the combined archive. No additional experiments or direction selection is implied by this closure.
