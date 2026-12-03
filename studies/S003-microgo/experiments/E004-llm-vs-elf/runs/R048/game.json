@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "game_id": "E004-G001",
+  "source_run": "R005",
+  "status": "in_progress",
+  "result": null,
+  "llm_color": "black",
+  "created_utc": "2026-12-02T06:02:46.756920+00:00",
+  "moves": [
+    "D4",
+    "Q16",
+    "Q4",
+    "D16",
+    "R14",
+    "C3",
+    "C4",
+    "D3",
+    "E3",
+    "E2",
+    "F3",
+    "F2",
+    "G3",
+    "G2",
+    "E4",
+    "R15",
+    "Q14",
+    "O16",
+    "F17",
+    "C13",
+    "R10",
+    "L17",
+    "H17",
+    "E17"
+  ],
+  "events": [
+    {
+      "ply": 13,
+      "color": "black",
+      "utc": "2026-12-02T06:02:46.757534+00:00",
+      "actor": "manual",
+      "move": "G3"
+    },
+    {
+      "ply": 14,
+      "color": "white",
+      "utc": "2026-12-02T06:02:46.757824+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 4.68,
+      "move": "G2"
+    },
+    {
+      "ply": 15,
+      "color": "black",
+      "utc": "2026-12-02T06:03:03.052514+00:00",
+      "actor": "manual",
+      "move": "E4"
+    },
+    {
+      "ply": 16,
+      "color": "white",
+      "utc": "2026-12-02T06:03:03.052951+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 4.6674,
+      "move": "R15"
+    },
+    {
+      "ply": 17,
+      "color": "black",
+      "utc": "2026-12-03T03:30:09.623144+00:00",
+      "actor": "manual",
+      "move": "Q14"
+    },
+    {
+      "ply": 18,
+      "color": "white",
+      "utc": "2026-12-03T03:30:10.057614+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 3.8508,
+      "move": "O16"
+    },
+    {
+      "ply": 19,
+      "color": "black",
+      "utc": "2026-12-03T03:30:27.333446+00:00",
+      "actor": "manual",
+      "move": "F17"
+    },
+    {
+      "ply": 20,
+      "color": "white",
+      "utc": "2026-12-03T03:30:27.583651+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 3.9181,
+      "move": "C13"
+    },
+    {
+      "ply": 21,
+      "color": "black",
+      "utc": "2026-12-03T04:59:50.657687+00:00",
+      "actor": "manual",
+      "move": "R10"
+    },
+    {
+      "ply": 22,
+      "color": "white",
+      "utc": "2026-12-03T04:59:56.248580+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 5.3459,
+      "move": "L17"
+    },
+    {
+      "ply": 23,
+      "color": "black",
+      "utc": "2026-12-03T05:00:06.309711+00:00",
+      "actor": "manual",
+      "move": "H17"
+    },
+    {
+      "ply": 24,
+      "color": "white",
+      "utc": "2026-12-03T05:00:12.176100+00:00",
+      "actor": "elf",
+      "simulations": 64,
+      "threads": 5,
+      "seconds": 5.6371,
+      "move": "E17"
+    }
+  ],
+  "attempts": [],
+  "weight_sha256": "b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f",
+  "engine": "R005 legacy CPU port"
+}

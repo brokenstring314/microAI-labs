@@ -1,0 +1,31 @@
+schema_version: 1
+id: R048
+experiment_id: E004
+status: exploratory
+created_utc: "2026-12-03T04:59:50.657687+00:00"
+game_id: E004-G001
+parent_run: R047
+source:
+  commit: "cbd4947c36744b21fa24c88f61111a98c7642b37"
+  engine_sha256: e79343b9818eab32716cb2fe9b2455014e0683a540e335c9840e7bb97def3554
+  notes: "Original engine directly invoked by temporary continuation script; no engine modifications."
+environment:
+  os: Linux chat sandbox
+  hardware: CPU, 5 torch threads
+  precision: FP32 ELF
+resources:
+  frozen_parameters: 24021352
+  steps: 4
+  configured_mcts_iterations: 128
+  elf_search_seconds: 10.983
+  wall_time_seconds: null
+evaluation:
+  metrics_file: metrics.json
+artifacts:
+  - path: game.json
+    sha256: 28403a8b2d0ac86701ccda3eec44a07c5df3609ba764d5bb2fa648eb74d8e42d
+  - path: game.sgf
+    sha256: 6c5290b77d731b583b1e1d57167e49c4a333c4ace31654a378f705dba27c58c7
+  - path: "external:pretrained-go-19x19-v2.bin"
+    sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+notes: "Game incomplete; original CPU port not validated against official implementation. Same 64 iterations as R047."
