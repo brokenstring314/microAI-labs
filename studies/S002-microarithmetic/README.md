@@ -56,3 +56,7 @@ R012–R015: native seed-42 controlled pilot; see E007 report. Multi-positive su
 ## Neural matcher phase 2
 
 [E010](experiments/E010-recursive-pattern-matcher/README.md) compares 713-parameter learned recursion with 329-parameter explicit min pooling on unseen tree patterns. Frozen diagnostic reveals seed-dependent unary state collapse and finite fixed-signature pool conditions. No repeated variables, substitution or proof rollout. All six runs and limitations recorded.
+
+## PeanoPolicy memory readout
+
+[E011](experiments/E011-peano-memory-readout/README.md) compares parameter-matched A/B/C/D recurrent readout variants. At 32 epochs repeated global injection B outperforms A and both attention arms in public diagnostics. R034–R045 preserve three seeds per arm; generic tree addressing not solved.

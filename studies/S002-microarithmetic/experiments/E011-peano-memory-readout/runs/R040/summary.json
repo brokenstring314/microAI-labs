@@ -1,0 +1,63 @@
+{
+  "id": "R040",
+  "arm": "C",
+  "seed": 42,
+  "epoch8": {
+    "local_test": [
+      72,
+      100
+    ],
+    "proof_test": [
+      8,
+      24
+    ],
+    "old_test": [
+      0,
+      64
+    ],
+    "right_probe": [
+      0,
+      14
+    ]
+  },
+  "epoch32": {
+    "train": [
+      355,
+      405
+    ],
+    "validation": [
+      76,
+      100
+    ],
+    "local_test": [
+      80,
+      100
+    ],
+    "proof_validation": [
+      9,
+      24
+    ],
+    "proof_test": [
+      9,
+      24
+    ],
+    "old_test": [
+      0,
+      64
+    ],
+    "old_verified_steps": 38,
+    "right_rule_pair": [
+      14,
+      14
+    ],
+    "right_probe": [
+      0,
+      14
+    ],
+    "loss": 0.3909467624930235
+  },
+  "continuation_seconds": 289.43891311900006,
+  "epoch32_sha256": "def997e8f7809be86584a2d77a77d70b9a7366fd41b184f4b634ff6d426ac82c",
+  "resume_sha256": "2ed985b08c91e5af3f7139eeac6b6c3013327183e036af0bc086ea9925ae7052",
+  "archive_sha256": "14a2d3c923cd09b65e7e7ec2dea6be65aa04e163b7ffa1220d9a66ebad947d0a"
+}

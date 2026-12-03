@@ -1,0 +1,63 @@
+{
+  "id": "R045",
+  "arm": "D",
+  "seed": 44,
+  "epoch8": {
+    "local_test": [
+      67,
+      100
+    ],
+    "proof_test": [
+      2,
+      24
+    ],
+    "old_test": [
+      0,
+      64
+    ],
+    "right_probe": [
+      0,
+      14
+    ]
+  },
+  "epoch32": {
+    "train": [
+      381,
+      405
+    ],
+    "validation": [
+      89,
+      100
+    ],
+    "local_test": [
+      83,
+      100
+    ],
+    "proof_validation": [
+      13,
+      24
+    ],
+    "proof_test": [
+      13,
+      24
+    ],
+    "old_test": [
+      0,
+      64
+    ],
+    "old_verified_steps": 0,
+    "right_rule_pair": [
+      14,
+      14
+    ],
+    "right_probe": [
+      12,
+      14
+    ],
+    "loss": 0.2563326754249059
+  },
+  "continuation_seconds": 258.996542975,
+  "epoch32_sha256": "ba3d927f4aee8b528ceaeca444acd71cbcafcc38169eea2b010e2637ada86360",
+  "resume_sha256": "ea9d38089d0d235e082a1bd2d4147ae1785f9d85c6c9102ae5cfc17ffb9fd1b7",
+  "archive_sha256": "14a2d3c923cd09b65e7e7ec2dea6be65aa04e163b7ffa1220d9a66ebad947d0a"
+}

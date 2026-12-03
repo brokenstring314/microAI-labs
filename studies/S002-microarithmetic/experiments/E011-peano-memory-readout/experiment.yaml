@@ -1,0 +1,19 @@
+schema_version: 1
+id: E011
+study_id: S002
+title: PeanoPolicy recurrent memory-readout comparison
+status: exploratory
+model:
+  base_model_id: M002
+  variants: [A, B, C, D]
+  trainable_parameters: 9937
+data:
+  dataset_ids: [D005]
+evaluation:
+  benchmark_ids: [B002]
+  primary_metrics: [local_legality, verified_completion, right_address_probe]
+resources:
+  device: cpu
+  updates_per_run: 832
+  candidate_scores_per_run: 572096
+notes: "Parameter-matched readout variants, not a version release; public diagnostics, unequal FLOPs."

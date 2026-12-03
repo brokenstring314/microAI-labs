@@ -60,3 +60,10 @@ experiments:
     title: "Recursive and pooled neural tree-pattern matching"
     path: studies/S002-microarithmetic/experiments/E010-recursive-pattern-matcher/
     status: exploratory
+
+  - id: E011
+    study_id: S002
+    slug: peano-memory-readout
+    title: "PeanoPolicy recurrent memory-readout comparison"
+    path: studies/S002-microarithmetic/experiments/E011-peano-memory-readout/
+    status: exploratory

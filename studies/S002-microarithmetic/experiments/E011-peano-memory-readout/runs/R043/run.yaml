@@ -1,0 +1,19 @@
+schema_version: 1
+id: R043
+experiment_id: E011
+status: completed
+base_commit: f1d740a7e5e3919df6e136dfb10b5f8b595eb5f4
+base_model_id: M002
+arm: D
+seed: 42
+parameters_trainable: 9937
+resume_epoch: 8
+final_epoch: 32
+cumulative_updates: 832
+cumulative_candidate_scores: 572096
+continuation_seconds: 274.65177913800017
+source_sha256: 8cf6ffe7508f893586bd9d8294d1bac51e7688b0f617d63ed85f531d3e9bb748
+checkpoint_sha256: 912f1665e383b14dbe6f7fffac4b24f91675f22894649edc33e1fcf88729a723
+resume_sha256: 82f2a64b9e54e423b05feb6b9e4597405304a0bd26fe830d5d0aa4eafdd7ed1a
+archive_sha256: 14a2d3c923cd09b65e7e7ec2dea6be65aa04e163b7ffa1220d9a66ebad947d0a
+artifact_location: conversation archive peano_attention_abcd_epoch32.zip
