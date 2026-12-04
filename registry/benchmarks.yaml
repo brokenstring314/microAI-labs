@@ -28,3 +28,9 @@ benchmarks:
     name: "MicroFormal difficulty and deduction benchmark v0.1"
     path: benchmarks/B005-formal-difficulty/
     status: exploratory
+
+  - id: B006
+    slug: formal-capabilities
+    name: "MicroFormal capability benchmark v0.2"
+    path: benchmarks/B006-formal-capabilities/
+    status: exploratory
