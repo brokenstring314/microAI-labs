@@ -1,6 +1,6 @@
 # E019 — Process learning and reasoning internalization
 
-**Status: planned (design started 2026-12-04).** Successor hypothesis to [E018 final report](../E018-gru-failure-diagnostics/FINAL_REPORT.md), within S004 MicroFormal. No training or generated dataset yet. Historical B, E016–E018 models and B005/B006 remain unchanged.
+**Status: planned (design started 2026-12-04).** Successor hypothesis to [E018 final report](../E018-gru-failure-diagnostics/FINAL_REPORT.md), within S004 MicroFormal. No neural training or frozen dataset yet; exploratory conversation-side corpus/import pilots are documented in the proof-first supplement. Historical B, E016–E018 models and B005/B006 remain unchanged.
 
 ## Research question
 
@@ -16,4 +16,4 @@ Approve and freeze data specification, independent split manifest, inference int
 
 ## Current next step
 
-Design and validate a small trajectory corpus in the Hilbert setting: verified substitutions and MP chains, multiple derivations per family, matched valid/invalid trajectories, independent endpoint and structural holdouts. Inspect samples and compare zero-parameter baselines before selecting the model. No training started.
+Follow the owner-approved [proof-first corpus design recommendations](PROOF_CORPUS_DESIGN.md). First reproduce and persist the pmGenerator proof bank, diversify complete proofs and alternative derivations, then build matched error/repair and counterfactual data, supervision views, and difficulty/scale panels. Audit independent splits before freezing the corpus. Elementary computation traces (unification internals, traversal, copying, comparison) are deferred; existing AX substitutions and MP dependencies remain in proof-level records. No training started.
