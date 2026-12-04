@@ -17,3 +17,7 @@ Approve and freeze data specification, independent split manifest, inference int
 ## Current next step
 
 Follow the owner-approved [proof-first corpus design recommendations](PROOF_CORPUS_DESIGN.md). First reproduce and persist the pmGenerator proof bank, diversify complete proofs and alternative derivations, then build matched error/repair and counterfactual data, supervision views, and difficulty/scale panels. Audit independent splits before freezing the corpus. Elementary computation traces (unification internals, traversal, copying, comparison) are deferred; existing AX substitutions and MP dependencies remain in proof-level records. No training started.
+
+## A1 implementation status
+
+See [A1 proof bank build and audit](PROOF_BANK_A1.md), [generator](build-proof-bank.mjs), and [verified statistics](proof-bank-summary.json). The pinned import and native constructor pilot produced 1,024 valid certificates in V8; full local export remains pending. All records remain quarantined, without frozen splits or augmentation. Next: A2 alternative derivations and shared dependency structures, then subsequent proof-first work packages. No neural training.
