@@ -29,3 +29,7 @@ See [A2 alternative derivations and shared dependencies](PROOF_ALTERNATIVES_A2.m
 ## A3 implementation status
 
 See [A3 proof errors and repairs](PROOF_ERRORS_A3.md), [generator](build-proof-errors.mjs), and [statistics](proof-errors-summary.json). All 1,590 A1+A2 parents covered; 6,228 matched pairs (12,456 observations), 6,228 verified repairs and 2,514 alternate whole-proof witnesses. Distinguish invalid proof from false theorem, and wrong goal from an invalid line. Position skew, duplicate controls and further shortcut audits remain; IDs/export order permuted and IDs excluded from model features. Native CLI export and final splits pending. Next: A4 matched counterfactual proof tasks. No neural training.
+
+## A4 implementation status
+
+See [A4 counterfactual proof tasks](PROOF_COUNTERFACTUALS_A4.md), [generator](build-proof-counterfactuals.mjs), and [statistics](proof-counterfactuals-summary.json). 224 matched panels, 928 observations (800 exact distinct), 96 verified semantic countermodels, 128 goal-switch panels with disjoint MP action sets and 352 label-preserving pairs. All bounded negatives separately proved globally; no false-theorem labels. Native CLI export, broader counterfactual families and final split audit pending. Next: A5 aligned supervision views. No neural training.
