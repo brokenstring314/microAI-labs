@@ -1,0 +1,3 @@
+# R051 — B006 v0.2 generated benchmark
+
+E015, exploratory, deterministic seed 20261204, V8, no GPU, API model, training, or optimizer. Base generator commit 83e8c1333d5bf9dad03a48f232b05b239e92a8c8; enrichment e6cd246a6e3ebb0ae8fceab84fe9f1f235518a0f; import guard bfba77a5aa90fce960c6cf5f2121e664f75e149d; archive complete 7149af6fa7876ce20f5677875dbe207d9600eb0e. Core blob d3600ec23b89358486f22786d744ebb6c649e779. See ../../summary-v02.json and ../../direct-baseline.json. Source-regeneration checked, 2120 tasks, 560 verified derivation witnesses, 250 standalone countermodels, 60 law-ablation countermodel pairs. No native Node execution or wall-time/memory measurement. Public calibration, not independent evaluation.
