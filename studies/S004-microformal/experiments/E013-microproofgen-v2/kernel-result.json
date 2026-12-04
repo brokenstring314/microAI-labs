@@ -1,0 +1,1681 @@
+{
+  "summary": {
+    "tests": 11,
+    "checks": [
+      "Hilbert identity",
+      "Hilbert truth tables",
+      "illegal MP and schema binding",
+      "tamper and wrong system",
+      "pure equality rules and no hidden algebra laws",
+      "configured repeated-variable rule",
+      "explicit fresh binding only",
+      "nontrivial equality instantiation",
+      "all ten RA axioms in full relation algebra on two elements",
+      "derived RA left distributivity",
+      "resource and malformed input bounds"
+    ],
+    "hilbert_truth_assignments": 24,
+    "ra_finite_assignments": 13600,
+    "hilbert_identity_steps": 5,
+    "ra_derived_rewrites": 11,
+    "trainable_parameters": 0
+  },
+  "certificates": {
+    "hilbert_identity": {
+      "version": 2,
+      "system": {
+        "id": "hilbert-classical-v1",
+        "kind": "hilbert",
+        "signature": {
+          "bot": 0,
+          "imp": 2
+        },
+        "axioms": [
+          {
+            "id": "AX1",
+            "formula": [
+              "imp",
+              "?x",
+              [
+                "imp",
+                "?y",
+                "?x"
+              ]
+            ]
+          },
+          {
+            "id": "AX2",
+            "formula": [
+              "imp",
+              [
+                "imp",
+                "?x",
+                [
+                  "imp",
+                  "?y",
+                  "?z"
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "imp",
+                  "?x",
+                  "?y"
+                ],
+                [
+                  "imp",
+                  "?x",
+                  "?z"
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "AX3",
+            "formula": [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  "?x",
+                  [
+                    "bot"
+                  ]
+                ],
+                [
+                  "imp",
+                  "?y",
+                  [
+                    "bot"
+                  ]
+                ]
+              ],
+              [
+                "imp",
+                "?y",
+                "?x"
+              ]
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": {
+            "op": "AX",
+            "axiom": "AX1",
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ],
+              "?y": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "formula": [
+              "imp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "AX",
+            "axiom": "AX2",
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ],
+              "?y": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ],
+              "?z": [
+                "v",
+                "p"
+              ]
+            }
+          },
+          "judgement": {
+            "formula": [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "MP",
+            "p": 0,
+            "q": 1
+          },
+          "judgement": {
+            "formula": [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "AX",
+            "axiom": "AX1",
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ],
+              "?y": [
+                "v",
+                "p"
+              ]
+            }
+          },
+          "judgement": {
+            "formula": [
+              "imp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "MP",
+            "p": 3,
+            "q": 2
+          },
+          "judgement": {
+            "formula": [
+              "imp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "p"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "equational": {
+      "version": 2,
+      "system": {
+        "id": "equality-free-v1",
+        "kind": "equality",
+        "signature": {
+          "f": 1,
+          "g": 1,
+          "mul": 2,
+          "e": 0
+        },
+        "axioms": []
+      },
+      "steps": [
+        {
+          "action": {
+            "op": "REFL",
+            "term": [
+              "v",
+              "p"
+            ]
+          },
+          "judgement": {
+            "lhs": [
+              "v",
+              "p"
+            ],
+            "rhs": [
+              "v",
+              "p"
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "INST",
+            "p": 0,
+            "subst": {
+              "p": [
+                "v",
+                "q"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "v",
+              "q"
+            ],
+            "rhs": [
+              "v",
+              "q"
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "CONG",
+            "symbol": "mul",
+            "premises": [
+              0,
+              1
+            ]
+          },
+          "judgement": {
+            "lhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ],
+            "rhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "SYM",
+            "p": 2
+          },
+          "judgement": {
+            "lhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ],
+            "rhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "TRANS",
+            "p": 2,
+            "q": 3
+          },
+          "judgement": {
+            "lhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ],
+            "rhs": [
+              "mul",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "v",
+                "q"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "ra_left_distributivity": {
+      "version": 2,
+      "system": {
+        "id": "tarski-ra-v1",
+        "kind": "equality",
+        "signature": {
+          "join": 2,
+          "neg": 1,
+          "comp": 2,
+          "conv": 1,
+          "id": 0
+        },
+        "axioms": [
+          {
+            "id": "RA1",
+            "lhs": [
+              "join",
+              "?x",
+              "?y"
+            ],
+            "rhs": [
+              "join",
+              "?y",
+              "?x"
+            ]
+          },
+          {
+            "id": "RA2",
+            "lhs": [
+              "join",
+              "?x",
+              [
+                "join",
+                "?y",
+                "?z"
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "join",
+                "?x",
+                "?y"
+              ],
+              "?z"
+            ]
+          },
+          {
+            "id": "RA3",
+            "lhs": [
+              "join",
+              [
+                "neg",
+                [
+                  "join",
+                  [
+                    "neg",
+                    "?x"
+                  ],
+                  [
+                    "neg",
+                    "?y"
+                  ]
+                ]
+              ],
+              [
+                "neg",
+                [
+                  "join",
+                  [
+                    "neg",
+                    "?x"
+                  ],
+                  "?y"
+                ]
+              ]
+            ],
+            "rhs": "?x"
+          },
+          {
+            "id": "RA4",
+            "lhs": [
+              "comp",
+              "?x",
+              [
+                "comp",
+                "?y",
+                "?z"
+              ]
+            ],
+            "rhs": [
+              "comp",
+              [
+                "comp",
+                "?x",
+                "?y"
+              ],
+              "?z"
+            ]
+          },
+          {
+            "id": "RA5",
+            "lhs": [
+              "comp",
+              [
+                "join",
+                "?x",
+                "?y"
+              ],
+              "?z"
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                "?x",
+                "?z"
+              ],
+              [
+                "comp",
+                "?y",
+                "?z"
+              ]
+            ]
+          },
+          {
+            "id": "RA6",
+            "lhs": [
+              "comp",
+              "?x",
+              [
+                "id"
+              ]
+            ],
+            "rhs": "?x"
+          },
+          {
+            "id": "RA7",
+            "lhs": [
+              "conv",
+              [
+                "conv",
+                "?x"
+              ]
+            ],
+            "rhs": "?x"
+          },
+          {
+            "id": "RA8",
+            "lhs": [
+              "conv",
+              [
+                "join",
+                "?x",
+                "?y"
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "conv",
+                "?x"
+              ],
+              [
+                "conv",
+                "?y"
+              ]
+            ]
+          },
+          {
+            "id": "RA9",
+            "lhs": [
+              "conv",
+              [
+                "comp",
+                "?x",
+                "?y"
+              ]
+            ],
+            "rhs": [
+              "comp",
+              [
+                "conv",
+                "?y"
+              ],
+              [
+                "conv",
+                "?x"
+              ]
+            ]
+          },
+          {
+            "id": "RA10",
+            "lhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "conv",
+                  "?x"
+                ],
+                [
+                  "neg",
+                  [
+                    "comp",
+                    "?x",
+                    "?y"
+                  ]
+                ]
+              ],
+              [
+                "neg",
+                "?y"
+              ]
+            ],
+            "rhs": [
+              "neg",
+              "?y"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": {
+            "op": "REFL",
+            "term": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ]
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 0,
+            "axiom": "RA7",
+            "direction": "reverse",
+            "path": [],
+            "subst": {
+              "?x": [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "join",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "r"
+                  ]
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "conv",
+              [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "join",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 1,
+            "axiom": "RA9",
+            "direction": "forward",
+            "path": [
+              0
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ],
+              "?y": [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "conv",
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "join",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 2,
+            "axiom": "RA8",
+            "direction": "forward",
+            "path": [
+              0,
+              0
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "q"
+              ],
+              "?y": [
+                "v",
+                "r"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "conv",
+              [
+                "comp",
+                [
+                  "join",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 3,
+            "axiom": "RA5",
+            "direction": "forward",
+            "path": [
+              0
+            ],
+            "subst": {
+              "?x": [
+                "conv",
+                [
+                  "v",
+                  "q"
+                ]
+              ],
+              "?y": [
+                "conv",
+                [
+                  "v",
+                  "r"
+                ]
+              ],
+              "?z": [
+                "conv",
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "conv",
+              [
+                "join",
+                [
+                  "comp",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "comp",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 4,
+            "axiom": "RA8",
+            "direction": "forward",
+            "path": [],
+            "subst": {
+              "?x": [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "v",
+                    "q"
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ],
+              "?y": [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "v",
+                    "r"
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 5,
+            "axiom": "RA9",
+            "direction": "forward",
+            "path": [
+              0
+            ],
+            "subst": {
+              "?x": [
+                "conv",
+                [
+                  "v",
+                  "q"
+                ]
+              ],
+              "?y": [
+                "conv",
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ],
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 6,
+            "axiom": "RA9",
+            "direction": "forward",
+            "path": [
+              1
+            ],
+            "subst": {
+              "?x": [
+                "conv",
+                [
+                  "v",
+                  "r"
+                ]
+              ],
+              "?y": [
+                "conv",
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 7,
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              0,
+              0
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 8,
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              0,
+              1
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "q"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "q"
+                ]
+              ],
+              [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 9,
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              1,
+              0
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "q"
+                ]
+              ],
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "conv",
+                  [
+                    "conv",
+                    [
+                      "v",
+                      "r"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "action": {
+            "op": "REWRITE",
+            "p": 10,
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              1,
+              1
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "r"
+              ]
+            }
+          },
+          "judgement": {
+            "lhs": [
+              "comp",
+              [
+                "v",
+                "p"
+              ],
+              [
+                "join",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ],
+            "rhs": [
+              "join",
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "q"
+                ]
+              ],
+              [
+                "comp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "r"
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
