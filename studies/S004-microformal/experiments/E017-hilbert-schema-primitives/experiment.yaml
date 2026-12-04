@@ -1,0 +1,12 @@
+id: E017
+study_id: S004
+title: Hilbert schema matching and substitution primitives
+status: exploratory
+seeds: [42, 43, 44]
+epochs: 12
+models:
+  global: {trainable_parameters: 6017}
+  factored: {trainable_parameters: 742}
+scope: stage_1_only
+data_pairs: {train: 1200, validation: 180, test: 240, deeper: 240, novel: 240}
+artifact: external_conversation_zip
