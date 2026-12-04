@@ -1,0 +1,216 @@
+{
+  "direct": {
+    "H": {
+      "total": 160,
+      "trivial": 56,
+      "notDirect": 104,
+      "byGroup": {
+        "axiom": {
+          "total": 36,
+          "direct": 36
+        },
+        "identity": {
+          "total": 12,
+          "direct": 0
+        },
+        "nested_identity": {
+          "total": 12,
+          "direct": 0
+        },
+        "lift": {
+          "total": 12,
+          "direct": 0
+        },
+        "nested_lift": {
+          "total": 12,
+          "direct": 0
+        },
+        "contraction": {
+          "total": 12,
+          "direct": 0
+        },
+        "composition": {
+          "total": 12,
+          "direct": 0
+        },
+        "double_neg_intro": {
+          "total": 12,
+          "direct": 0
+        },
+        "iterated_weakening": {
+          "total": 20,
+          "direct": 0
+        },
+        "modus_ponens_chain": {
+          "total": 20,
+          "direct": 20
+        }
+      }
+    },
+    "E": {
+      "total": 200,
+      "trivial": 79,
+      "notDirect": 121,
+      "byGroup": {
+        "eq-COMM": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-ASSOC": {
+          "total": 10,
+          "direct": 4
+        },
+        "eq-IDEM": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-LEFT": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-RIGHT": {
+          "total": 10,
+          "direct": 4
+        },
+        "eq-MEDIAL": {
+          "total": 10,
+          "direct": 5
+        },
+        "eq-LD": {
+          "total": 10,
+          "direct": 3
+        },
+        "eq-RD": {
+          "total": 10,
+          "direct": 3
+        },
+        "eq-FLEX": {
+          "total": 10,
+          "direct": 7
+        },
+        "eq-LALT": {
+          "total": 10,
+          "direct": 8
+        },
+        "eq-RALT": {
+          "total": 10,
+          "direct": 7
+        },
+        "eq-CYCLE": {
+          "total": 10,
+          "direct": 5
+        },
+        "eq-semigroup": {
+          "total": 10,
+          "direct": 5
+        },
+        "eq-semilattice": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-flex-alt": {
+          "total": 10,
+          "direct": 7
+        },
+        "eq-distributive": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-involution": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-left-unit": {
+          "total": 10,
+          "direct": 3
+        },
+        "eq-right-unit": {
+          "total": 10,
+          "direct": 2
+        },
+        "eq-two-operation": {
+          "total": 10,
+          "direct": 4
+        }
+      }
+    },
+    "R": {
+      "total": 200,
+      "trivial": 112,
+      "notDirect": 88,
+      "byGroup": {
+        "primitive-RA1": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA2": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA3": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA4": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA5": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA6": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA7": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA8": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA9": {
+          "total": 10,
+          "direct": 10
+        },
+        "primitive-RA10": {
+          "total": 10,
+          "direct": 10
+        },
+        "multi_rule_context_walk": {
+          "total": 60,
+          "direct": 12
+        },
+        "derived-converse": {
+          "total": 20,
+          "direct": 0
+        },
+        "derived-context": {
+          "total": 10,
+          "direct": 0
+        },
+        "derived-distribution": {
+          "total": 10,
+          "direct": 0
+        }
+      }
+    }
+  },
+  "proofBounds": {
+    "H": {
+      "min": 1,
+      "max": 161
+    },
+    "E": {
+      "min": 1,
+      "max": 6
+    },
+    "R": {
+      "min": 1,
+      "max": 11
+    }
+  },
+  "scope": "all 560 derivation goals; exact axiom matching or reflexivity/one matched rewrite only; no search"
+}
