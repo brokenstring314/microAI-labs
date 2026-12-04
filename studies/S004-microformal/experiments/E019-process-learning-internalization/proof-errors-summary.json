@@ -145,5 +145,12 @@
     },
     "adjacentLabelTransitions": 6350,
     "alternateRepairCrossProvisionalGroup": 0
+  },
+  "additionalExactObservationAudit": {
+    "uniqueJoinIds": 12456,
+    "exactObservationLabelConflicts": 0,
+    "duplicatePositiveRows": 3132,
+    "uniqueGoalProofObservations": 9324,
+    "definition": "Exact JSON of [goal,steps]; system fixed. Counts exclude opaque IDs. Independently rerun fetched generator twice in V8."
   }
 }
