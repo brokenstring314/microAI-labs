@@ -1,0 +1,5056 @@
+{
+  "summary": {
+    "tests": 6,
+    "checks": [
+      "both shortest first actions in diamond",
+      "depth and state caps never imply impossibility",
+      "paired goals have disjoint first actions",
+      "same goal, same initial actions, different axioms",
+      "Hilbert pool discovery replays",
+      "relation algebra bounded reachable goal"
+    ],
+    "diamond_distance": 2,
+    "diamond_first_actions": 2,
+    "paired_goals": 1,
+    "hilbert": {
+      "unique": 56,
+      "axiom_instances": 45,
+      "mp_conclusions": 11,
+      "inspected": 4986,
+      "truncated": false,
+      "rounds": 2,
+      "attempts": 5000
+    },
+    "relation_distance": 1,
+    "trainable_parameters": 0
+  },
+  "examples": {
+    "diamond": {
+      "status": "shortest_within_bounds",
+      "distance": 2,
+      "first": [
+        {
+          "axiom": "ab",
+          "direction": "forward",
+          "path": [],
+          "subst": {}
+        },
+        {
+          "axiom": "ac",
+          "direction": "forward",
+          "path": [],
+          "subst": {}
+        }
+      ],
+      "certificate": {
+        "version": 2,
+        "system": {
+          "id": "diamond",
+          "kind": "equality",
+          "signature": {
+            "a": 0,
+            "b": 0,
+            "c": 0,
+            "d": 0
+          },
+          "axioms": [
+            {
+              "id": "ab",
+              "lhs": [
+                "a"
+              ],
+              "rhs": [
+                "b"
+              ]
+            },
+            {
+              "id": "ac",
+              "lhs": [
+                "a"
+              ],
+              "rhs": [
+                "c"
+              ]
+            },
+            {
+              "id": "bd",
+              "lhs": [
+                "b"
+              ],
+              "rhs": [
+                "d"
+              ]
+            },
+            {
+              "id": "cd",
+              "lhs": [
+                "c"
+              ],
+              "rhs": [
+                "d"
+              ]
+            }
+          ]
+        },
+        "steps": [
+          {
+            "action": {
+              "op": "REFL",
+              "term": [
+                "a"
+              ]
+            },
+            "judgement": {
+              "lhs": [
+                "a"
+              ],
+              "rhs": [
+                "a"
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "REWRITE",
+              "p": 0,
+              "axiom": "ab",
+              "direction": "forward",
+              "path": [],
+              "subst": {}
+            },
+            "judgement": {
+              "lhs": [
+                "a"
+              ],
+              "rhs": [
+                "b"
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "REWRITE",
+              "p": 1,
+              "axiom": "bd",
+              "direction": "forward",
+              "path": [],
+              "subst": {}
+            },
+            "judgement": {
+              "lhs": [
+                "a"
+              ],
+              "rhs": [
+                "d"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "paired": {
+      "pairs": [
+        {
+          "system": {
+            "id": "diamond",
+            "kind": "equality",
+            "signature": {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "d": 0
+            },
+            "axioms": [
+              {
+                "id": "ab",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "b"
+                ]
+              },
+              {
+                "id": "ac",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "c"
+                ]
+              },
+              {
+                "id": "bd",
+                "lhs": [
+                  "b"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              },
+              {
+                "id": "cd",
+                "lhs": [
+                  "c"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              }
+            ]
+          },
+          "start": [
+            "a"
+          ],
+          "goalA": [
+            "b"
+          ],
+          "goalB": [
+            "c"
+          ],
+          "distance": 1,
+          "firstA": [
+            {
+              "axiom": "ab",
+              "direction": "forward",
+              "path": [],
+              "subst": {}
+            }
+          ],
+          "firstB": [
+            {
+              "axiom": "ac",
+              "direction": "forward",
+              "path": [],
+              "subst": {}
+            }
+          ],
+          "certificateA": {
+            "version": 2,
+            "system": {
+              "id": "diamond",
+              "kind": "equality",
+              "signature": {
+                "a": 0,
+                "b": 0,
+                "c": 0,
+                "d": 0
+              },
+              "axioms": [
+                {
+                  "id": "ab",
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "b"
+                  ]
+                },
+                {
+                  "id": "ac",
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "c"
+                  ]
+                },
+                {
+                  "id": "bd",
+                  "lhs": [
+                    "b"
+                  ],
+                  "rhs": [
+                    "d"
+                  ]
+                },
+                {
+                  "id": "cd",
+                  "lhs": [
+                    "c"
+                  ],
+                  "rhs": [
+                    "d"
+                  ]
+                }
+              ]
+            },
+            "steps": [
+              {
+                "action": {
+                  "op": "REFL",
+                  "term": [
+                    "a"
+                  ]
+                },
+                "judgement": {
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "a"
+                  ]
+                }
+              },
+              {
+                "action": {
+                  "op": "REWRITE",
+                  "p": 0,
+                  "axiom": "ab",
+                  "direction": "forward",
+                  "path": [],
+                  "subst": {}
+                },
+                "judgement": {
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "b"
+                  ]
+                }
+              }
+            ]
+          },
+          "certificateB": {
+            "version": 2,
+            "system": {
+              "id": "diamond",
+              "kind": "equality",
+              "signature": {
+                "a": 0,
+                "b": 0,
+                "c": 0,
+                "d": 0
+              },
+              "axioms": [
+                {
+                  "id": "ab",
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "b"
+                  ]
+                },
+                {
+                  "id": "ac",
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "c"
+                  ]
+                },
+                {
+                  "id": "bd",
+                  "lhs": [
+                    "b"
+                  ],
+                  "rhs": [
+                    "d"
+                  ]
+                },
+                {
+                  "id": "cd",
+                  "lhs": [
+                    "c"
+                  ],
+                  "rhs": [
+                    "d"
+                  ]
+                }
+              ]
+            },
+            "steps": [
+              {
+                "action": {
+                  "op": "REFL",
+                  "term": [
+                    "a"
+                  ]
+                },
+                "judgement": {
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "a"
+                  ]
+                }
+              },
+              {
+                "action": {
+                  "op": "REWRITE",
+                  "p": 0,
+                  "axiom": "ac",
+                  "direction": "forward",
+                  "path": [],
+                  "subst": {}
+                },
+                "judgement": {
+                  "lhs": [
+                    "a"
+                  ],
+                  "rhs": [
+                    "c"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "stats": {
+        "visited": 4,
+        "expanded": 3,
+        "inspected": 6,
+        "truncated": false,
+        "depth": 2,
+        "states": 10,
+        "inspections": 100000,
+        "termLimits": {
+          "maxNodes": 128,
+          "maxDepth": 32,
+          "maxLines": 4096
+        },
+        "comparisons": 3,
+        "pairCap": 10,
+        "pairCapReached": false
+      }
+    },
+    "counterfactual": {
+      "left": {
+        "status": "shortest_within_bounds",
+        "distance": 2,
+        "first": [
+          {
+            "axiom": "ab",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "certificate": {
+          "version": 2,
+          "system": {
+            "id": "left-world",
+            "kind": "equality",
+            "signature": {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "d": 0
+            },
+            "axioms": [
+              {
+                "id": "ab",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "b"
+                ]
+              },
+              {
+                "id": "ac",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "c"
+                ]
+              },
+              {
+                "id": "bd",
+                "lhs": [
+                  "b"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              }
+            ]
+          },
+          "steps": [
+            {
+              "action": {
+                "op": "REFL",
+                "term": [
+                  "a"
+                ]
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "a"
+                ]
+              }
+            },
+            {
+              "action": {
+                "op": "REWRITE",
+                "p": 0,
+                "axiom": "ab",
+                "direction": "forward",
+                "path": [],
+                "subst": {}
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "b"
+                ]
+              }
+            },
+            {
+              "action": {
+                "op": "REWRITE",
+                "p": 1,
+                "axiom": "bd",
+                "direction": "forward",
+                "path": [],
+                "subst": {}
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "right": {
+        "status": "shortest_within_bounds",
+        "distance": 2,
+        "first": [
+          {
+            "axiom": "ac",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "certificate": {
+          "version": 2,
+          "system": {
+            "id": "right-world",
+            "kind": "equality",
+            "signature": {
+              "a": 0,
+              "b": 0,
+              "c": 0,
+              "d": 0
+            },
+            "axioms": [
+              {
+                "id": "ab",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "b"
+                ]
+              },
+              {
+                "id": "ac",
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "c"
+                ]
+              },
+              {
+                "id": "cd",
+                "lhs": [
+                  "c"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              }
+            ]
+          },
+          "steps": [
+            {
+              "action": {
+                "op": "REFL",
+                "term": [
+                  "a"
+                ]
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "a"
+                ]
+              }
+            },
+            {
+              "action": {
+                "op": "REWRITE",
+                "p": 0,
+                "axiom": "ac",
+                "direction": "forward",
+                "path": [],
+                "subst": {}
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "c"
+                ]
+              }
+            },
+            {
+              "action": {
+                "op": "REWRITE",
+                "p": 1,
+                "axiom": "cd",
+                "direction": "forward",
+                "path": [],
+                "subst": {}
+              },
+              "judgement": {
+                "lhs": [
+                  "a"
+                ],
+                "rhs": [
+                  "d"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "hilbert": {
+      "certificate": {
+        "version": 2,
+        "system": {
+          "id": "hilbert-classical-v1",
+          "kind": "hilbert",
+          "signature": {
+            "bot": 0,
+            "imp": 2
+          },
+          "axioms": [
+            {
+              "id": "AX1",
+              "formula": [
+                "imp",
+                "?x",
+                [
+                  "imp",
+                  "?y",
+                  "?x"
+                ]
+              ]
+            },
+            {
+              "id": "AX2",
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  "?x",
+                  [
+                    "imp",
+                    "?y",
+                    "?z"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    "?x",
+                    "?y"
+                  ],
+                  [
+                    "imp",
+                    "?x",
+                    "?z"
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "AX3",
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    "?x",
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    "?y",
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  "?y",
+                  "?x"
+                ]
+              ]
+            }
+          ]
+        },
+        "steps": [
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "q"
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX1",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX2",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?z": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "v",
+                  "q"
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "p"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "q"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "AX",
+              "axiom": "AX3",
+              "subst": {
+                "?x": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                "?y": [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              }
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "v",
+                        "p"
+                      ],
+                      [
+                        "v",
+                        "p"
+                      ]
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 0,
+              "q": 9
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 1,
+              "q": 12
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 2,
+              "q": 15
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 3,
+              "q": 19
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 4,
+              "q": 22
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 5,
+              "q": 25
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "q"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 6,
+              "q": 29
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 7,
+              "q": 32
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 8,
+              "q": 35
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 0,
+              "q": 47
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "v",
+                  "p"
+                ],
+                [
+                  "v",
+                  "p"
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "MP",
+              "p": 45,
+              "q": 27
+            },
+            "judgement": {
+              "formula": [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "p"
+                    ],
+                    [
+                      "v",
+                      "p"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "stats": {
+        "unique": 56,
+        "axiom_instances": 45,
+        "mp_conclusions": 11,
+        "inspected": 4986,
+        "truncated": false,
+        "rounds": 2,
+        "attempts": 5000
+      }
+    },
+    "relation": {
+      "status": "shortest_within_bounds",
+      "distance": 1,
+      "first": [
+        {
+          "axiom": "RA9",
+          "direction": "forward",
+          "path": [],
+          "subst": {
+            "?x": [
+              "v",
+              "p"
+            ],
+            "?y": [
+              "v",
+              "q"
+            ]
+          }
+        }
+      ],
+      "certificate": {
+        "version": 2,
+        "system": {
+          "id": "tarski-ra-v1",
+          "kind": "equality",
+          "signature": {
+            "join": 2,
+            "neg": 1,
+            "comp": 2,
+            "conv": 1,
+            "id": 0
+          },
+          "axioms": [
+            {
+              "id": "RA1",
+              "lhs": [
+                "join",
+                "?x",
+                "?y"
+              ],
+              "rhs": [
+                "join",
+                "?y",
+                "?x"
+              ]
+            },
+            {
+              "id": "RA2",
+              "lhs": [
+                "join",
+                "?x",
+                [
+                  "join",
+                  "?y",
+                  "?z"
+                ]
+              ],
+              "rhs": [
+                "join",
+                [
+                  "join",
+                  "?x",
+                  "?y"
+                ],
+                "?z"
+              ]
+            },
+            {
+              "id": "RA3",
+              "lhs": [
+                "join",
+                [
+                  "neg",
+                  [
+                    "join",
+                    [
+                      "neg",
+                      "?x"
+                    ],
+                    [
+                      "neg",
+                      "?y"
+                    ]
+                  ]
+                ],
+                [
+                  "neg",
+                  [
+                    "join",
+                    [
+                      "neg",
+                      "?x"
+                    ],
+                    "?y"
+                  ]
+                ]
+              ],
+              "rhs": "?x"
+            },
+            {
+              "id": "RA4",
+              "lhs": [
+                "comp",
+                "?x",
+                [
+                  "comp",
+                  "?y",
+                  "?z"
+                ]
+              ],
+              "rhs": [
+                "comp",
+                [
+                  "comp",
+                  "?x",
+                  "?y"
+                ],
+                "?z"
+              ]
+            },
+            {
+              "id": "RA5",
+              "lhs": [
+                "comp",
+                [
+                  "join",
+                  "?x",
+                  "?y"
+                ],
+                "?z"
+              ],
+              "rhs": [
+                "join",
+                [
+                  "comp",
+                  "?x",
+                  "?z"
+                ],
+                [
+                  "comp",
+                  "?y",
+                  "?z"
+                ]
+              ]
+            },
+            {
+              "id": "RA6",
+              "lhs": [
+                "comp",
+                "?x",
+                [
+                  "id"
+                ]
+              ],
+              "rhs": "?x"
+            },
+            {
+              "id": "RA7",
+              "lhs": [
+                "conv",
+                [
+                  "conv",
+                  "?x"
+                ]
+              ],
+              "rhs": "?x"
+            },
+            {
+              "id": "RA8",
+              "lhs": [
+                "conv",
+                [
+                  "join",
+                  "?x",
+                  "?y"
+                ]
+              ],
+              "rhs": [
+                "join",
+                [
+                  "conv",
+                  "?x"
+                ],
+                [
+                  "conv",
+                  "?y"
+                ]
+              ]
+            },
+            {
+              "id": "RA9",
+              "lhs": [
+                "conv",
+                [
+                  "comp",
+                  "?x",
+                  "?y"
+                ]
+              ],
+              "rhs": [
+                "comp",
+                [
+                  "conv",
+                  "?y"
+                ],
+                [
+                  "conv",
+                  "?x"
+                ]
+              ]
+            },
+            {
+              "id": "RA10",
+              "lhs": [
+                "join",
+                [
+                  "comp",
+                  [
+                    "conv",
+                    "?x"
+                  ],
+                  [
+                    "neg",
+                    [
+                      "comp",
+                      "?x",
+                      "?y"
+                    ]
+                  ]
+                ],
+                [
+                  "neg",
+                  "?y"
+                ]
+              ],
+              "rhs": [
+                "neg",
+                "?y"
+              ]
+            }
+          ]
+        },
+        "steps": [
+          {
+            "action": {
+              "op": "REFL",
+              "term": [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            },
+            "judgement": {
+              "lhs": [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ],
+              "rhs": [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "action": {
+              "op": "REWRITE",
+              "p": 0,
+              "axiom": "RA9",
+              "direction": "forward",
+              "path": [],
+              "subst": {
+                "?x": [
+                  "v",
+                  "p"
+                ],
+                "?y": [
+                  "v",
+                  "q"
+                ]
+              }
+            },
+            "judgement": {
+              "lhs": [
+                "conv",
+                [
+                  "comp",
+                  [
+                    "v",
+                    "p"
+                  ],
+                  [
+                    "v",
+                    "q"
+                  ]
+                ]
+              ],
+              "rhs": [
+                "comp",
+                [
+                  "conv",
+                  [
+                    "v",
+                    "q"
+                  ]
+                ],
+                [
+                  "conv",
+                  [
+                    "v",
+                    "p"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
