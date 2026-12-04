@@ -1,8 +1,11 @@
-# E018 — Diagnose Global GRU failure
+# E018 — Global GRU failure diagnostics (closed)
 
-[Protocol](PLAN.md) · [P0/P1 report](report.md)
+**Status: completed; scientific outcome: negative result with diagnostic evidence.** P0, P1 and both parts of P2 were completed. P3–P8 deferred, not failed. Original model and historical B checkpoints preserved; continuation stopped at epoch64. No new training at closeout.
 
-P0 and P1 completed on seeds42/43/44. Owner-directed stop at epoch64; P2–P8 not executed. Original E017 and Peano B preserved. External reproducibility archive and limitations recorded in report.
-
+- [Final consolidated report](FINAL_REPORT.md)
+- [Original protocol](PLAN.md)
+- [P0/P1 report](report.md)
 - [P2 frozen-state diagnostics](P2_REPORT.md)
-- [P2 structural representation follow-up](P2_STRUCTURE_REPORT.md): completed frozen probes; no P3–P8 or recurrent weight updates.
+- [P2 structural representation follow-up](P2_STRUCTURE_REPORT.md)
+
+The original reports retain the status at each historical stopping point. The final report supersedes only the experiment-level status, not the immutable results. Successor: [E019 — Process learning and reasoning internalization](../E019-process-learning-internalization/README.md).
