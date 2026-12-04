@@ -102,3 +102,10 @@ experiments:
     title: "Hilbert goal-conditioned MP policy and B core transfer pilot"
     path: studies/S004-microformal/experiments/E016-hilbert-transfer-pilot/
     status: exploratory
+
+  - id: E017
+    study_id: S004
+    slug: hilbert-schema-primitives
+    title: "Hilbert schema matching and substitution primitives"
+    path: studies/S004-microformal/experiments/E017-hilbert-schema-primitives/
+    status: exploratory
