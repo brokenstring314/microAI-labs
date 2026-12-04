@@ -9,7 +9,7 @@ All 17 test groups passed (11 kernel, 6 search), first on authored functions and
 - BFS: two optimal first moves in a diamond, disjoint paired-goal labels and proof certificates; a same-start/same-goal/same-initial-moves counterfactual flips the optimal first action when only a downstream axiom changes. Depth/state/inspection caps are distinguished from logical impossibility. A bounded RA goal also replays.
 - Initial test development encountered an incorrect repeated-variable assertion (failed to distinguish forward root match from reverse/subterm match), then a script syntax error. Neither failed draft was committed. Final tests and fixtures are preserved.
 
-Tarski axioms reference: J. Hirsch et al., "Monk algebras and Ramsey theory", DOI 10.1016/j.jlamp.2022.100759 (ten equations; labels RA1–RA10 follow the displayed order). Core equations are mathematical facts; no external implementation copied. The Hilbert schemas match E001.
+Tarski axioms reference: "Monk algebras and Ramsey theory", DOI 10.1016/j.jlamp.2022.100759 (ten equations; labels RA1–RA10 follow the displayed order). Core equations are mathematical facts; no external implementation copied. The Hilbert schemas match E001.
 
 Source revision for fetched-source confirmation: ce26dece582d61e04731e892c536880a38bd5d35. Core blob d3600ec23b89358486f22786d744ebb6c649e779, kernel tests fc3adf109ffe2c8791ed6d0ad6e58804b32dd5cf, search module f4c05c0a27692c7104d885ccadb1023362bdec3a. Environment: isolated V8 JS execution; host hardware, memory, elapsed and Node version not measured. No GPU/LLM API/optimizer used. Node CLI reproduction is pending; source bodies verified via V8.
 
