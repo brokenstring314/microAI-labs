@@ -1,6 +1,6 @@
 function buildErrors(bank,alts,systems,compile){
  const J=JSON.stringify,eq=(a,b)=>J(a)===J(b),ok=(b,m)=>{if(!b)throw Error(m)},sys=systems().hilbert,H=compile(sys,{maxNodes:4096,maxDepth:128,maxLines:4096});
- const cfg={families:["ax_binding_claim","mp_reference","line_claim","goal_mismatch"],maxPositionsPerFamily:16,maxMutationCandidates:24,maxReferenceCandidates:64,selection:"deterministic FNV-1a rotation by parent ID and family; prefer token-multiset-preserving changes and matching formula shape",indexConvention:"zero-based proof line; goal failure has null line",seed:null};
+ const cfg={families:["ax_binding_claim","mp_reference","line_claim","goal_mismatch"],maxPositionsPerFamily:16,maxMutationCandidates:24,maxReferenceCandidates:64,selection:"deterministic FNV-1a rotation by parent ID and family; prefer token-multiset-preserving changes and matching formula shape",indexConvention:"zero-based proof line; goal failure has null line",seed:null,exportOrder:"FNV-1a deterministic permutation of private pair-side keys; strip ID before model input"};
  const parents=[...bank.records,...alts.records],byId=new Map(parents.map(r=>[r.id,r])),groups=new Map();for(const g of alts.splitGroups)for(const id of g.ids)groups.set(id,g.group_id);
  function hash(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return h>>>0}
  function rotate(xs,key){if(!xs.length)return xs;const k=hash(key)%xs.length;return [...xs.slice(k),...xs.slice(0,k)]}
@@ -44,7 +44,7 @@ function buildErrors(bank,alts,systems,compile){
   if(p.family!=="goal_mismatch"){const candidate=(exactTargets.get(J(a.goal))??[]).find(r=>r.id!==parent.id&&r.metadata.shape!==parent.metadata.shape);
    if(candidate){verify(candidate.teacher.certificate.steps,a.goal);alternative=candidate.id}}
   const f=fs(p.family);f.pairs++;f.sameShape+=Number(features.sameShape);f.sameMultiset+=Number(features.sameMultiset);increment(f.firstErrorKinds,neg.firstError.kind);if(p.line!==null)f.errorQuartiles[Math.min(3,Math.floor(4*p.line/a.positive.length))]++;f.mpSameReferenceShape+=Number(features.mpSameReferenceShape??false);f.mpSameReferenceMultiset+=Number(features.mpSameReferenceMultiset??false);f.distinctParentsWithAlternateRepair+=Number(alternative!==null);
-  pairs.push({...p,pairId:"pair-"+String(pairs.length+1).padStart(5,"0"),positiveId:"a3-"+String(pairs.length*2+1).padStart(5,"0"),negativeId:"a3-"+String(pairs.length*2+2).padStart(5,"0"),lineageGroup:groups.get(parent.id),lineage:[parent.id,...(alternative?[alternative]:[])],firstError:neg.firstError,repair,alternateRepairParent:alternative,features});
+  pairs.push({...p,pairId:"pair-"+String(pairs.length+1).padStart(5,"0"),lineageGroup:groups.get(parent.id),lineage:[parent.id,...(alternative?[alternative]:[])],firstError:neg.firstError,repair,alternateRepairParent:alternative,features});
  }
  function tryAX(parent,names){const steps=parent.teacher.certificate.steps;const indices=rotate(steps.map((s,i)=>s.action.op==="AX"?i:-1).filter(i=>i>=0),parent.id+"ax").slice(0,cfg.maxPositionsPerFamily);
   for(const i of indices){const s=steps[i];for(const key of rotate(Object.keys(s.action.subst),parent.id+i)){const old=s.action.subst[key];for(const m of mutations(old,names,parent.id+i+key)){audit.mutationAttempts++;const a={...s.action,subst:{...s.action.subst,[key]:m.formula}},j=H.derive([],a);if(eq(j,s.judgement))continue;
@@ -69,9 +69,12 @@ function buildErrors(bank,alts,systems,compile){
    if(!candidate){f.skipped++;increment(skipped,family);continue}accept(parent,candidate.p,candidate.features)
   }
  }
+ // Deterministic shuffled opaque join IDs; never expose them as model features.
+ const order=pairs.flatMap((p,i)=>[{i,valid:true,key:p.pairId+":control"},{i,valid:false,key:p.pairId+":corruption"}]).sort((a,b)=>hash("a3-export-v1:"+a.key)-hash("a3-export-v1:"+b.key)||a.key.localeCompare(b.key));
+ for(const [j,x] of order.entries())pairs[x.i][x.valid?"positiveId":"negativeId"]="a3-"+String(j+1).padStart(5,"0");
  const sourceParents=new Set(pairs.map(p=>p.parent));const totalRepairs=pairs.length,altRepairs=pairs.filter(p=>p.alternateRepairParent).length;
  const summary={status:"public_candidate_quarantine",neural_parameters:0,config:cfg,sourceProofs:parents.length,sourceParentsCovered:sourceParents.size,matchedPairs:pairs.length,observations:2*pairs.length,validControls:pairs.length,invalidProofObservations:pairs.length,verifiedRepairs:totalRepairs,alternateExactGoalRepairWitnesses:altRepairs,distinctAlternateRepairParents:new Set(pairs.map(p=>p.alternateRepairParent).filter(Boolean)).size,families:familyStats,audit,skipped,failures,notes:["One pair per eligible parent per family; controls can repeat across families. Counts are correlated views, not independent theorems.","AX binding claim means a legal axiom instance with a mismatched claimed formula; line claim changes the claimed judgement only. MP reference changes exactly one in-range prior reference and is required to fail MP matching. Wrong-goal records have wholly valid proof lines and a different target; no invalid line is labeled.","SameShape and sameMultiset compare the changed formula or derived claim; MP changes no formulas, so separate metrics compare original and replacement referenced premises. Goal mismatch compares the original and renamed goal.","Goal-mismatch positive is a globally renamed certificate for the SAME target as the negative. Repair changes proof, never goal. All goals are provable; no theoremhood negatives or semantic countermodels claimed.","Pair records are compact private metadata; model observations are materialized separately with no family, edit position, lineage, parent ID or answer. Exact endpoint/lineage provisional groups inherited from A2; no final split or B005/B006 audit."]};
- return {pairs,summary,materialize}
+ return {pairs,summary,materialize,order}
 }
 export {buildErrors};
 if(typeof process!=="undefined"&&process.argv[1]){
@@ -87,9 +90,9 @@ if(typeof process!=="undefined"&&process.argv[1]){
   const parents=new Map([...bank.records,...alts.records].map(r=>[r.id,r]));
   fs.mkdirSync(out,{recursive:false});const files=["observations.jsonl","labels.jsonl","private-pairs.jsonl"],fds=files.map(n=>fs.openSync(path.join(out,n),"wx"));
   const write=(i,o)=>fs.writeSync(fds[i],JSON.stringify(o)+"\n");
-  try{for(const p of result.pairs){const m=result.materialize(p),system=systems().hilbert;
-    for(const [id,steps,valid] of [[p.positiveId,m.positive,true],[p.negativeId,m.negative,false]]){write(0,{id,system,goal:m.goal,steps});write(1,{id,valid,firstError:valid?null:p.firstError,repair:valid?null:p.repair,alternateRepair:valid||!p.alternateRepairParent?null:parents.get(p.alternateRepairParent).teacher.certificate.steps})}write(2,p)
-  }}finally{fds.forEach(fd=>fs.closeSync(fd))}
+  try{for(const x of result.order){const p=result.pairs[x.i],m=result.materialize(p),system=systems().hilbert,valid=x.valid,id=valid?p.positiveId:p.negativeId,steps=valid?m.positive:m.negative;
+    write(0,{id,system,goal:m.goal,steps});write(1,{id,valid,firstError:valid?null:p.firstError,repair:valid?null:p.repair,alternateRepair:valid||!p.alternateRepairParent?null:parents.get(p.alternateRepairParent).teacher.certificate.steps})
+  }for(const p of result.pairs)write(2,p)}finally{fds.forEach(fd=>fs.closeSync(fd))}
   fs.writeFileSync(path.join(out,"summary.json"),JSON.stringify(result.summary,null,2)+"\n");
   // Stream hashing instead of reading all large files simultaneously.
   const hashes=[];for(const file of fs.readdirSync(out).sort()){const h=crypto.createHash("sha256");for await(const chunk of fs.createReadStream(path.join(out,file)))h.update(chunk);hashes.push(h.digest("hex")+"  "+file)}
