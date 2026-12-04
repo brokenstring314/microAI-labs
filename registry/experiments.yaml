@@ -74,3 +74,10 @@ experiments:
     title: "Adaptive Information Injection"
     path: studies/S002-microarithmetic/experiments/E012-adaptive-information-injection/
     status: planned
+
+  - id: E013
+    study_id: S004
+    slug: microproofgen-v2
+    title: "MicroProofGen V2 three-system symbolic infrastructure"
+    path: studies/S004-microformal/experiments/E013-microproofgen-v2/
+    status: exploratory
