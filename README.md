@@ -20,6 +20,7 @@ This repository studies how small neural networks acquire capabilities, how thos
 | S001 | [MicroMath — formal reasoning in tiny models](studies/S001-micromath/README.md) | Active |
 | S002 | [MicroArithmetic — axiom-conditioned arithmetic in tiny models](studies/S002-microarithmetic/README.md) | Active |
 | S003 | [MicroGo — general versus specialized Go intelligence](studies/S003-microgo/README.md) | Active |
+| S004 | [MicroFormal — cross-system formal reasoning in tiny models](studies/S004-microformal/README.md) | Active |
 
 ## Repository map
 
