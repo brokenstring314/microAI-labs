@@ -1,0 +1,22 @@
+id: E015
+study_id: S004
+title: "Diversified formal capability benchmark"
+status: exploratory
+hypothesis: "A shared proof interface supports multiple independently verified reasoning tasks and controlled changes in goals and axioms across the three foundational environments."
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [theorem_proving, formal_search, classification]
+  capabilities: [compositional_reasoning, verification, transfer, planning]
+  modalities: [symbolic]
+  architectures: [symbolic_search]
+  training_methods: [not_applicable]
+benchmark: B006
+benchmark_version: "0.2"
+seed: 20261204
+records: 2120
+positive_derivation_witnesses: 560
+standalone_countermodels: 250
+systems: 87
+trainable_parameters: 0
+frozen_neural_parameters: 0
+evaluation: public_calibration_only
