@@ -1,0 +1,200 @@
+{
+  "config": {
+    "version": "B006-v0.2",
+    "status": "public_calibration",
+    "seed": 20261204,
+    "limits": {
+      "maxNodes": 768,
+      "maxDepth": 96,
+      "maxLines": 4096
+    },
+    "rwLimits": {
+      "maxNodes": 48,
+      "maxDepth": 16,
+      "maxLines": 4096
+    },
+    "source": "E014 proof templates; deterministic generated tasks; no external corpus imported"
+  },
+  "total": 2120,
+  "proofs": 560,
+  "systems": 87,
+  "counts": {
+    "H": {
+      "derive": 160,
+      "countermodel": 80,
+      "complete_step": 60,
+      "verify_certificate": 180,
+      "schema_match": 90,
+      "goal_switch": 24,
+      "forward_inference": 60
+    },
+    "E": {
+      "derive": 200,
+      "countermodel": 90,
+      "complete_step": 60,
+      "verify_certificate": 158,
+      "schema_match": 90,
+      "axiom_switch": 24,
+      "goal_switch": 24,
+      "forward_inference": 60,
+      "axiom_switch_validity": 60
+    },
+    "R": {
+      "derive": 200,
+      "countermodel": 80,
+      "complete_step": 60,
+      "verify_certificate": 180,
+      "schema_match": 90,
+      "goal_switch": 30,
+      "forward_inference": 60
+    }
+  },
+  "groups": {
+    "H/axiom": 72,
+    "H/identity": 42,
+    "H/nested_identity": 42,
+    "H/lift": 33,
+    "H/nested_lift": 18,
+    "H/contraction": 33,
+    "H/composition": 27,
+    "H/double_neg_intro": 36,
+    "H/iterated_weakening": 38,
+    "H/modus_ponens_chain": 59,
+    "H/non_tautology": 80,
+    "E/eq-COMM": 23,
+    "E/eq-ASSOC": 29,
+    "E/eq-IDEM": 38,
+    "E/eq-LEFT": 23,
+    "E/eq-RIGHT": 29,
+    "E/eq-MEDIAL": 32,
+    "E/eq-LD": 16,
+    "E/eq-RD": 22,
+    "E/eq-FLEX": 19,
+    "E/eq-LALT": 16,
+    "E/eq-RALT": 22,
+    "E/eq-CYCLE": 19,
+    "E/eq-semigroup": 19,
+    "E/eq-semilattice": 19,
+    "E/eq-flex-alt": 16,
+    "E/eq-distributive": 19,
+    "E/eq-involution": 25,
+    "E/eq-left-unit": 22,
+    "E/eq-right-unit": 13,
+    "E/eq-two-operation": 19,
+    "E/axiom_nonimplication": 90,
+    "R/primitive-RA1": 29,
+    "R/primitive-RA2": 35,
+    "R/primitive-RA3": 29,
+    "R/primitive-RA4": 29,
+    "R/primitive-RA5": 29,
+    "R/primitive-RA6": 29,
+    "R/primitive-RA7": 16,
+    "R/primitive-RA8": 16,
+    "R/primitive-RA9": 16,
+    "R/primitive-RA10": 19,
+    "R/multi_rule_context_walk": 117,
+    "R/derived-converse": 38,
+    "R/derived-context": 16,
+    "R/derived-distribution": 22,
+    "R/finite_relation_countermodel": 80,
+    "H/local_structure": 90,
+    "E/local_structure": 90,
+    "R/local_structure": 90,
+    "E/graph_depth_2": 10,
+    "E/graph_depth_3": 10,
+    "E/graph_depth_4": 10,
+    "E/graph_depth_5": 10,
+    "E/graph_depth_6": 8,
+    "R/independent_contexts": 30,
+    "H/same_proof_ledger": 24,
+    "H/well_formed_wrong_action": 60,
+    "E/well_formed_wrong_action": 38,
+    "R/well_formed_wrong_action": 60,
+    "E/law_ablation": 60
+  },
+  "matchBalance": {
+    "H": {
+      "yes": 51,
+      "no": 39
+    },
+    "E": {
+      "yes": 66,
+      "no": 24
+    },
+    "R": {
+      "yes": 57,
+      "no": 33
+    }
+  },
+  "baseline": {
+    "H": {
+      "n": 60,
+      "fixed": 13,
+      "firstLegal": 33,
+      "proofLengthBins": {
+        "0-1": 36,
+        "4-7": 66,
+        "8-15": 22,
+        "16+": 36
+      }
+    },
+    "E": {
+      "n": 60,
+      "fixed": 10,
+      "firstLegal": 32,
+      "proofLengthBins": {
+        "0-1": 67,
+        "2-3": 88,
+        "4-7": 45
+      }
+    },
+    "R": {
+      "n": 60,
+      "fixed": 7,
+      "firstLegal": 8,
+      "proofLengthBins": {
+        "0-1": 110,
+        "2-3": 50,
+        "4-7": 30,
+        "8-15": 10
+      }
+    }
+  },
+  "stats": {
+    "attemptedProofs": 669,
+    "duplicateProofs": 109,
+    "oversizeProofs": 0,
+    "semanticAssignments": 59292,
+    "negativeAxiomAssignments": 811,
+    "certReplay": 1350,
+    "pairedInspections": 2782
+  },
+  "expansion": {
+    "added": {
+      "H/forward_inference": 60,
+      "E/forward_inference": 60,
+      "R/forward_inference": 60,
+      "H/verify_certificate": 60,
+      "E/verify_certificate": 38,
+      "R/verify_certificate": 60,
+      "E/axiom_switch_validity": 60
+    },
+    "hardNegativeCount": 158,
+    "ablationPairCount": 60,
+    "ablationWorlds": 17,
+    "equationalProofsSemanticallyChecked": 160,
+    "equationalProofsWithTwoElementModels": 160,
+    "equationalSemanticAssignments": 6372,
+    "priorExactOverlap": {
+      "H": 1,
+      "E": 0,
+      "R": 1
+    },
+    "priorAlphaOverlapSameSystemId": {
+      "H": 4,
+      "E": 0,
+      "R": 4
+    }
+  },
+  "materialized": 2120
+}
