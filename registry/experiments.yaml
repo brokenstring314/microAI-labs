@@ -109,3 +109,10 @@ experiments:
     title: "Hilbert schema matching and substitution primitives"
     path: studies/S004-microformal/experiments/E017-hilbert-schema-primitives/
     status: exploratory
+
+  - id: E018
+    study_id: S004
+    slug: gru-failure-diagnostics
+    title: "Global GRU schema matcher failure diagnostics"
+    path: studies/S004-microformal/experiments/E018-gru-failure-diagnostics/
+    status: exploratory
