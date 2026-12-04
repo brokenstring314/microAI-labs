@@ -1,0 +1,30 @@
+id: E018
+study_id: S004
+title: Global GRU schema matcher failure diagnostics
+status: completed
+scientific_outcome: negative_result_with_diagnostic_evidence
+closed: "2026-12-04"
+hypothesis: Additional optimization or limitations of the current encoded representation explain the original schema matching failure.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [classification, representation_learning]
+  capabilities: [systematic_generalization, memory, compositional_reasoning]
+  modalities: [symbolic]
+  architectures: [gru]
+  training_methods: [supervised]
+model:
+  trainable_parameters: 6017
+  frozen_parameters_during_P2: 6017
+  source: E017 Global
+data:
+  source: E017 matched schema instance pairs
+  evaluation: public_exploratory
+resource_budget:
+  device: cpu
+  maximum_continuation_epoch: 64
+  actual_new_optimizer_updates: 5652
+seeds: [42, 43, 44]
+completed_phases: [P0, P1, P2a, P2b]
+deferred_unexecuted: [P3, P4, P5, P6, P7, P8]
+report: FINAL_REPORT.md
+successor: E019
