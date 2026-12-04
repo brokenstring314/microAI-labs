@@ -1,0 +1,3 @@
+# R049 — MicroProofGen V2 public smoke
+
+E013, exploratory, 2026-12-04. Deterministic fixture run, no RNG seed needed. Source ce26dece582d61e04731e892c536880a38bd5d35; confirmation executed exact fetched source function bodies in V8, no Node CLI execution. Hardware/runtime metrics unavailable. See ../../report.md, ../../experiment.yaml, ../../kernel-result.json and ../../search-result.json for configuration, source hashes, metrics and replayable certificates. 0 trainable/frozen neural parameters, 17 passed test groups, 13,600 RA finite assignments, 24 Hilbert assignments, 4,986 Hilbert candidate attempts. No training data or hidden benchmark. No checkpoint.
