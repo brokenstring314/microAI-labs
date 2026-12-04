@@ -1,0 +1,149 @@
+{
+  "generator_commit": "821805df554d18b1a972a269993c73b06c87d807",
+  "generator_blob": "a5551c8dbacb1f4755180dc34fde9c3662c685f1",
+  "a1_blob": "7554d3a981e1a34337ff9e6a3eb67b28ec01813f",
+  "a2_blob": "75c5a5798171c732ef9ab0a9344c0ac030187969",
+  "kernel_blob": "d3600ec23b89358486f22786d744ebb6c649e779",
+  "upstream_commit": "37c57f6ac2b1b6fc1fdb71d086e9f05577412643",
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "execution": "fetched generator executed twice in V8; complete pair records, summary and export order identical; native Node CLI not executed",
+  "status": "public_candidate_quarantine",
+  "neural_parameters": 0,
+  "config": {
+    "families": [
+      "ax_binding_claim",
+      "mp_reference",
+      "line_claim",
+      "goal_mismatch"
+    ],
+    "maxPositionsPerFamily": 16,
+    "maxMutationCandidates": 24,
+    "maxReferenceCandidates": 64,
+    "selection": "deterministic FNV-1a rotation by parent ID and family; prefer token-multiset-preserving changes and matching formula shape",
+    "indexConvention": "zero-based proof line; goal failure has null line",
+    "seed": null,
+    "exportOrder": "FNV-1a deterministic permutation of private pair-side keys; strip ID before model input"
+  },
+  "sourceProofs": 1590,
+  "sourceParentsCovered": 1590,
+  "matchedPairs": 6228,
+  "observations": 12456,
+  "validControls": 6228,
+  "invalidProofObservations": 6228,
+  "verifiedRepairs": 6228,
+  "alternateExactGoalRepairWitnesses": 2514,
+  "distinctAlternateRepairParents": 702,
+  "families": {
+    "ax_binding_claim": {
+      "parentsTried": 1590,
+      "pairs": 1567,
+      "skipped": 23,
+      "sameShape": 1567,
+      "sameMultiset": 823,
+      "firstErrorKinds": {
+        "incorrect_judgement": 1567
+      },
+      "errorQuartiles": [
+        695,
+        420,
+        305,
+        147
+      ],
+      "mpSameReferenceShape": 0,
+      "mpSameReferenceMultiset": 0,
+      "distinctParentsWithAlternateRepair": 831
+    },
+    "mp_reference": {
+      "parentsTried": 1590,
+      "pairs": 1588,
+      "skipped": 2,
+      "sameShape": 1588,
+      "sameMultiset": 1588,
+      "firstErrorKinds": {
+        "invalid_action": 1588
+      },
+      "errorQuartiles": [
+        76,
+        246,
+        381,
+        885
+      ],
+      "mpSameReferenceShape": 441,
+      "mpSameReferenceMultiset": 461,
+      "distinctParentsWithAlternateRepair": 852
+    },
+    "line_claim": {
+      "parentsTried": 1590,
+      "pairs": 1567,
+      "skipped": 23,
+      "sameShape": 1567,
+      "sameMultiset": 1553,
+      "firstErrorKinds": {
+        "incorrect_judgement": 1567
+      },
+      "errorQuartiles": [
+        379,
+        421,
+        345,
+        422
+      ],
+      "mpSameReferenceShape": 0,
+      "mpSameReferenceMultiset": 0,
+      "distinctParentsWithAlternateRepair": 831
+    },
+    "goal_mismatch": {
+      "parentsTried": 1590,
+      "pairs": 1506,
+      "skipped": 84,
+      "sameShape": 1506,
+      "sameMultiset": 865,
+      "firstErrorKinds": {
+        "wrong_goal": 1506
+      },
+      "errorQuartiles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mpSameReferenceShape": 0,
+      "mpSameReferenceMultiset": 0,
+      "distinctParentsWithAlternateRepair": 0
+    }
+  },
+  "audit": {
+    "replays": 18684,
+    "derivedLinesChecked": 482455,
+    "positiveCertificatesVerified": 14970,
+    "negativeChecks": 6228,
+    "repairChecks": 6228,
+    "mutationAttempts": 4009,
+    "referenceAttempts": 20721,
+    "referenceCandidatesScored": 748790
+  },
+  "skipped": {
+    "goal_mismatch": 84,
+    "mp_reference": 2,
+    "ax_binding_claim": 23,
+    "line_claim": 23
+  },
+  "failures": [],
+  "notes": [
+    "One pair per eligible parent per family; controls can repeat across families. Counts are correlated views, not independent theorems.",
+    "AX binding claim means a legal axiom instance with a mismatched claimed formula; line claim changes the claimed judgement only. MP reference changes exactly one in-range prior reference and is required to fail MP matching. Wrong-goal records have wholly valid proof lines and a different target; no invalid line is labeled.",
+    "SameShape and sameMultiset compare the changed formula or derived claim; MP changes no formulas, so separate metrics compare original and replacement referenced premises. Goal mismatch compares the original and renamed goal.",
+    "Goal-mismatch positive is a globally renamed certificate for the SAME target as the negative. Repair changes proof, never goal. All goals are provable; no theoremhood negatives or semantic countermodels claimed.",
+    "Pair records are compact private metadata; model observations are materialized separately with no family, edit position, lineage, parent ID or answer. Exact endpoint/lineage provisional groups inherited from A2; no final split or B005/B006 audit."
+  ],
+  "exportAudit": {
+    "uniqueJoinIds": 12456,
+    "parity": {
+      "evenValid": 3091,
+      "oddValid": 3137,
+      "evenInvalid": 3137,
+      "oddInvalid": 3091
+    },
+    "adjacentLabelTransitions": 6350,
+    "alternateRepairCrossProvisionalGroup": 0
+  }
+}
