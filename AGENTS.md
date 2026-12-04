@@ -131,3 +131,7 @@ R050 executes 30 positive tasks and constructs 9 explicit negative countermodels
 ## S004 / E015 B006 v0.2
 
 R051 expands public calibration to 2120 records across nine task types, exactly three foundational environments. 560 verified positive goals, 250 standalone countermodels, 60 axiom-ablation pairs. See E015 report and B006 README. Use build.mjs to export observations separately from labels and proofs; compact archives are not model inputs. Direct-rule baseline solves 247/560 derivation goals. Witness length is not minimum. No training or sealed splits, no external corpus imported, native Node CLI not executed. Preserve historical B005. Next: group-independent structural holdouts, search curves, and normalized external targets.
+
+## E018 — P0/P1 stop
+
+Original E017 failure separately documented. P0 and P1 done: 16/64 paired subsets fitted by all three seeds; 256 pairs 736/768 correct after 512 updates/seed. Original Global checkpoint continued from 12 to exactly 64 epochs with optimizer and RNG restored; training paired 2359/3600, test 163/720, held-out BCE worsened. All training stopped; P2–P8 require a new owner instruction. Keep original models and external archives unchanged; see E018 report for hashes and limits.
