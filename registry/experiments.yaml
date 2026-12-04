@@ -81,3 +81,10 @@ experiments:
     title: "MicroProofGen V2 three-system symbolic infrastructure"
     path: studies/S004-microformal/experiments/E013-microproofgen-v2/
     status: exploratory
+
+  - id: E014
+    study_id: S004
+    slug: formal-difficulty-pilot
+    title: "Three-system formal difficulty and deduction pilot"
+    path: studies/S004-microformal/experiments/E014-formal-difficulty-pilot/
+    status: exploratory
