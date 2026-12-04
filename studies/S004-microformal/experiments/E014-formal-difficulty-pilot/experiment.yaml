@@ -1,0 +1,21 @@
+id: E014
+study_id: S004
+title: "Three-system formal difficulty and deduction pilot"
+status: exploratory
+hypothesis: "A certificate-backed public pilot can distinguish basic deduction, goal-conditioned selection, and axiom-conditioned choice, and identify limitations of cheap search baselines."
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [formal_search, theorem_proving]
+  capabilities: [compositional_reasoning, transfer, planning]
+  modalities: [symbolic]
+  architectures: [symbolic_search]
+  training_methods: [not_applicable]
+benchmark: B005
+systems: [hilbert-classical-v1, configurable_equational, tarski-ra-v1]
+positive_cases: 30
+negative_cases: 9
+paired_goal_fixtures: 3
+candidate_budgets_per_target: [128, 512, 2048]
+trainable_parameters: 0
+frozen_neural_parameters: 0
+evaluation: public_calibration_only
