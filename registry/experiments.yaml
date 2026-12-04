@@ -115,4 +115,11 @@ experiments:
     slug: gru-failure-diagnostics
     title: "Global GRU schema matcher failure diagnostics"
     path: studies/S004-microformal/experiments/E018-gru-failure-diagnostics/
-    status: exploratory
+    status: completed
+
+  - id: E019
+    study_id: S004
+    slug: process-learning-internalization
+    title: "Process learning and reasoning internalization"
+    path: studies/S004-microformal/experiments/E019-process-learning-internalization/
+    status: planned
