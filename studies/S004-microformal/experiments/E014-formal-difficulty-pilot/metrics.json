@@ -1,0 +1,6578 @@
+{
+  "config": {
+    "status": "public_exploratory",
+    "witnessLimits": {
+      "maxNodes": 4096,
+      "maxDepth": 128,
+      "maxLines": 4096
+    },
+    "limits": {
+      "maxNodes": 128,
+      "maxDepth": 32,
+      "maxLines": 4096
+    },
+    "rewriteLimits": {
+      "maxNodes": 48,
+      "maxDepth": 16,
+      "maxLines": 4096
+    },
+    "budgets": [
+      128,
+      512,
+      2048
+    ],
+    "neuralParameters": 0,
+    "hilbertPool": "goal subterms shortest first cap 10",
+    "rewriteDepth": 16,
+    "labels": "verified positive witnesses; explicit negative models; witness length not globally minimal",
+    "seed": null
+  },
+  "summary": [
+    {
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": 5,
+      "total": 10,
+      "inspected": 989,
+      "generated": 3241
+    },
+    {
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": 7,
+      "total": 10,
+      "inspected": 652,
+      "generated": 3221
+    },
+    {
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": 6,
+      "total": 10,
+      "inspected": 2125,
+      "generated": 3425
+    },
+    {
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": 7,
+      "total": 10,
+      "inspected": 1195,
+      "generated": 3302
+    },
+    {
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": 7,
+      "total": 10,
+      "inspected": 2395,
+      "generated": 3457
+    },
+    {
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": 7,
+      "total": 10,
+      "inspected": 1398,
+      "generated": 3326
+    },
+    {
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": 8,
+      "total": 10,
+      "inspected": 105,
+      "generated": 105
+    },
+    {
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": 10,
+      "total": 10,
+      "inspected": 91,
+      "generated": 100
+    },
+    {
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": 10,
+      "total": 10,
+      "inspected": 171,
+      "generated": 187
+    },
+    {
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": 8,
+      "total": 10,
+      "inspected": 105,
+      "generated": 105
+    },
+    {
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": 10,
+      "total": 10,
+      "inspected": 91,
+      "generated": 100
+    },
+    {
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": 10,
+      "total": 10,
+      "inspected": 171,
+      "generated": 187
+    },
+    {
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": 8,
+      "total": 10,
+      "inspected": 105,
+      "generated": 105
+    },
+    {
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": 10,
+      "total": 10,
+      "inspected": 91,
+      "generated": 100
+    },
+    {
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": 10,
+      "total": 10,
+      "inspected": 171,
+      "generated": 187
+    },
+    {
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": 9,
+      "total": 10,
+      "inspected": 301,
+      "generated": 301
+    },
+    {
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": 9,
+      "total": 10,
+      "inspected": 205,
+      "generated": 302
+    },
+    {
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": 9,
+      "total": 10,
+      "inspected": 381,
+      "generated": 481
+    },
+    {
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": 9,
+      "total": 10,
+      "inspected": 477,
+      "generated": 477
+    },
+    {
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": 9,
+      "total": 10,
+      "inspected": 589,
+      "generated": 701
+    },
+    {
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": 9,
+      "total": 10,
+      "inspected": 765,
+      "generated": 871
+    },
+    {
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": 9,
+      "total": 10,
+      "inspected": 477,
+      "generated": 477
+    },
+    {
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": 9,
+      "total": 10,
+      "inspected": 2125,
+      "generated": 2239
+    },
+    {
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": 9,
+      "total": 10,
+      "inspected": 2301,
+      "generated": 2406
+    }
+  ],
+  "rows": [
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 2,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 2,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 1,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 2,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 2,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 1,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 2,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 2,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H01",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 96,
+      "axGenerated": 96,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 1,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 93,
+      "generated": 893,
+      "axGenerated": 891,
+      "mpGenerated": 2,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 93,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 891,
+      "axGenerated": 891,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 1,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 93,
+      "generated": 893,
+      "axGenerated": 891,
+      "mpGenerated": 2,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 93,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 891,
+      "axGenerated": 891,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 1,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 93,
+      "generated": 893,
+      "axGenerated": 891,
+      "mpGenerated": 2,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 93,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 891,
+      "axGenerated": 891,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 891,
+      "visited": 1,
+      "pool": 9,
+      "status": "proved"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 648,
+      "axGenerated": 640,
+      "mpGenerated": 8,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 128,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 640,
+      "axGenerated": 640,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 1,
+      "pool": 8,
+      "status": "proved"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 512,
+      "generated": 696,
+      "axGenerated": 640,
+      "mpGenerated": 56,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 512,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 640,
+      "axGenerated": 640,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 1,
+      "pool": 8,
+      "status": "proved"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 1,
+      "inspected": 579,
+      "generated": 704,
+      "axGenerated": 640,
+      "mpGenerated": 64,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 579,
+      "pool": 8,
+      "status": "proved"
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 1,
+      "inspected": 1,
+      "generated": 640,
+      "axGenerated": 640,
+      "mpGenerated": 0,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 1,
+      "pool": 8,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 22,
+      "generated": 23,
+      "axGenerated": 16,
+      "mpGenerated": 7,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 22,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 13,
+      "generated": 19,
+      "axGenerated": 16,
+      "mpGenerated": 3,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 13,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 22,
+      "generated": 23,
+      "axGenerated": 16,
+      "mpGenerated": 7,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 22,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 13,
+      "generated": 19,
+      "axGenerated": 16,
+      "mpGenerated": 3,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 13,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 22,
+      "generated": 23,
+      "axGenerated": 16,
+      "mpGenerated": 7,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 22,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 13,
+      "generated": 19,
+      "axGenerated": 16,
+      "mpGenerated": 3,
+      "rejected": 0,
+      "peakFrontier": 16,
+      "visited": 13,
+      "pool": 2,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 116,
+      "generated": 118,
+      "axGenerated": 96,
+      "mpGenerated": 22,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 95,
+      "generated": 112,
+      "axGenerated": 96,
+      "mpGenerated": 16,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 95,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 116,
+      "generated": 118,
+      "axGenerated": 96,
+      "mpGenerated": 22,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 95,
+      "generated": 112,
+      "axGenerated": 96,
+      "mpGenerated": 16,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 95,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 5,
+      "inspected": 116,
+      "generated": 118,
+      "axGenerated": 96,
+      "mpGenerated": 22,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 5,
+      "inspected": 95,
+      "generated": 112,
+      "axGenerated": 96,
+      "mpGenerated": 16,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 95,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 7,
+      "inspected": 116,
+      "generated": 122,
+      "axGenerated": 96,
+      "mpGenerated": 26,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 7,
+      "inspected": 48,
+      "generated": 108,
+      "axGenerated": 96,
+      "mpGenerated": 12,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 48,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 7,
+      "inspected": 116,
+      "generated": 122,
+      "axGenerated": 96,
+      "mpGenerated": 26,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 7,
+      "inspected": 48,
+      "generated": 108,
+      "axGenerated": 96,
+      "mpGenerated": 12,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 48,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 7,
+      "inspected": 116,
+      "generated": 122,
+      "axGenerated": 96,
+      "mpGenerated": 26,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 116,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 7,
+      "inspected": 48,
+      "generated": 108,
+      "axGenerated": 96,
+      "mpGenerated": 12,
+      "rejected": 0,
+      "peakFrontier": 96,
+      "visited": 48,
+      "pool": 4,
+      "status": "proved"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 303,
+      "axGenerated": 288,
+      "mpGenerated": 15,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 128,
+      "pool": 6,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": true,
+      "steps": 9,
+      "inspected": 109,
+      "generated": 316,
+      "axGenerated": 288,
+      "mpGenerated": 28,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 109,
+      "pool": 6,
+      "status": "proved"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 9,
+      "inspected": 337,
+      "generated": 357,
+      "axGenerated": 288,
+      "mpGenerated": 69,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 337,
+      "pool": 6,
+      "status": "proved"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": true,
+      "steps": 9,
+      "inspected": 109,
+      "generated": 316,
+      "axGenerated": 288,
+      "mpGenerated": 28,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 109,
+      "pool": 6,
+      "status": "proved"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": true,
+      "steps": 9,
+      "inspected": 337,
+      "generated": 357,
+      "axGenerated": 288,
+      "mpGenerated": 69,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 337,
+      "pool": 6,
+      "status": "proved"
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": true,
+      "steps": 9,
+      "inspected": 109,
+      "generated": 316,
+      "axGenerated": 288,
+      "mpGenerated": 28,
+      "rejected": 0,
+      "peakFrontier": 288,
+      "visited": 109,
+      "pool": 6,
+      "status": "proved"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 195,
+      "axGenerated": 175,
+      "mpGenerated": 20,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 128,
+      "pool": 5,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 196,
+      "axGenerated": 175,
+      "mpGenerated": 21,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 128,
+      "pool": 5,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 206,
+      "generated": 209,
+      "axGenerated": 175,
+      "mpGenerated": 34,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 206,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 206,
+      "generated": 209,
+      "axGenerated": 175,
+      "mpGenerated": 34,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 206,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 206,
+      "generated": 209,
+      "axGenerated": 175,
+      "mpGenerated": 34,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 206,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 206,
+      "generated": 209,
+      "axGenerated": 175,
+      "mpGenerated": 34,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 206,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 648,
+      "axGenerated": 640,
+      "mpGenerated": 8,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 128,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 650,
+      "axGenerated": 640,
+      "mpGenerated": 10,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 128,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 512,
+      "generated": 696,
+      "axGenerated": 640,
+      "mpGenerated": 56,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 512,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 512,
+      "generated": 696,
+      "axGenerated": 640,
+      "mpGenerated": 56,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 512,
+      "pool": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 715,
+      "generated": 720,
+      "axGenerated": 640,
+      "mpGenerated": 80,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 715,
+      "pool": 8,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 715,
+      "generated": 720,
+      "axGenerated": 640,
+      "mpGenerated": 80,
+      "rejected": 0,
+      "peakFrontier": 640,
+      "visited": 715,
+      "pool": 8,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 128,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 195,
+      "axGenerated": 175,
+      "mpGenerated": 20,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 128,
+      "pool": 5,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 128,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 128,
+      "generated": 193,
+      "axGenerated": 175,
+      "mpGenerated": 18,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 128,
+      "pool": 5,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 512,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 209,
+      "generated": 215,
+      "axGenerated": 175,
+      "mpGenerated": 40,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 209,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 512,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 209,
+      "generated": 215,
+      "axGenerated": 175,
+      "mpGenerated": 40,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 209,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 2048,
+      "policy": "fifo",
+      "proved": false,
+      "steps": null,
+      "inspected": 209,
+      "generated": 215,
+      "axGenerated": 175,
+      "mpGenerated": 40,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 209,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "budget": 2048,
+      "policy": "goal",
+      "proved": false,
+      "steps": null,
+      "inspected": 209,
+      "generated": 215,
+      "axGenerated": 175,
+      "mpGenerated": 40,
+      "rejected": 0,
+      "peakFrontier": 175,
+      "visited": 209,
+      "pool": 5,
+      "status": "pool_exhausted"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 0,
+      "first": null,
+      "inspected": 0,
+      "generated": 0,
+      "expanded": 0,
+      "peakFrontier": 1,
+      "visited": 1,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 2,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 2,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 2,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 2,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 1,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 6,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 6,
+      "peakFrontier": 1,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 6,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 6,
+      "peakFrontier": 1,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 6,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 6,
+      "peakFrontier": 1,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "ASSOC",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 15,
+      "expanded": 3,
+      "peakFrontier": 5,
+      "visited": 8,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "mul",
+            [
+              "v",
+              "q"
+            ],
+            [
+              "v",
+              "p"
+            ]
+          ]
+        }
+      },
+      "inspected": 38,
+      "generated": 38,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 39,
+      "generated": 43,
+      "expanded": 4,
+      "peakFrontier": 23,
+      "visited": 27,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ],
+          "?y": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 119,
+      "generated": 130,
+      "expanded": 8,
+      "peakFrontier": 73,
+      "visited": 81,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "mul",
+            [
+              "v",
+              "q"
+            ],
+            [
+              "v",
+              "p"
+            ]
+          ]
+        }
+      },
+      "inspected": 38,
+      "generated": 38,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 39,
+      "generated": 43,
+      "expanded": 4,
+      "peakFrontier": 23,
+      "visited": 27,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ],
+          "?y": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 119,
+      "generated": 130,
+      "expanded": 8,
+      "peakFrontier": 73,
+      "visited": 81,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "mul",
+            [
+              "v",
+              "p"
+            ],
+            [
+              "v",
+              "q"
+            ]
+          ],
+          "?y": [
+            "mul",
+            [
+              "v",
+              "q"
+            ],
+            [
+              "v",
+              "p"
+            ]
+          ]
+        }
+      },
+      "inspected": 38,
+      "generated": 38,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 39,
+      "generated": 43,
+      "expanded": 4,
+      "peakFrontier": 23,
+      "visited": 27,
+      "status": "proved"
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "COMM",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ],
+          "?y": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 119,
+      "generated": 130,
+      "expanded": 8,
+      "peakFrontier": 73,
+      "visited": 81,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 12,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 12,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 12,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "INV",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "f",
+            [
+              "f",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 12,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 8,
+      "generated": 8,
+      "expanded": 4,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 5,
+      "generated": 5,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 5,
+      "generated": 5,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 5,
+      "generated": 5,
+      "expanded": 3,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 3,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 5,
+      "peakFrontier": 2,
+      "visited": 6,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 4,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 4,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 4,
+      "peakFrontier": 1,
+      "visited": 4,
+      "status": "frontier_exhausted"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AC",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 6,
+      "generated": 6,
+      "expanded": 3,
+      "peakFrontier": 2,
+      "visited": 5,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "AB",
+        "direction": "forward",
+        "path": [],
+        "subst": {}
+      },
+      "inspected": 4,
+      "generated": 4,
+      "expanded": 2,
+      "peakFrontier": 2,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 7,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 9,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA9",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 9,
+      "expanded": 1,
+      "peakFrontier": 3,
+      "visited": 4,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 13,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 13,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 13,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA5",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ],
+          "?z": [
+            "v",
+            "r"
+          ]
+        }
+      },
+      "inspected": 1,
+      "generated": 13,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 26,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 16,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 12,
+      "visited": 14,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 92,
+      "generated": 102,
+      "expanded": 6,
+      "peakFrontier": 53,
+      "visited": 59,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 26,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 16,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 12,
+      "visited": 14,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 92,
+      "generated": 102,
+      "expanded": 6,
+      "peakFrontier": 53,
+      "visited": 59,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 26,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 16,
+      "generated": 26,
+      "expanded": 2,
+      "peakFrontier": 12,
+      "visited": 14,
+      "status": "proved"
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA9",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?y": [
+            "v",
+            "p"
+          ],
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 92,
+      "generated": 102,
+      "expanded": 6,
+      "peakFrontier": 53,
+      "visited": 59,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 18,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 13,
+      "visited": 15,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 118,
+      "generated": 130,
+      "expanded": 7,
+      "peakFrontier": 65,
+      "visited": 72,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 18,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 13,
+      "visited": 15,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 118,
+      "generated": 130,
+      "expanded": 7,
+      "peakFrontier": 65,
+      "visited": 72,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 30,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 18,
+      "generated": 30,
+      "expanded": 2,
+      "peakFrontier": 13,
+      "visited": 15,
+      "status": "proved"
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA8",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 118,
+      "generated": 130,
+      "expanded": 7,
+      "peakFrontier": 65,
+      "visited": 72,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 1,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 2,
+      "first": {
+        "axiom": "RA6",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "conv",
+            [
+              "conv",
+              [
+                "v",
+                "p"
+              ]
+            ]
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 2,
+      "peakFrontier": 9,
+      "visited": 11,
+      "status": "proved"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "RA6",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 128,
+      "generated": 128,
+      "expanded": 7,
+      "peakFrontier": 1,
+      "visited": 8,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 128,
+      "generated": 129,
+      "expanded": 8,
+      "peakFrontier": 74,
+      "visited": 82,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 128,
+      "generated": 132,
+      "expanded": 8,
+      "peakFrontier": 71,
+      "visited": 79,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "RA6",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 304,
+      "generated": 304,
+      "expanded": 16,
+      "peakFrontier": 1,
+      "visited": 17,
+      "status": "depth_bound"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 512,
+      "generated": 528,
+      "expanded": 27,
+      "peakFrontier": 271,
+      "visited": 298,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 512,
+      "generated": 522,
+      "expanded": 26,
+      "peakFrontier": 206,
+      "visited": 231,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": false,
+      "steps": null,
+      "first": {
+        "axiom": "RA6",
+        "direction": "reverse",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 304,
+      "generated": 304,
+      "expanded": 16,
+      "peakFrontier": 1,
+      "visited": 17,
+      "status": "depth_bound"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 2048,
+      "generated": 2066,
+      "expanded": 96,
+      "peakFrontier": 749,
+      "visited": 845,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": false,
+      "steps": null,
+      "first": null,
+      "inspected": 2048,
+      "generated": 2057,
+      "expanded": 95,
+      "peakFrontier": 624,
+      "visited": 719,
+      "status": "candidate_budget"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 31,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 31,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 31,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA3",
+        "direction": "forward",
+        "path": [],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ],
+          "?y": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 3,
+      "generated": 31,
+      "expanded": 1,
+      "peakFrontier": 2,
+      "visited": 3,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          0
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "p"
+          ]
+        }
+      },
+      "inspected": 7,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 6,
+      "visited": 7,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 128,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 128,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 128,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 512,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 512,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 512,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 2048,
+      "policy": "greedy",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 19,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 1,
+      "visited": 2,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 2048,
+      "policy": "best",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "budget": 2048,
+      "policy": "bfs",
+      "proved": true,
+      "steps": 1,
+      "first": {
+        "axiom": "RA7",
+        "direction": "forward",
+        "path": [
+          1
+        ],
+        "subst": {
+          "?x": [
+            "v",
+            "q"
+          ]
+        }
+      },
+      "inspected": 14,
+      "generated": 19,
+      "expanded": 1,
+      "peakFrontier": 11,
+      "visited": 12,
+      "status": "proved"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "P-E1",
+      "kind": "axiom_switch",
+      "a": "E07",
+      "b": "E08",
+      "labelsA": {
+        "distance": 3,
+        "first": [
+          {
+            "axiom": "AB",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "processed": 9
+      },
+      "labelsB": {
+        "distance": 3,
+        "first": [
+          {
+            "axiom": "AC",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "processed": 9
+      },
+      "results": [
+        {
+          "budget": 128,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 128,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 128,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 512,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 2048,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        }
+      ]
+    },
+    {
+      "id": "P-E2",
+      "kind": "goal_switch",
+      "a": "E09",
+      "b": "E10",
+      "labelsA": {
+        "distance": 2,
+        "first": [
+          {
+            "axiom": "AC",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "processed": 6
+      },
+      "labelsB": {
+        "distance": 2,
+        "first": [
+          {
+            "axiom": "AB",
+            "direction": "forward",
+            "path": [],
+            "subst": {}
+          }
+        ],
+        "processed": 6
+      },
+      "results": [
+        {
+          "budget": 128,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 128,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 128,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 512,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "greedy",
+          "bothProved": false,
+          "bothFirstOptimal": false
+        },
+        {
+          "budget": 2048,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        }
+      ]
+    },
+    {
+      "id": "P-R1",
+      "kind": "goal_switch",
+      "a": "R09",
+      "b": "R10",
+      "labelsA": {
+        "distance": 1,
+        "first": [
+          {
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              0
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "p"
+              ]
+            }
+          }
+        ],
+        "processed": 19
+      },
+      "labelsB": {
+        "distance": 1,
+        "first": [
+          {
+            "axiom": "RA7",
+            "direction": "forward",
+            "path": [
+              1
+            ],
+            "subst": {
+              "?x": [
+                "v",
+                "q"
+              ]
+            }
+          }
+        ],
+        "processed": 19
+      },
+      "results": [
+        {
+          "budget": 128,
+          "policy": "greedy",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 128,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 128,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "greedy",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 512,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "greedy",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "best",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        },
+        {
+          "budget": 2048,
+          "policy": "bfs",
+          "bothProved": true,
+          "bothFirstOptimal": true
+        }
+      ]
+    }
+  ],
+  "negativeCount": 9,
+  "positiveWitnesses": [
+    {
+      "id": "H01",
+      "family": "H",
+      "group": "axiom",
+      "witnessSteps": 1
+    },
+    {
+      "id": "H02",
+      "family": "H",
+      "group": "axiom",
+      "witnessSteps": 1
+    },
+    {
+      "id": "H03",
+      "family": "H",
+      "group": "axiom",
+      "witnessSteps": 1
+    },
+    {
+      "id": "H04",
+      "family": "H",
+      "group": "identity",
+      "witnessSteps": 5
+    },
+    {
+      "id": "H05",
+      "family": "H",
+      "group": "nested_identity",
+      "witnessSteps": 5
+    },
+    {
+      "id": "H06",
+      "family": "H",
+      "group": "lift",
+      "witnessSteps": 7
+    },
+    {
+      "id": "H07",
+      "family": "H",
+      "group": "nested_lift",
+      "witnessSteps": 9
+    },
+    {
+      "id": "H08",
+      "family": "H",
+      "group": "contraction",
+      "witnessSteps": 29
+    },
+    {
+      "id": "H09",
+      "family": "H",
+      "group": "composition",
+      "witnessSteps": 161
+    },
+    {
+      "id": "H10",
+      "family": "H",
+      "group": "double_neg_intro",
+      "witnessSteps": 35
+    },
+    {
+      "id": "E01",
+      "family": "E",
+      "group": "reflexive",
+      "witnessSteps": 0
+    },
+    {
+      "id": "E02",
+      "family": "E",
+      "group": "comm",
+      "witnessSteps": 1
+    },
+    {
+      "id": "E03",
+      "family": "E",
+      "group": "assoc",
+      "witnessSteps": 1
+    },
+    {
+      "id": "E04",
+      "family": "E",
+      "group": "reorder",
+      "witnessSteps": 2
+    },
+    {
+      "id": "E05",
+      "family": "E",
+      "group": "repeated_variable",
+      "witnessSteps": 2
+    },
+    {
+      "id": "E06",
+      "family": "E",
+      "group": "involution",
+      "witnessSteps": 2
+    },
+    {
+      "id": "E07",
+      "family": "E",
+      "group": "axiom_switch",
+      "witnessSteps": 3
+    },
+    {
+      "id": "E08",
+      "family": "E",
+      "group": "axiom_switch",
+      "witnessSteps": 3
+    },
+    {
+      "id": "E09",
+      "family": "E",
+      "group": "goal_switch",
+      "witnessSteps": 2
+    },
+    {
+      "id": "E10",
+      "family": "E",
+      "group": "goal_switch",
+      "witnessSteps": 2
+    },
+    {
+      "id": "R01",
+      "family": "R",
+      "group": "primitive",
+      "witnessSteps": 1
+    },
+    {
+      "id": "R02",
+      "family": "R",
+      "group": "primitive",
+      "witnessSteps": 1
+    },
+    {
+      "id": "R03",
+      "family": "R",
+      "group": "primitive",
+      "witnessSteps": 1
+    },
+    {
+      "id": "R04",
+      "family": "R",
+      "group": "converse",
+      "witnessSteps": 3
+    },
+    {
+      "id": "R05",
+      "family": "R",
+      "group": "converse",
+      "witnessSteps": 3
+    },
+    {
+      "id": "R06",
+      "family": "R",
+      "group": "context",
+      "witnessSteps": 2
+    },
+    {
+      "id": "R07",
+      "family": "R",
+      "group": "distribution",
+      "witnessSteps": 11
+    },
+    {
+      "id": "R08",
+      "family": "R",
+      "group": "boolean",
+      "witnessSteps": 1
+    },
+    {
+      "id": "R09",
+      "family": "R",
+      "group": "goal_switch",
+      "witnessSteps": 1
+    },
+    {
+      "id": "R10",
+      "family": "R",
+      "group": "goal_switch",
+      "witnessSteps": 1
+    }
+  ]
+}
