@@ -88,3 +88,10 @@ experiments:
     title: "Three-system formal difficulty and deduction pilot"
     path: studies/S004-microformal/experiments/E014-formal-difficulty-pilot/
     status: exploratory
+
+  - id: E015
+    study_id: S004
+    slug: formal-benchmark-expansion
+    title: "Diversified formal capability benchmark"
+    path: studies/S004-microformal/experiments/E015-formal-benchmark-expansion/
+    status: exploratory
