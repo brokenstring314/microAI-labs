@@ -22,3 +22,9 @@ benchmarks:
     name: "Tree-pattern generalization"
     path: benchmarks/B004-tree-pattern-generalization/
     status: exploratory
+
+  - id: B005
+    slug: formal-difficulty
+    name: "MicroFormal difficulty and deduction benchmark v0.1"
+    path: benchmarks/B005-formal-difficulty/
+    status: exploratory
