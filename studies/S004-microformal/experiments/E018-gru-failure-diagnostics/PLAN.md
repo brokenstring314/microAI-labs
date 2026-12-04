@@ -1,0 +1,9 @@
+# E018 — Diagnose failure of original Global GRU
+
+Owner requested P0 then P1, stop after epoch64 and report. No P2+ execution, no new architecture, loss, learning rate, data distribution, or B weight changes.
+
+P0: from the original seed-specific random initial Global weights, fit nested subsets of 16/64/256 pairs sampled without replacement from E017 train using one fixed shuffle (seed 20261204); all 3 seeds. Original BCE, AdamW lr .003 wd0, gradient clipping 1, batch64 pairs. Per subset cap 512 updates, report train paired accuracy/BCE and binary accuracy at updates 0/32/64/128/256/512; may stop early at a measured 100% paired fit with BCE <= .05. No test-based tuning. Diagnose ability to memorize finite training sets, not generalization. Budget is an explicit pilot choice.
+
+P1: restore all three epoch12 Global weights, AdamW state, original Python and Torch RNG, and maintain original training data/order algorithm. E017 shared Python RNG with factored branch: advance RNG exactly as the 32 local batches per epoch (64 positive and 64 negative comparisons, 128 dispatch tokens sampled per batch) before global shuffle. No need to update independent factored weights. Retain same batch size, loss, learning rate, gradient clipping and epoch schedule; continue epochs13–64 (988 additional optimizer updates/seed). Save epoch32 and64 model/optimizer/RNG checkpoints; validation each epoch, report train/test/deep/novel at 12/32/64. Evaluation deterministic, no weight changes or early stop based on held-out. Report loss, binary and paired accuracy, positive/negative acceptance. Preserve old checkpoints. Distinguish repeated public evaluation from sealed generalization.
+
+P2 hidden-state diagnostic; P3 objective; P4 pattern conditioning; P5 readout; P6 capacity; P7 curriculum; P8 intermediate supervision: planned only, not authorized for this run. No epoch128.
