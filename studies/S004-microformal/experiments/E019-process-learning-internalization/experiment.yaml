@@ -1,0 +1,28 @@
+id: E019
+study_id: S004
+title: Process learning and reasoning internalization
+status: planned
+opened: "2026-12-04"
+predecessor: E018
+hypothesis: Verified process supervision can improve reusable computation and endpoint transfer relative to final-result-only supervision; explicit process competence may later support latent recurrent computation.
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [generation, theorem_proving, classification, representation_learning]
+  capabilities: [reasoning, compositional_reasoning, systematic_generalization, transfer]
+  modalities: [symbolic]
+  architectures: [gru, rnn, custom]
+  training_methods: [supervised, distillation]
+formal_system_initial: hilbert-classical-v1
+model:
+  status: not_selected
+data:
+  status: design_pending
+  public_calibration_references: [B005, B006]
+resource_budget:
+  max_trainable_neural_parameters: 50000
+  device_preference: cpu
+  exact_training_budget: pending_protocol
+planned_comparisons: [endpoint_only, explicit_process, process_pretraining, process_to_latent]
+current_gate: dataset_and_task_design
+runs_executed: 0
+design: DESIGN.md
