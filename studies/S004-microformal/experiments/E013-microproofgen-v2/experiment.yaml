@@ -1,0 +1,23 @@
+id: E013
+study_id: S004
+title: "MicroProofGen V2 — three-system symbolic infrastructure"
+status: exploratory
+hypothesis: "A shared certificate interface can support Hilbert inference and configurable equality reasoning, including Tarski relation algebra, without assuming unprovided algebraic laws."
+classification:
+  domains: [mathematics, computer_science]
+  tasks: [formal_search, theorem_proving]
+  capabilities: [compositional_reasoning, transfer]
+  modalities: [symbolic]
+  architectures: [symbolic_search]
+  training_methods: [not_applicable]
+systems: [hilbert-classical-v1, equality-free-v1, tarski-ra-v1]
+trainable_parameters: 0
+frozen_neural_parameters: 0
+limits:
+  max_nodes_per_term: 128
+  max_depth_per_term: 32
+  max_certificate_lines: 4096
+  default_bfs_depth: 4
+  default_bfs_states: 1000
+  default_successor_inspections: 100000
+evaluation: public_infrastructure_smoke_only
