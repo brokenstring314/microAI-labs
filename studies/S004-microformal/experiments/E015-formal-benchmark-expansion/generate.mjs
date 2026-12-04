@@ -1,4 +1,5 @@
 import {readFileSync} from "node:fs";
+import {pathToFileURL} from "node:url";
 import {systems,compile} from "../../../../src/microproofgen-v2/core.mjs";
 function generate(systems,compile,previous){
  const S=systems(),J=JSON.stringify,clone=x=>JSON.parse(J(x)),eq=(a,b)=>J(a)===J(b),ok=(b,m)=>{if(!b)throw Error(m)};
@@ -204,4 +205,4 @@ function generate(systems,compile,previous){
 }
 export {generate};
 const previous=["H","R"].flatMap(f=>readFileSync(new URL("../E014-formal-difficulty-pilot/cases-"+f+".jsonl",import.meta.url),"utf8").trim().split("\n").map(JSON.parse)).filter(x=>x.certificate);
-console.log(JSON.stringify(generate(systems,compile,previous)));
+if(process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) console.log(JSON.stringify(generate(systems,compile,previous)));
