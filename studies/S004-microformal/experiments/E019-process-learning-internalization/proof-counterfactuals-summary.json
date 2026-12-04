@@ -1,0 +1,98 @@
+{
+  "generator_commit": "7f1797af366ab882ac20e0d78bfbaf9e294fda28",
+  "generator_blob": "497ff91e6611241eb09d124e7f5e3561ff0e0e32",
+  "a1_blob": "7554d3a981e1a34337ff9e6a3eb67b28ec01813f",
+  "a2_blob": "75c5a5798171c732ef9ab0a9344c0ac030187969",
+  "kernel_blob": "d3600ec23b89358486f22786d744ebb6c649e779",
+  "upstream_commit": "37c57f6ac2b1b6fc1fdb71d086e9f05577412643",
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "execution": "Fetched final generator executed twice against pinned A1/A2/core/upstream in connector V8; complete records, panels and summary serialized identically. Node CLI not executed.",
+  "status": "public_candidate_quarantine",
+  "neural_parameters": 0,
+  "config": {
+    "chainLengths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "formulaStyles": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "premiseEdits": [
+      "start",
+      "edge_antecedent",
+      "edge_consequent"
+    ],
+    "maxGoalSwitchParents": 128,
+    "maxSourceFormulaNodes": 64,
+    "seed": null,
+    "goalAxiomOrder": "six permutations cycled",
+    "negativeGoalAtomVisible": true,
+    "premiseReplacementAtomVisible": true
+  },
+  "panels": 224,
+  "observations": 928,
+  "premise": {
+    "panels": 96,
+    "observations": 288,
+    "positive": 192,
+    "negative": 96,
+    "structuralFamilies": 32,
+    "matchedFlipPairs": 96,
+    "labelPreservingPairs": 96
+  },
+  "goal": {
+    "eligibleParents": 1072,
+    "panels": 128,
+    "observations": 640,
+    "positive": 512,
+    "negative": 128,
+    "disjointActionPairs": 128,
+    "labelPreservingPairs": 256,
+    "allNegativesProvableWithAX": 128,
+    "actionSetSizes": {
+      "1": 512
+    }
+  },
+  "audit": {
+    "premiseWitnesses": 192,
+    "premiseMPSteps": 1056,
+    "countermodels": 96,
+    "negativePremisesChecked": 720,
+    "certifiedContexts": 256,
+    "extendedCertificates": 640,
+    "mpPairsEnumerated": 249674,
+    "mpValidPairs": 3870,
+    "negativeGoalAtomVisible": 128,
+    "premiseSameVocabulary": 96,
+    "negativeGoalsChecked": 256
+  },
+  "exactObservationDuplicates": 128,
+  "exactLabelConflicts": 0,
+  "notes": [
+    "Premise witnesses use explicitly supplied assumptions, verified MP steps through trusted derive; not theorem certificates from an empty ledger. Countermodels prove non-entailment, not merely bounded search failure.",
+    "Goal negatives mean unreachable by ONE MP using fixed ledger; all have checked AX+MP theorem witnesses. Exhaustive enumeration covers ordered MP pairs only, not all Hilbert actions.",
+    "Each panel includes label-preserving control; raw positive/negative totals intentionally unbalanced due to controls, matched flip pair balanced. No final splits. Synthetic chain styles and edits share lineage; do not count them as independent systems.",
+    "Goal panels inherit A1/A2 lineage; A3 paired errors are separate tasks. No variable augmentation or model training."
+  ],
+  "additionalAudit": {
+    "uniqueJoinIds": 928,
+    "uniqueExactObservations": 800,
+    "matchedPremiseGoalPanels": 96,
+    "positiveGoalActions": 512,
+    "negativeGoalObservations": 128,
+    "positiveQOffsetFromEnd": {
+      "0": 170,
+      "1": 170,
+      "2": 172
+    }
+  }
+}
