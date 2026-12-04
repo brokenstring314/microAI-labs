@@ -21,3 +21,7 @@ Follow the owner-approved [proof-first corpus design recommendations](PROOF_CORP
 ## A1 implementation status
 
 See [A1 proof bank build and audit](PROOF_BANK_A1.md), [generator](build-proof-bank.mjs), and [verified statistics](proof-bank-summary.json). The pinned import and native constructor pilot produced 1,024 valid certificates in V8; full local export remains pending. All records remain quarantined, without frozen splits or augmentation. Next: A2 alternative derivations and shared dependency structures, then subsequent proof-first work packages. No neural training.
+
+## A2 implementation status
+
+See [A2 alternative derivations and shared dependencies](PROOF_ALTERNATIVES_A2.md), [generator](build-proof-alternatives.mjs), and [statistics](proof-alternatives-summary.json). 566 new verified candidates (438 alternatives for 287 existing endpoints, plus 128 proofs of 64 new constructed endpoints), including 64 proofs with actual derived-line reuse. A1+A2 totals 1,590 candidate certificates; source/endpoint lineage components recorded but no split assigned. Native CLI export pending. Next: A3 matched proof errors, first-error localization and verified repairs. No neural training.
