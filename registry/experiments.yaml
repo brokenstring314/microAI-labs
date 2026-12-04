@@ -95,3 +95,10 @@ experiments:
     title: "Diversified formal capability benchmark"
     path: studies/S004-microformal/experiments/E015-formal-benchmark-expansion/
     status: exploratory
+
+  - id: E016
+    study_id: S004
+    slug: hilbert-transfer-pilot
+    title: "Hilbert goal-conditioned MP policy and B core transfer pilot"
+    path: studies/S004-microformal/experiments/E016-hilbert-transfer-pilot/
+    status: exploratory
