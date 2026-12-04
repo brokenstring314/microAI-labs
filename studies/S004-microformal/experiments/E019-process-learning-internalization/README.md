@@ -1,0 +1,19 @@
+# E019 — Process learning and reasoning internalization
+
+**Status: planned (design started 2026-12-04).** Successor hypothesis to [E018 final report](../E018-gru-failure-diagnostics/FINAL_REPORT.md), within S004 MicroFormal. No training or generated dataset yet. Historical B, E016–E018 models and B005/B006 remain unchanged.
+
+## Research question
+
+Does learning verified intermediate mathematical transformations induce transferable computational mechanisms in tiny neural networks, compared with learning only final outcomes? Can those mechanisms subsequently operate in a recurrent latent workspace without teacher-provided intermediates?
+
+Start with the classical propositional Hilbert system (AX1/AX2/AX3 and MP) already implemented in MicroProofGen V2. Distinguish syntactic schema matching, substitution, MP, derivability from supplied premises, and logical equivalence. A noninstance of one schema need not be a nontheorem.
+
+Read [DESIGN.md](DESIGN.md) before implementing data, model or training. Stage A is dataset/task design and audits, not a new training run. Stage B selects a small shared compute interface with explicit process generation; Stage C compares supervision; Stage D tests internalization after explicit process competence. No neural architecture or exact dataset size is frozen yet. Parameter ceiling 50,000 trainable neural parameters; CPU-first. No new R/M/D/B IDs assigned until corresponding objects actually exist.
+
+## Gate before first training
+
+Approve and freeze data specification, independent split manifest, inference interface, model/parameter accounting, process and final-loss definitions, budget, symbolic baselines, and evaluation criteria. Use a new experiment run record for every executed configuration. B006 is a public reference and calibration resource, not a sealed test set. Do not train on its targets and then report them as independent evaluation.
+
+## Current next step
+
+Design and validate a small trajectory corpus in the Hilbert setting: verified substitutions and MP chains, multiple derivations per family, matched valid/invalid trajectories, independent endpoint and structural holdouts. Inspect samples and compare zero-parameter baselines before selecting the model. No training started.
