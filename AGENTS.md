@@ -127,3 +127,7 @@ The owner selected exactly three P0 environments: classical propositional Hilber
 ## S004 / E014 B005 difficulty calibration handoff
 
 R050 executes 30 positive tasks and constructs 9 explicit negative countermodels across Hilbert, configurable equational logic and Tarski relation algebra. Three bounded paired fixtures test goal and axiom-conditioned action choice. All 240 baseline rows and 39 cases reproduce exactly from fetched source in V8. See E014 report, REFERENCES.md and benchmarks/B005-formal-difficulty/. Public calibration only, no training/held-out claims. Hilbert failures reflect finite formula-pool exhaustion; RA left distribution has a verified 11-rewrite witness but is missed by current search budgets. Do not infer unprovability from search failure or equate candidate counts across interfaces. No external benchmark imported or neural policy trained. Node CLI execution pending.
+
+## S004 / E015 B006 v0.2
+
+R051 expands public calibration to 2120 records across nine task types, exactly three foundational environments. 560 verified positive goals, 250 standalone countermodels, 60 axiom-ablation pairs. See E015 report and B006 README. Use build.mjs to export observations separately from labels and proofs; compact archives are not model inputs. Direct-rule baseline solves 247/560 derivation goals. Witness length is not minimum. No training or sealed splits, no external corpus imported, native Node CLI not executed. Preserve historical B005. Next: group-independent structural holdouts, search curves, and normalized external targets.
