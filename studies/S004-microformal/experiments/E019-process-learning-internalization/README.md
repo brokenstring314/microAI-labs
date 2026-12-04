@@ -25,3 +25,7 @@ See [A1 proof bank build and audit](PROOF_BANK_A1.md), [generator](build-proof-b
 ## A2 implementation status
 
 See [A2 alternative derivations and shared dependencies](PROOF_ALTERNATIVES_A2.md), [generator](build-proof-alternatives.mjs), and [statistics](proof-alternatives-summary.json). 566 new verified candidates (438 alternatives for 287 existing endpoints, plus 128 proofs of 64 new constructed endpoints), including 64 proofs with actual derived-line reuse. A1+A2 totals 1,590 candidate certificates; source/endpoint lineage components recorded but no split assigned. Native CLI export pending. Next: A3 matched proof errors, first-error localization and verified repairs. No neural training.
+
+## A3 implementation status
+
+See [A3 proof errors and repairs](PROOF_ERRORS_A3.md), [generator](build-proof-errors.mjs), and [statistics](proof-errors-summary.json). All 1,590 A1+A2 parents covered; 6,228 matched pairs (12,456 observations), 6,228 verified repairs and 2,514 alternate whole-proof witnesses. Distinguish invalid proof from false theorem, and wrong goal from an invalid line. Position skew, duplicate controls and further shortcut audits remain; IDs/export order permuted and IDs excluded from model features. Native CLI export and final splits pending. Next: A4 matched counterfactual proof tasks. No neural training.
