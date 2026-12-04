@@ -15,3 +15,8 @@ studies:
     title: "MicroGo — general versus specialized Go intelligence"
     path: studies/S003-microgo/
     status: active
+  - id: S004
+    slug: microformal
+    title: "MicroFormal — cross-system formal reasoning in tiny models"
+    path: studies/S004-microformal/
+    status: active
