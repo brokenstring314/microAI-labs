@@ -36,7 +36,7 @@ try{
  const H=compile(systems().hilbert,{maxNodes:4096,maxDepth:128,maxLines:4096});
  const write=(n,rs)=>fs.writeFileSync(path.join(d,n),rs.map(J).join("\n")+"\n",{flag:"wx"});
  write("observations.jsonl",rows.map(r=>({id:r.id,task:"execute_hidden_judgements",system:systems().hilbert,program:r.certificate.steps.map(s=>s.action),action_interface:"execute_given_AX_MP_program",step_budget:r.certificate.steps.length})));
- write("labels.jsonl",rows.map(r=>({id:r.id,endpoint:{formula:H.verify(r.certificate).formula},process:r.certificate.steps.slice(0,-1).map((s,i)=>({index:i,formula:s.judgement.formula}))})));
+ write("labels.jsonl",rows.map(r=>({id:r.id,endpoint:{formula:H.verify(r.certificate).formula},process:r.certificate.steps.slice(0,-1).map((s,i)=>({line:i,formula:s.judgement.formula}))})));
  write("private-metadata.jsonl",rows.map(({certificate,goal,...r})=>({...r,...roles.get(r.id)})));
  fs.writeFileSync(path.join(d,"panel.json"),J(expected.panelPairs)+"\n",{flag:"wx"});
  run("replay-a8-6.mjs",[path.join(out,"transfer")]);
