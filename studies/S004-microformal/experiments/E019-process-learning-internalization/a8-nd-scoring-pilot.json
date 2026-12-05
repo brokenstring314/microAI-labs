@@ -1,0 +1,90 @@
+{
+  "status": "public_development_only",
+  "pilot_blob": "c5b37df79fb81150830dec21b21382b26ab3f94b",
+  "scorer_blob": "a61d520a28ab60ca78d25a030396d5471f298230",
+  "deterministicReplay": true,
+  "retained": 248,
+  "byPanel": {
+    "long": 87,
+    "long_deep": 158,
+    "structural": 3
+  },
+  "originalClusterRestrictedSizes": [
+    244,
+    3,
+    1
+  ],
+  "rawLines": 62321,
+  "results": {
+    "oracle": {
+      "rows": 248,
+      "exactEndpoint": 248,
+      "syntaxValidEndpoint": 248,
+      "missing": 0,
+      "processSubmitted": 248,
+      "processComplete": 248,
+      "processAllValid": 248,
+      "processAndEndpoint": 248,
+      "firstErrorLineHistogram": {},
+      "teacherReferenceLines": 62073,
+      "exactPredictedLines": 62073
+    },
+    "copyLastBinding": {
+      "rows": 248,
+      "exactEndpoint": 0,
+      "syntaxValidEndpoint": 248,
+      "missing": 0,
+      "processSubmitted": 0,
+      "processComplete": 0,
+      "processAllValid": 0,
+      "processAndEndpoint": 0,
+      "firstErrorLineHistogram": {},
+      "teacherReferenceLines": 0,
+      "exactPredictedLines": 0
+    },
+    "lastAXJudgement": {
+      "rows": 248,
+      "exactEndpoint": 0,
+      "syntaxValidEndpoint": 248,
+      "missing": 0,
+      "processSubmitted": 0,
+      "processComplete": 0,
+      "processAllValid": 0,
+      "processAndEndpoint": 0,
+      "firstErrorLineHistogram": {},
+      "teacherReferenceLines": 0,
+      "exactPredictedLines": 0
+    },
+    "allMissing": {
+      "rows": 248,
+      "exactEndpoint": 0,
+      "syntaxValidEndpoint": 0,
+      "missing": 248,
+      "processSubmitted": 0,
+      "processComplete": 0,
+      "processAllValid": 0,
+      "processAndEndpoint": 0,
+      "firstErrorLineHistogram": {},
+      "teacherReferenceLines": 0,
+      "exactPredictedLines": 0
+    }
+  },
+  "perturbedProcessControl": {
+    "rows": 248,
+    "exactEndpoint": 248,
+    "syntaxValidEndpoint": 248,
+    "missing": 0,
+    "processSubmitted": 248,
+    "processComplete": 248,
+    "processAllValid": 247,
+    "processAndEndpoint": 247,
+    "firstErrorLineHistogram": {
+      "0": 1
+    },
+    "teacherReferenceLines": 62073,
+    "exactPredictedLines": 62072
+  },
+  "notes": [
+    "No model was trained. Oracle is a trusted symbolic execution baseline, not neural capability. Cluster sizes restrict the original components; connectivity was not recomputed after removal, so they are conservative grouping. Copy/last AX baselines test only two shortcuts."
+  ]
+}
