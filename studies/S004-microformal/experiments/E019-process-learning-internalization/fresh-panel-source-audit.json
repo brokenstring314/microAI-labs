@@ -1,0 +1,15 @@
+{
+  "source_commit": "3c8de48dd23de000494df150fb43300e70351e86",
+  "inputRows": 96,
+  "benchProofs": 170,
+  "benchmarkShapeHits": [],
+  "benchmarkIntermediateHits": [],
+  "baseIntermediateHits": [
+    "a7r-structural-003",
+    "a7r-structural-004",
+    "a7r-structural-018",
+    "a7r-structural-019",
+    "a7r-structural-020"
+  ],
+  "source": "B005/B006 regenerated witnesses; A1/A2 all nonfinal judgements"
+}
