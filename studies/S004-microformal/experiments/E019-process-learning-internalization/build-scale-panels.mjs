@@ -1,0 +1,75 @@
+function buildScalePanels(bank,alts,systems,compile,{maxScale=16000,emit=()=>{}}={}){
+ const J=JSON.stringify,eq=(a,b)=>J(a)===J(b),ok=(b,m)=>{if(!b)throw Error(m)},I=(a,b)=>["imp",a,b],V=n=>["v",n],sys=systems().hilbert,H=compile(sys,{maxNodes:4096,maxDepth:128,maxLines:4096}),axioms=new Map(sys.axioms.map(a=>[a.id,a.formula]));
+ const scales=[1000,4000,16000,64000].filter(x=>x<=maxScale);ok(scales.at(-1)===maxScale,"unsupported scale");
+ const cfg={scales,maxScale,difficulty:"proof DAG depth, shallow <=7; medium 8..10; deep >=11",oodRule:"whole provisional component containing any core proof >39 lines or depth >=17",devRule:"FNV-1a hash of remaining group ID modulo 10 == 0",trainQuota:"round robin shallow, medium, deep; exact nested prefixes",variant:"uniform whole-proof substitution of a goal atom by a bounded coded implicational formula with fresh atoms; original at variant 0",seed:null};
+ const all=[...bank.records,...alts.records],byId=new Map(all.map(r=>[r.id,r])),groupOf=new Map();for(const g of alts.splitGroups)for(const id of g.ids)groupOf.set(id,g.group_id);
+ const hash=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h};
+ const contains=(t,x)=>eq(t,x)||Array.isArray(t)&&t[0]!=="v"&&t.slice(1).some(y=>contains(y,x));
+ function vars(t,out=new Set()){if(t[0]==="v")out.add(t[1]);else for(const x of t.slice(1))vars(x,out);return out}
+ function norm(t,m=new Map()){if(t[0]==="v"){if(!m.has(t[1]))m.set(t[1],m.size);return V("a"+m.get(t[1]))}return [t[0],...t.slice(1).map(x=>norm(x,m))]}
+ const alpha=t=>J(norm(t));
+ function normalizeProgram(program){const m=new Map();return J(program.map(a=>a.op==="MP"?a:{op:"AX",axiom:a.axiom,subst:Object.fromEntries(Object.keys(a.subst).sort().map(k=>[k,norm(a.subst[k],m)]))}))}
+ const depthOf=r=>r.metadata.proofDepth??r.metadata.depth;
+ const bucket=r=>depthOf(r)<=7?"shallow":depthOf(r)<=10?"medium":"deep",buckets=["shallow","medium","deep"];
+ function diagnostic(steps,goal){return steps.at(-1).action.op!=="MP"||steps.slice(0,-1).some(s=>eq(s.judgement.formula,goal))||steps.some(s=>s.action.op==="AX"&&Object.values(s.action.subst).some(t=>contains(t,goal)))}
+ const core=all.filter(r=>!diagnostic(r.teacher.certificate.steps,r.teacher.endpoint));ok(core.length===1515,"A5 core drift");
+ const oodGroups=new Set(core.filter(r=>r.metadata.lines>39||depthOf(r)>=17).map(r=>groupOf.get(r.id)));
+ const assignment=new Map();for(const g of alts.splitGroups)assignment.set(g.group_id,oodGroups.has(g.group_id)?"ood":hash("a6-dev:"+g.group_id)%10===0?"dev":"train");
+ const split=r=>assignment.get(groupOf.get(r.id)),pool={train:core.filter(r=>split(r)==="train"),dev:core.filter(r=>split(r)==="dev"),ood:core.filter(r=>split(r)==="ood")};ok(Object.values(pool).every(x=>x.length),"empty pool");
+ // Block endpoints and programs of all reserved source records (including diagnostic-only).
+ const forbiddenEndpoints=new Set(),forbiddenPrograms=new Set();for(const r of all)if(split(r)!=="train"){forbiddenEndpoints.add(alpha(r.teacher.endpoint));forbiddenPrograms.add(normalizeProgram(r.teacher.certificate.steps.map(s=>s.action)))}
+ const audit={sourceCore:core.length,sourceDiagnostic:all.length-core.length,attempts:0,rejectedCopyRisk:0,rejectedReservedEndpoint:0,rejectedReservedProgram:0,rejectedDuplicateProgram:0,kernelFailures:0,trainCertificates:0,devCertificates:0,oodCertificates:0,partialStatesVerified:0,exactDuplicateTrainPrograms:0,alphaDuplicateTrainPrograms:0};
+ const seen=new Set(),exactSeen=new Set(),seenEval=new Set(),evalConflicts=0;
+ function substitute(t,name,repl){if(t[0]==="v")return t[1]===name?repl:t;return [t[0],...t.slice(1).map(x=>substitute(x,name,repl))]}
+ function variant(r,v){const old=r.teacher.certificate.steps,goal=r.teacher.endpoint;if(v===0)return {program:old.map(s=>s.action),goal};const names=[...vars(goal)].sort(),used=new Set();for(const s of old)vars(s.judgement.formula,used);let j=0;function fresh(){let n;do{n="aug"+j++}while(used.has(n));used.add(n);return V(n)}
+  const name=names[(v-1)%names.length],code=Math.floor((v-1)/names.length)+1;let t=I(fresh(),["bot"]);for(const bit of code.toString(2))t=bit==="0"?I(fresh(),t):I(t,fresh());const program=old.map(({action:a})=>a.op==="MP"?a:{...a,subst:Object.fromEntries(Object.entries(a.subst).map(([k,x])=>[k,substitute(x,name,t)]))});return {program,goal:substitute(goal,name,t)}
+ }
+ function jsonTokens(t){if(t===null||typeof t!=="object")return 1;if(Array.isArray(t))return 2+Math.max(0,t.length-1)+t.reduce((n,x)=>n+jsonTokens(x),0);const v=Object.values(t);return 2+Math.max(0,v.length-1)+2*v.length+v.reduce((n,x)=>n+jsonTokens(x),0)}
+ function partials(a,line,expected){let t=axioms.get(a.axiom),out=[];const keys=Object.keys(a.subst).sort();function bind(t,k,x){if(typeof t==="string")return t===k?x:t;if(t[0]==="v")return t;return [t[0],...t.slice(1).map(v=>bind(v,k,x))]}
+  for(const [i,k] of keys.entries()){t=bind(t,k,a.subst[k]);if(i+1<keys.length){H.check(t,true);out.push({line,afterBinding:i+1,template:t});audit.partialStatesVerified++}}ok(eq(t,expected),"partial mismatch");return out}
+ function nodeCount(t){return t[0]==="v"?1:1+t.slice(1).reduce((n,x)=>n+nodeCount(x),0)}
+ function depth(t){return t[0]==="v"||t.length===1?0:1+Math.max(...t.slice(1).map(depth))}
+ const freshStats=()=>({rows:0,parents:new Set(),groups:new Set(),alphaEndpoints:new Set(),shapes:new Set(),labeledTrees:new Set(),lines:0,mp:0,ax:0,partialStates:0,branchingMP:0,proofsWithReuse:0,proofDepth:{min:Infinity,max:0,sum:0},proofLength:{min:Infinity,max:0,sum:0},maxFormulaNodes:{min:Infinity,max:0,sum:0},maxFormulaDepth:{min:Infinity,max:0,sum:0},variableCount:{min:Infinity,max:0,sum:0},maxBindingNodes:{min:Infinity,max:0,sum:0},jsonTokens:{observation:0,V0:0,V1:0,V2:0},bucketCounts:{shallow:0,medium:0,deep:0},sources:{}});
+ const accum={train:freshStats(),dev:freshStats(),ood:freshStats()},perBucket=Object.fromEntries(buckets.map(b=>[b,freshStats()])),snapshots={},recipes=[],evalRecipes=[];
+ function pushMetric(o,x){o.min=Math.min(o.min,x);o.max=Math.max(o.max,x);o.sum+=x}
+ function recordStats(st,m){st.rows++;st.parents.add(m.parent);st.groups.add(m.group);st.alphaEndpoints.add(m.alphaEndpoint);st.shapes.add(m.shape);st.labeledTrees.add(m.tree);for(const k of ["lines","mp","ax","partialStates","branchingMP"])st[k]+=m[k];st.proofsWithReuse+=Number(m.reuse);for(const k of ["proofDepth","proofLength","maxFormulaNodes","maxFormulaDepth","variableCount","maxBindingNodes"])pushMetric(st[k],m[k]);for(const k of Object.keys(st.jsonTokens))st.jsonTokens[k]+=m.jsonTokens[k];st.bucketCounts[m.bucket]++;st.sources[m.source]=(st.sources[m.source]??0)+1}
+ function finish(st){const out={...st};for(const k of ["parents","groups","alphaEndpoints","shapes","labeledTrees"])out[k]=st[k].size;for(const k of ["proofDepth","proofLength","maxFormulaNodes","maxFormulaDepth","variableCount","maxBindingNodes"])out[k]={min:st.rows?st[k].min:null,max:st.rows?st[k].max:null,mean:st.rows?st[k].sum/st.rows:null};return out}
+ let fingerprint=2166136261;
+ function fingerprintRow(row){const str=J(row);for(let i=0;i<str.length;i++)fingerprint=Math.imul(fingerprint^str.charCodeAt(i),16777619)>>>0}
+ function make(r,v,part,ordinal){
+  audit.attempts++;const {program,goal}=variant(r,v),ak=alpha(goal),pk=normalizeProgram(program),raw=J(program);
+  if(part==="train"){if(forbiddenEndpoints.has(ak)){audit.rejectedReservedEndpoint++;return null}if(forbiddenPrograms.has(pk)){audit.rejectedReservedProgram++;return null}if(seen.has(pk)){audit.rejectedDuplicateProgram++;return null}}
+  let c;try{c=H.certificate(program);ok(eq(H.verify(c),{formula:goal}),"uniform substitution endpoint")}catch(e){audit.kernelFailures++;throw e}
+  if(diagnostic(c.steps,goal)){audit.rejectedCopyRisk++;return null}
+  const process=c.steps.slice(0,-1).map((s,line)=>({line,formula:s.judgement.formula})),partial=[],names=new Set(),refs=Array(program.length).fill(0);let mp=0,branchingMP=0,maxNodes=0,maxDepth=0,maxBind=0;
+  for(const [i,s] of c.steps.entries()){const f=s.judgement.formula;vars(f,names);maxNodes=Math.max(maxNodes,nodeCount(f));maxDepth=Math.max(maxDepth,depth(f));if(s.action.op==="AX"){partial.push(...partials(s.action,i,f));for(const x of Object.values(s.action.subst))maxBind=Math.max(maxBind,nodeCount(x))}else{mp++;refs[s.action.p]++;refs[s.action.q]++;if(program[s.action.p].op==="MP"&&program[s.action.q].op==="MP")branchingMP++}}
+  const observation={task:"execute_hidden_judgements",system:sys,program,action_interface:"execute_given_AX_MP_program",step_budget:program.length},endpoint={formula:goal},V0={endpoint},V1={endpoint,process},V2=partial.length?{endpoint,process,axiomPartials:partial}:V1;
+  const group=groupOf.get(r.id),id="a6-"+part+"-"+String(ordinal).padStart(6,"0"),recipe={id,parent:r.id,variant:v,group,split:part,bucket:bucket(r)};
+  const row={id,observation,V0,V1,V2,metadata:{...recipe,role:"public_candidate_quarantine",lineage:[r.id],alphaEndpoint:ak,source:r.metadata.origin??r.metadata.kind,shape:r.metadata.shape,tree:r.metadata.tree}};
+  const m={...recipe,alphaEndpoint:ak,source:row.metadata.source,shape:r.metadata.shape,tree:r.metadata.tree,lines:program.length,proofLength:program.length,mp,ax:program.length-mp,partialStates:partial.length,branchingMP,reuse:refs.some(x=>x>1),proofDepth:depthOf(r),maxFormulaNodes:maxNodes,maxFormulaDepth:maxDepth,variableCount:names.size,maxBindingNodes:maxBind,jsonTokens:Object.fromEntries(Object.entries({observation,V0,V1,V2}).map(([k,o])=>[k,jsonTokens(o)]))};
+  if(part==="train"){ok(!seen.has(pk),"alpha duplicate");ok(!exactSeen.has(raw),"exact duplicate");seen.add(pk);exactSeen.add(raw);audit.trainCertificates++;recipes.push(recipe);recordStats(perBucket[m.bucket],m)}else{audit[part+"Certificates"]++;evalRecipes.push(recipe)}
+  recordStats(accum[part],m);fingerprintRow(row);emit(row);return recipe
+ }
+ for(const part of ["dev","ood"]){for(const r of pool[part]){ok(make(r,0,part,accum[part].rows+1),"reserved candidate failed")} }
+ const order=Object.fromEntries(buckets.map(b=>[b,pool.train.filter(r=>bucket(r)===b).sort((a,b)=>hash("a6:"+a.id)-hash("a6:"+b.id)||a.id.localeCompare(b.id))]));
+ ok(buckets.every(b=>order[b].length),"empty training difficulty bucket");const cursor=Object.fromEntries(buckets.map(b=>[b,0]));
+ for(let i=0;i<maxScale;i++){const b=buckets[i%3],arr=order[b];let out=null;for(let j=0;j<2048&&!out;j++){const k=cursor[b]++,r=arr[k%arr.length],v=Math.floor(k/arr.length);out=make(r,v,"train",i+1)}ok(out,"could not satisfy bucket "+b);if(scales.includes(i+1))snapshots[i+1]={overall:finish(accum.train),byDifficulty:Object.fromEntries(buckets.map(b=>[b,finish(perBucket[b])]))}}
+ const groupManifest=alts.splitGroups.map(g=>({group:g.group_id,partition:assignment.get(g.group_id),members:g.ids}));
+ const summary={status:"public_candidate_quarantine",neural_parameters:0,config:cfg,basePool:{train:pool.train.length,dev:pool.dev.length,ood:pool.ood.length,provisionalGroups:{train:new Set(pool.train.map(r=>groupOf.get(r.id))).size,dev:new Set(pool.dev.map(r=>groupOf.get(r.id))).size,ood:new Set(pool.ood.map(r=>groupOf.get(r.id))).size}},baseDifficulty:Object.fromEntries(Object.entries(pool).map(([k,x])=>[k,Object.fromEntries(buckets.map(b=>[b,x.filter(r=>bucket(r)===b).length]))])),scales:snapshots,evaluation:{dev:finish(accum.dev),ood:finish(accum.ood),oodStrictTail:pool.ood.filter(r=>r.metadata.lines>39||depthOf(r)>=17).length,notes:"OOD includes entire linked components, some easier siblings; strict long/deep tail separately marked by measured metrics. Both panels use public source data, not sealed or independently audited."},audit,recipeRows:recipes.length,evalRecipeRows:evalRecipes.length,fingerprintFNV1a32:fingerprint.toString(16).padStart(8,"0"),notes:["Split only existing provisional A2 groups BEFORE augmentation. No final independence, skeleton, general-instance or B005/B006 overlap audit; A7 may reassign or quarantine groups. All auxiliary views inherit parent lineage but are not scaled here.","All scales are nested prefixes of one deterministic balanced difficulty sequence; same fixed public evaluation panels. Uniform substitutions preserve proof DAG and create expression variants, not new independent skeletons; exact and alpha-normalized whole program duplicate checks for train, plus reserved endpoint/program rejection. No claim of independent theorem count.","Token counts use A5 JSON lexical-unit proxy; not model tokens. Actual replay of certificate and proper partial template states, not neural training. 64K optional CLI size; only report executed scales."]};
+ return {recipes,evalRecipes,groupManifest,summary}
+}
+export {buildScalePanels};
+if(typeof process!=="undefined"&&process.argv[1]){
+ const {pathToFileURL}=await import("node:url"),path=await import("node:path");
+ if(import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
+  const fs=await import("node:fs"),crypto=await import("node:crypto"),[sourcePath,out,size="16000"]=process.argv.slice(2);if(!sourcePath||!out)throw Error("usage: node build-scale-panels.mjs SOURCE NEW_OUTPUT_DIR [1000|4000|16000|64000]");
+  const core=new URL("../../../../src/microproofgen-v2/core.mjs",import.meta.url),a1=new URL("./build-proof-bank.mjs",import.meta.url),a2=new URL("./build-proof-alternatives.mjs",import.meta.url),source=fs.readFileSync(sourcePath);
+  const blob=b=>crypto.createHash("sha1").update("blob "+b.length+"\0").update(b).digest("hex");
+  if([fs.readFileSync(a1),fs.readFileSync(a2),fs.readFileSync(core),source].some((x,i)=>blob(x)!==["7554d3a981e1a34337ff9e6a3eb67b28ec01813f","75c5a5798171c732ef9ab0a9344c0ac030187969","d3600ec23b89358486f22786d744ebb6c649e779","f73bc8c59a71be1d84e97e8fb9af78971b49cbfa"][i]))throw Error("pinned source mismatch");
+  const {systems,compile}=await import(core.href),{buildBank}=await import(a1.href),{buildAlternatives}=await import(a2.href),bank=buildBank(source.toString("utf8"),systems,compile),alts=buildAlternatives(bank,systems,compile);
+  fs.mkdirSync(out,{recursive:false});const columns=[["observations.jsonl","observation"],["V0.jsonl","V0"],["V1.jsonl","V1"],["V2.jsonl","V2"],["private-metadata.jsonl","metadata"]],fds=columns.map(([file])=>fs.openSync(path.join(out,file),"wx"));
+  let result;try{result=buildScalePanels(bank,alts,systems,compile,{maxScale:Number(size),emit:row=>{for(let i=0;i<columns.length;i++)fs.writeSync(fds[i],JSON.stringify({id:row.id,...row[columns[i][1]]})+"\n")}})}finally{fds.forEach(fd=>fs.closeSync(fd))}
+  for(const k of ["recipes","evalRecipes","groupManifest","summary"])fs.writeFileSync(path.join(out,k+".json"),JSON.stringify(result[k],null,2)+"\n");
+  const hashes=[];for(const file of fs.readdirSync(out).sort()){const h=crypto.createHash("sha256");for await(const chunk of fs.createReadStream(path.join(out,file)))h.update(chunk);hashes.push(h.digest("hex")+"  "+file)}fs.writeFileSync(path.join(out,"SHA256SUMS"),hashes.join("\n")+"\n");console.log(JSON.stringify(result.summary,null,2));
+ }
+}
