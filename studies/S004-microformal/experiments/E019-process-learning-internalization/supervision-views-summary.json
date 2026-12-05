@@ -1,0 +1,192 @@
+{
+  "generator_commit": "a2b6889ef4e6cb83303f73ed7cc43b058e26738d",
+  "generator_blob": "5bee7a72f0dbc96936e642f4fd23cfcf304456ac",
+  "a1_blob": "7554d3a981e1a34337ff9e6a3eb67b28ec01813f",
+  "a2_blob": "75c5a5798171c732ef9ab0a9344c0ac030187969",
+  "a3_blob": "a5551c8dbacb1f4755180dc34fde9c3662c685f1",
+  "a4_blob": "497ff91e6611241eb09d124e7f5e3561ff0e0e32",
+  "kernel_blob": "d3600ec23b89358486f22786d744ebb6c649e779",
+  "upstream_commit": "37c57f6ac2b1b6fc1fdb71d086e9f05577412643",
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "execution": "Fetched final generator executed twice in connector V8 on pinned source banks. Complete streamed payload fingerprint and summary identical. Native Node filesystem wrapper not executed.",
+  "status": "public_candidate_quarantine",
+  "neural_parameters": 0,
+  "config": {
+    "views": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "V3": "deferred",
+    "primaryTask": "execute_hidden_judgements",
+    "maxNodes": 4096,
+    "maxDepth": 128,
+    "maxLines": 4096,
+    "observation": "one canonical observation shared by all views; join IDs not features",
+    "seed": null
+  },
+  "canonicalRows": 14974,
+  "alignedViewsPerRow": 3,
+  "totalViewRows": 44922,
+  "stats": {
+    "execute_hidden_judgements": {
+      "rows": 1590,
+      "observations": {
+        "jsonTokens": 3411488,
+        "jsonChars": 7090410
+      },
+      "V0": {
+        "jsonTokens": 117742,
+        "jsonChars": 243559
+      },
+      "V1": {
+        "jsonTokens": 8438330,
+        "jsonChars": 16626925
+      },
+      "V2": {
+        "jsonTokens": 14058274,
+        "jsonChars": 28149024
+      },
+      "additionalIntermediateLines": 44634,
+      "additionalPartialTemplates": 32700,
+      "V2IdenticalToV1": 0
+    },
+    "verify_claimed_proof": {
+      "rows": 12456,
+      "observations": {
+        "jsonTokens": 94717720,
+        "jsonChars": 192639259
+      },
+      "V0": {
+        "jsonTokens": 112104,
+        "jsonChars": 342540
+      },
+      "V1": {
+        "jsonTokens": 3915864,
+        "jsonChars": 11429676
+      },
+      "V2": {
+        "jsonTokens": 42556930,
+        "jsonChars": 90709391
+      },
+      "additionalIntermediateLines": 314831,
+      "additionalPartialTemplates": 226710,
+      "V2IdenticalToV1": 0
+    },
+    "premise_entailment": {
+      "rows": 288,
+      "observations": {
+        "jsonTokens": 118080,
+        "jsonChars": 287904
+      },
+      "V0": {
+        "jsonTokens": 2592,
+        "jsonChars": 8736
+      },
+      "V1": {
+        "jsonTokens": 53280,
+        "jsonChars": 127620
+      },
+      "V2": {
+        "jsonTokens": 53280,
+        "jsonChars": 127620
+      },
+      "additionalIntermediateLines": 1968,
+      "additionalPartialTemplates": 0,
+      "V2IdenticalToV1": 288
+    },
+    "goal_conditioned_mp": {
+      "rows": 640,
+      "observations": {
+        "jsonTokens": 4205910,
+        "jsonChars": 8641100
+      },
+      "V0": {
+        "jsonTokens": 15616,
+        "jsonChars": 51298
+      },
+      "V1": {
+        "jsonTokens": 1226636,
+        "jsonChars": 2466738
+      },
+      "V2": {
+        "jsonTokens": 1226636,
+        "jsonChars": 2466738
+      },
+      "additionalIntermediateLines": 9675,
+      "additionalPartialTemplates": 0,
+      "V2IdenticalToV1": 640
+    }
+  },
+  "primaryPanels": {
+    "core": {
+      "rows": 1515,
+      "V0": {
+        "jsonTokens": 112845,
+        "jsonChars": 233317
+      },
+      "V1": {
+        "jsonTokens": 7792017,
+        "jsonChars": 15358809
+      },
+      "V2": {
+        "jsonTokens": 13022545,
+        "jsonChars": 26093683
+      }
+    },
+    "diagnostic": {
+      "rows": 75,
+      "V0": {
+        "jsonTokens": 4897,
+        "jsonChars": 10242
+      },
+      "V1": {
+        "jsonTokens": 646313,
+        "jsonChars": 1268116
+      },
+      "V2": {
+        "jsonTokens": 1035729,
+        "jsonChars": 2055341
+      }
+    }
+  },
+  "audit": {
+    "primaryCertificates": 1590,
+    "primaryDuplicatePrograms": 0,
+    "primaryConflictingEndpoints": 0,
+    "primaryEndpointEqualsBinding": 73,
+    "primaryEndpointOccursInBinding": 73,
+    "primaryEndpointOccursEarlier": 5,
+    "primaryFinalAX": 2,
+    "primaryCoreEligible": 1515,
+    "primaryDiagnosticOnly": 75,
+    "primaryDiagnosticReasons": {
+      "binding_copy": 73,
+      "final_axiom": 2,
+      "repeated_endpoint": 5
+    },
+    "partialTemplatesChecked": 259410,
+    "verifiedFinalAXInstances": 188070,
+    "verificationLabelsChecked": 12456,
+    "verificationErrorLocationsChecked": 6228,
+    "verificationRepairsChecked": 6228,
+    "premiseWitnesses": 192,
+    "premiseCountermodels": 96,
+    "goalActionSetsChecked": 640,
+    "goalOrderedPairsInspected": 249674,
+    "goalLegalActions": 3870,
+    "alignedRows": 14974
+  },
+  "fingerprintFNV1a32": "f81fdf74",
+  "notes": [
+    "Primary is proof-program execution with intermediate judgements withheld, not autonomous proof search. Full action sequence and AX bindings are common observations; action copy is not a supervision loss. V0 shares exact final formula target with V1 and V2. V1 labels only nonfinal formula judgements; V2 adds proper partial templates after each binding except last. Final AX expansion verified even when final formula is withheld. Partial template is not a theorem. Exact endpoint occurrence inside input AX bindings, final AX and repeated earlier endpoint are flagged as diagnostic-only, excluded from the proposed primary core. This is an exact-copy audit, not proof of no shortcuts.",
+    "A3 common endpoint is validity; V1 checked-prefix verdicts, earliest error and expected formula on wrong claim, V2 partial AX instantiation through first failure. Repair supervision remains separate; metadata links to A3 repair records, not inference features. A4 premise V1 uses proof or countermodel, goal V1 enumerated legal MP outcomes; V2 equals V1 when no new AX instantiation occurs.",
+    "Token counts are JSON lexical-unit proxy, not actual tokenizer counts; chars exclude wrapper IDs/newlines and represent ASCII payload size. Shared observation serialized once. Fingerprint is deterministic FNV-1a, not cryptographic; CLI computes SHA256SUMS.",
+    "Do not use source IDs or order as input. No split or augmentation; A7 must resolve source, alpha, family and proof skeleton linkage, duplicates and B005/B006 overlap. No model, no loss weights, no training."
+  ],
+  "additionalAudit": {
+    "emittedRows": 14974,
+    "uniqueJoinIds": 14974,
+    "primaryNoGoalOrClaimedSteps": true
+  }
+}
