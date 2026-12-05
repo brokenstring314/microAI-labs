@@ -1,0 +1,832 @@
+{
+  "status": "quarantined_public_generation_pilot",
+  "source_pins": {
+    "src/microproofgen-v2/core.mjs": "d3600ec23b89358486f22786d744ebb6c649e779",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/build-proof-bank.mjs": "7554d3a981e1a34337ff9e6a3eb67b28ec01813f",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/build-proof-alternatives.mjs": "75c5a5798171c732ef9ab0a9344c0ac030187969",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/build-direct-dag-pilot.mjs": "204923fd62c92baf7d10bd3f522035c868be5fc4",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/fresh-panel-focused.json": "b5446bf5e775a5f1b513d7bc7629848d610d8808",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-nd-pilot.json": "c5b37df79fb81150830dec21b21382b26ab3f94b",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-classical-pilot.json": "81dcf17875eb3b13f3b360b91ccfa921f14abe90",
+    "studies/S004-microformal/experiments/E014-formal-difficulty-pilot/cases-H.jsonl": "8fad89a534b683bf710a7777f60c80521fb0eda5",
+    "studies/S004-microformal/experiments/E015-formal-benchmark-expansion/archive-H.jsonl": "aaadf3539ee72a5f4d7b8fd409572205c887881f"
+  },
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "runs": [
+    {
+      "status": "quarantined_direct_dag_pilot",
+      "seed": 805,
+      "attemptLimit": 24000,
+      "quota": 8,
+      "priorRows": 96,
+      "pool": 5425,
+      "blockedPositiveEndpoints": 1791,
+      "audit": {
+        "attempts": 24000,
+        "unificationSuccess": 16825,
+        "unificationFailure": 5190,
+        "oversize": 2010,
+        "duplicatePool": 11378,
+        "inserted": 5422,
+        "rejectedKnownShape": 0,
+        "rejectedKnownEndpoint": 3191,
+        "rejectedPanelInstance": 98,
+        "rejectedCopyRisk": 1230,
+        "rejectedReplayBound": 10,
+        "rejectedCompactBin": 418,
+        "rejectedLargeShare": 211,
+        "rejectedAX3Free": 0,
+        "retained": 5
+      },
+      "panels": {
+        "structural": {
+          "records": 5,
+          "minLines": 51,
+          "maxLines": 65,
+          "minDepth": 9,
+          "maxDepth": 11
+        },
+        "deep": {
+          "records": 0,
+          "minLines": null,
+          "maxLines": null,
+          "minDepth": null,
+          "maxDepth": null
+        }
+      },
+      "notes": [
+        "Direct AX1–AX3 condensed detachment without deduction-theorem compiler; modified A7-R search, not an unrelated mechanism. Screen all prior public endpoint instances and full shapes; reject large labeled proper subtree shares with prior direct-tree rows and newly admitted direct rows. Require actual AX3, compact DAG 45–73 lines and depth stratum. Full E013 replay of raw and compact programs.",
+        "No claim of independent families or classical-only validity from AX3 use. Candidates quarantined until actual augmented-train, legacy, benchmark and combined cluster audits; no scored additions."
+      ]
+    },
+    {
+      "status": "quarantined_direct_dag_pilot",
+      "seed": 806,
+      "attemptLimit": 24000,
+      "quota": 8,
+      "priorRows": 101,
+      "pool": 3978,
+      "blockedPositiveEndpoints": 1796,
+      "audit": {
+        "attempts": 24000,
+        "unificationSuccess": 12848,
+        "unificationFailure": 9115,
+        "oversize": 2064,
+        "duplicatePool": 8846,
+        "inserted": 3975,
+        "rejectedKnownShape": 0,
+        "rejectedKnownEndpoint": 2704,
+        "rejectedPanelInstance": 32,
+        "rejectedCopyRisk": 607,
+        "rejectedReplayBound": 0,
+        "rejectedCompactBin": 305,
+        "rejectedLargeShare": 161,
+        "rejectedAX3Free": 0,
+        "retained": 2
+      },
+      "panels": {
+        "structural": {
+          "records": 2,
+          "minLines": 49,
+          "maxLines": 63,
+          "minDepth": 11,
+          "maxDepth": 11
+        },
+        "deep": {
+          "records": 0,
+          "minLines": null,
+          "maxLines": null,
+          "minDepth": null,
+          "maxDepth": null
+        }
+      },
+      "notes": [
+        "Direct AX1–AX3 condensed detachment without deduction-theorem compiler; modified A7-R search, not an unrelated mechanism. Screen all prior public endpoint instances and full shapes; reject large labeled proper subtree shares with prior direct-tree rows and newly admitted direct rows. Require actual AX3, compact DAG 45–73 lines and depth stratum. Full E013 replay of raw and compact programs.",
+        "No claim of independent families or classical-only validity from AX3 use. Candidates quarantined until actual augmented-train, legacy, benchmark and combined cluster audits; no scored additions."
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "a84-dag-805-structural-001",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "v",
+              "a0"
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a1"
+              ],
+              [
+                "v",
+                "a2"
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "v",
+              "a0"
+            ],
+            [
+              "v",
+              "a1"
+            ]
+          ]
+        ],
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "v",
+              "a0"
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a1"
+              ],
+              [
+                "v",
+                "a2"
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "v",
+              "a0"
+            ],
+            [
+              "v",
+              "a2"
+            ]
+          ]
+        ]
+      ],
+      "tree": "D2DDDD1132DD22DDDDDDD113DDD113D11D2DD113D2DD113DDD1132D2DDD1132",
+      "shape": "DADDDDAAAADDAADDDDDDDAAADDDAAADAADADDAAADADDAAADDDAAAADADDDAAAA",
+      "depth": 11,
+      "lines": 63,
+      "panel": "structural",
+      "compact": {
+        "lines": 63,
+        "depth": 11,
+        "maxNodes": 347,
+        "AX3": 7,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-805-structural-002",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "v",
+            "a0"
+          ],
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "v",
+                "a1"
+              ],
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "a2"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "a3"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a3"
+                  ],
+                  [
+                    "v",
+                    "a2"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "v",
+              "a4"
+            ]
+          ]
+        ],
+        [
+          "imp",
+          [
+            "v",
+            "a0"
+          ],
+          [
+            "v",
+            "a4"
+          ]
+        ]
+      ],
+      "tree": "DD22DDD113DDD113DDDD113DDD1133DD2DDD1132DDD2DD1131D22",
+      "shape": "DDAADDDAAADDDAAADDDDAAADDDAAAADDADDDAAAADDDADDAAAADAA",
+      "depth": 10,
+      "lines": 53,
+      "panel": "structural",
+      "compact": {
+        "lines": 53,
+        "depth": 10,
+        "maxNodes": 143,
+        "AX3": 7,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-805-structural-003",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "v",
+            "a0"
+          ],
+          [
+            "v",
+            "a1"
+          ]
+        ],
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "v",
+              "a2"
+            ],
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "a3"
+                ],
+                [
+                  "bot"
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a4"
+                ],
+                [
+                  "bot"
+                ]
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "v",
+              "a2"
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a4"
+              ],
+              [
+                "v",
+                "a3"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "tree": "DD2DDD1132DDDD2DD1131DDD113DD2DD2DDD113D11D2DD113DDD1133D11",
+      "shape": "DDADDDAAAADDDDADDAAAADDDAAADDADDADDDAAADAADADDAAADDDAAAADAA",
+      "depth": 11,
+      "lines": 59,
+      "panel": "structural",
+      "compact": {
+        "lines": 59,
+        "depth": 11,
+        "maxNodes": 185,
+        "AX3": 7,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-805-structural-004",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a1"
+                  ],
+                  [
+                    "v",
+                    "a0"
+                  ]
+                ]
+              ],
+              [
+                "v",
+                "a2"
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a0"
+                ]
+              ]
+            ],
+            [
+              "v",
+              "a2"
+            ]
+          ]
+        ],
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a1"
+                  ],
+                  [
+                    "v",
+                    "a0"
+                  ]
+                ]
+              ],
+              [
+                "v",
+                "a2"
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "v",
+            "a2"
+          ]
+        ]
+      ],
+      "tree": "DD22DDD2DDD1132DDDD1132DDDDD113DDD113D11D2DD113D2DD113D2DDD113D11",
+      "shape": "DDAADDDADDDAAAADDDDAAAADDDDDAAADDDAAADAADADDAAADADDAAADADDDAAADAA",
+      "depth": 10,
+      "lines": 65,
+      "panel": "structural",
+      "compact": {
+        "lines": 65,
+        "depth": 10,
+        "maxNodes": 331,
+        "AX3": 7,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-805-structural-005",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a1"
+                  ],
+                  [
+                    "v",
+                    "a2"
+                  ]
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "v",
+                  "a1"
+                ]
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a2"
+                ]
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a2"
+                ]
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "v",
+                "a1"
+              ]
+            ]
+          ]
+        ],
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a1"
+                  ],
+                  [
+                    "v",
+                    "a2"
+                  ]
+                ]
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a0"
+                ],
+                [
+                  "v",
+                  "a1"
+                ]
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a0"
+              ],
+              [
+                "imp",
+                [
+                  "v",
+                  "a1"
+                ],
+                [
+                  "v",
+                  "a2"
+                ]
+              ]
+            ]
+          ],
+          [
+            "imp",
+            [
+              "v",
+              "a0"
+            ],
+            [
+              "v",
+              "a2"
+            ]
+          ]
+        ]
+      ],
+      "tree": "D2DDD2DDD1132DDD113DDD2DD1131D22DD2DD113D2DDD113D11",
+      "shape": "DADDDADDDAAAADDDAAADDDADDAAAADAADDADDAAADADDDAAADAA",
+      "depth": 9,
+      "lines": 51,
+      "panel": "structural",
+      "compact": {
+        "lines": 51,
+        "depth": 9,
+        "maxNodes": 227,
+        "AX3": 5,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-806-structural-001",
+      "goal": [
+        "imp",
+        [
+          "imp",
+          [
+            "v",
+            "a0"
+          ],
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "v",
+                "a1"
+              ],
+              [
+                "bot"
+              ]
+            ],
+            [
+              "imp",
+              [
+                "v",
+                "a2"
+              ],
+              [
+                "bot"
+              ]
+            ]
+          ]
+        ],
+        [
+          "imp",
+          [
+            "v",
+            "a0"
+          ],
+          [
+            "imp",
+            [
+              "v",
+              "a2"
+            ],
+            [
+              "v",
+              "a1"
+            ]
+          ]
+        ]
+      ],
+      "tree": "D2DDDD11DDDD11DD2D23DDD111D23D2D23D2D23D13DDD1112",
+      "shape": "DADDDDAADDDDAADDADAADDDAAADAADADAADADAADAADDDAAAA",
+      "depth": 11,
+      "lines": 49,
+      "panel": "structural",
+      "compact": {
+        "lines": 49,
+        "depth": 11,
+        "maxNodes": 215,
+        "AX3": 5,
+        "reusedDerived": 0
+      }
+    },
+    {
+      "id": "a84-dag-806-structural-002",
+      "goal": [
+        "imp",
+        [
+          "v",
+          "a0"
+        ],
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "v",
+                "a1"
+              ],
+              [
+                "bot"
+              ]
+            ],
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "a2"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ],
+                  [
+                    "imp",
+                    [
+                      "v",
+                      "a3"
+                    ],
+                    [
+                      "bot"
+                    ]
+                  ]
+                ],
+                [
+                  "imp",
+                  [
+                    "v",
+                    "a3"
+                  ],
+                  [
+                    "v",
+                    "a2"
+                  ]
+                ]
+              ],
+              [
+                "bot"
+              ]
+            ]
+          ],
+          [
+            "v",
+            "a1"
+          ]
+        ]
+      ],
+      "tree": "D1DDDDD111D23DDDDD11DD2D23DDD111D23DD11DD2D23DDD111D23D2D233D13",
+      "shape": "DADDDDDAAADAADDDDDAADDADAADDDAAADAADDAADDADAADDDAAADAADADAAADAA",
+      "depth": 11,
+      "lines": 63,
+      "panel": "structural",
+      "compact": {
+        "lines": 54,
+        "depth": 11,
+        "maxNodes": 233,
+        "AX3": 6,
+        "reusedDerived": 2
+      }
+    }
+  ],
+  "notes": [
+    "Two sequential seed runs; second screened against first. No training or full augmented-train/legacy/combined correlation audit. All generated rows excluded from scored panels."
+  ]
+}
