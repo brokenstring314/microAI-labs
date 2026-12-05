@@ -1,0 +1,142 @@
+{
+  "status": "actual_local_archive_endpoint_and_shape_audit",
+  "source_pins": {
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a87-public-panel.json": "9bc70a20c58523568c0a2dfabf7d49395869e3f9"
+  },
+  "goalTransferFNV32": "40d37b95",
+  "shapeTransferFNV32": "d54b0414",
+  "archives": [
+    {
+      "file": "e019_process_corpus_stage_a.zip",
+      "sha256": "913eafffc0af0c24d350fdc1ac331b656526790aefa3aa0085d40919661f620d",
+      "manifestEntries": 34,
+      "metadataRows": 21120,
+      "certificates": 2664
+    },
+    {
+      "file": "e019_pm_import_pilot.zip",
+      "sha256": "dbefe1dfca58a6403de0967869c764baa14cbb547e2dfb0a19f4163f70bb18aa",
+      "manifestEntries": 11,
+      "metadataRows": 50,
+      "certificates": 50
+    }
+  ],
+  "metadataRows": 21170,
+  "proofCertificates": 2714,
+  "distinct": {
+    "metadata": 18521,
+    "endpoints": 2709,
+    "intermediates": 17837,
+    "bindings": 10312,
+    "shapes": 58
+  },
+  "selectedPrograms": 124,
+  "uniqueCandidateGoals": 100,
+  "comparisons": {
+    "endpointEitherInstance": 262637,
+    "oldIntermediateToGoal": 555885,
+    "goalToOldIntermediate": 1127956
+  },
+  "hits": {
+    "metadataAlpha": [],
+    "endpointAlpha": [],
+    "endpointEitherInstance": [],
+    "intermediateAlpha": [],
+    "oldIntermediateToGoal": [],
+    "bindingAlpha": [],
+    "fullShape": [],
+    "goalToOldIntermediate": [
+      {
+        "id": "a7r-long-005",
+        "count": 6,
+        "example": [
+          "e019_pm_pilot/imported/targets.jsonl",
+          "pm-0009",
+          2
+        ]
+      },
+      {
+        "id": "a8-nd-0217",
+        "count": 1,
+        "example": [
+          "e019_stage_a/candidate/train.targets.jsonl",
+          "train-011112",
+          13
+        ]
+      },
+      {
+        "id": "a84-dag-806-structural-001",
+        "count": 43,
+        "example": [
+          "e019_pm_pilot/imported/targets.jsonl",
+          "pm-0004",
+          5
+        ]
+      }
+    ]
+  },
+  "legacyShapes": [
+    "A",
+    "DAA",
+    "DADAA",
+    "DADADAA",
+    "DADADADAA",
+    "DADADADADAA",
+    "DADADADADADAA",
+    "DADADADADADDAAA",
+    "DADADADADADDADADAADAA",
+    "DADADADADDAAA",
+    "DADADADADDADADAADAA",
+    "DADADADDAAA",
+    "DADADADDADADAADAA",
+    "DADADDAAA",
+    "DADADDADADAADAA",
+    "DADADDADDADAADDADAAAA",
+    "DADDAAA",
+    "DADDADAAA",
+    "DADDADADAADAA",
+    "DADDADADADDADAAAA",
+    "DADDADADADDADDADAADDADAAAAA",
+    "DADDADADADDADDADAADDADAAAADDADAAA",
+    "DADDADADADDADDADAADDADAAAADDADAADDADAAA",
+    "DADDADADDAADADDAAAA",
+    "DADDADDADAADADDADAAAA",
+    "DADDADDADAADDADAAAA",
+    "DADDADDADAADDADAADDADAADDADAAAA",
+    "DADDADDADDADAADDADAAAADDAAA",
+    "DDAAA",
+    "DDADAAA",
+    "DDADAADADDADAAA",
+    "DDADAADADDADDADAADDADAAAA",
+    "DDADAADDADAAA",
+    "DDADAADDADAADDADAAA",
+    "DDADAADDADADADDADAAAA",
+    "DDADADAADAA",
+    "DDADADADADDADADADDADAAAAA",
+    "DDADADADDAAAA",
+    "DDADADADDADAAAA",
+    "DDADADADDADAAADDADAAA",
+    "DDADADADDADAADDADAADDADAAAA",
+    "DDADADADDADDADAADDADAAAAA",
+    "DDADADDAADAAA",
+    "DDADADDAADAADDADAADDADAAA",
+    "DDADADDAADADADDAAAA",
+    "DDADADDAADADDAAAA",
+    "DDADADDADDADAADADDADAAAAA",
+    "DDADDAAADADDAAA",
+    "DDADDADAADADDADAAAA",
+    "DDADDADAADDADAAAA",
+    "DDADDADAADDADAADDADAADDADAAAA",
+    "DDADDADADAAADDADADADDADDADAADDADAAAAA",
+    "DDADDADDADAADDADAAAAA",
+    "DDADDADDADAADDADAAAADADDAAA",
+    "DDADDADDADAADDADAAAADADDADDADAADDADAAAA",
+    "DDADDADDADAADDADAAAADDAAA",
+    "DDADDADDADAADDADAAAADDADDADAADDADAAAA",
+    "DDADDADDADAADDADAADDADAADDADAAAADDAAA"
+  ],
+  "notes": [
+    "Actual local ZIP CRC, archive SHA256, and 45 internal manifest entries verified; selected goal transfer compact normalized AST FNV32 matched; exact historical shapes transferred and FNV32 matched in connector. All selected program shapes differ from legacy certificates, ruling out exact/alpha-identical full rooted programs. Not arbitrary shared subterm or semantic equivalence isolation.",
+    "Reverse instance from selected goal to old intermediate is reported, not a forward derivability or leakage proof. Archives excluded from H1 training. No new certificate verification claimed for historical immutable witnesses."
+  ]
+}
