@@ -1,0 +1,109 @@
+{
+  "status": "local_archive_endpoint_audit_executed",
+  "pilotCommit": "7570e9b2d069b308d68ae519cbc1392efd216de0",
+  "pilotBlob": "3c4a695fbb2ccba4ba0bddc9308ea498f0c7f2ff",
+  "endpointManifestRows": 201,
+  "endpointManifestFNV32": "eb505173",
+  "archiveChecks": [
+    {
+      "name": "e019_process_corpus_stage_a.zip",
+      "sha256": "913eafffc0af0c24d350fdc1ac331b656526790aefa3aa0085d40919661f620d",
+      "internalManifestEntriesVerified": 34,
+      "metadataRows": 21120,
+      "positiveProofCertificates": 2664,
+      "unlabeledTrees": 18,
+      "labeledTrees": 24
+    },
+    {
+      "name": "e019_pm_import_pilot.zip",
+      "sha256": "dbefe1dfca58a6403de0967869c764baa14cbb547e2dfb0a19f4163f70bb18aa",
+      "internalManifestEntriesVerified": 11,
+      "metadataRows": 50,
+      "positiveProofCertificates": 50
+    }
+  ],
+  "exactAlphaMatches": [
+    "a7-dev-000001",
+    "a7-test-000029"
+  ],
+  "positiveProofBidirectionalInstanceHits": [
+    "a7-dev-000001",
+    "a7-dev-000002",
+    "a7-dev-000011",
+    "a7-dev-000012",
+    "a7-dev-000021",
+    "a7-dev-000059",
+    "a7-dev-000060",
+    "a7-test-000008",
+    "a7-test-000011",
+    "a7-test-000022",
+    "a7-test-000026",
+    "a7-test-000035",
+    "a7-test-000066"
+  ],
+  "additionalCandidateTestInstanceHit": [
+    "a7-dev-000059"
+  ],
+  "quarantineGroups": [
+    "strict-0004",
+    "strict-0026",
+    "strict-0028",
+    "strict-0041",
+    "strict-0080",
+    "strict-0090",
+    "strict-0114",
+    "strict-0115",
+    "strict-0145",
+    "strict-0146",
+    "strict-0166",
+    "strict-0173"
+  ],
+  "removedReservedRows": [
+    "a7-dev-000001",
+    "a7-dev-000002",
+    "a7-dev-000004",
+    "a7-dev-000011",
+    "a7-dev-000012",
+    "a7-dev-000016",
+    "a7-dev-000021",
+    "a7-dev-000029",
+    "a7-dev-000039",
+    "a7-dev-000041",
+    "a7-dev-000059",
+    "a7-dev-000060",
+    "a7-dev-000068",
+    "a7-dev-000073",
+    "a7-test-000002",
+    "a7-test-000003",
+    "a7-test-000005",
+    "a7-test-000007",
+    "a7-test-000008",
+    "a7-test-000011",
+    "a7-test-000014",
+    "a7-test-000018",
+    "a7-test-000022",
+    "a7-test-000026",
+    "a7-test-000028",
+    "a7-test-000029",
+    "a7-test-000035",
+    "a7-test-000037",
+    "a7-test-000045",
+    "a7-test-000066",
+    "a7-test-000092",
+    "a7-test-000101",
+    "a7-test-000102",
+    "a7-test-000103",
+    "a7-test-000109",
+    "a7-test-000110",
+    "a7-test-000117",
+    "a7-test-000118"
+  ],
+  "removedReservedCounts": {
+    "dev": 14,
+    "test": 24
+  },
+  "notes": [
+    "Executed in Python from verified local archive bytes; 201 reserved endpoints transferred exactly from pinned pilot using compact prefix encoding; FNV transfer check eb505173.",
+    "Compared every metadata endpoint by exact alpha equivalence and all full positive proof endpoints by bidirectional uniform substitution. No theorem-instance claim for nonproof task endpoints. Full legacy program instance and intermediate-context audit remains open. No sealed test."
+  ]
+}
