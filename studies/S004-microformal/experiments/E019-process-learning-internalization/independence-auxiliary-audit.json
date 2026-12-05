@@ -1,0 +1,58 @@
+{
+  "phase": "auxiliary",
+  "auxiliary": {
+    "A3": {
+      "rows": 12456,
+      "byPartition": {
+        "train": 7966,
+        "dev": 878,
+        "ood": 3612
+      },
+      "crossExactObservations": 0,
+      "crossAlphaObservations": 0,
+      "exactLabelConflicts": 0,
+      "duplicateExactRows": 3132,
+      "hashCollisions": 0,
+      "crossPairLineage": 0
+    },
+    "A4": {
+      "rows": 928,
+      "byPartition": {
+        "train": 390,
+        "dev": 60,
+        "ood": 190,
+        "quarantine": 288
+      },
+      "crossExactObservations": 0,
+      "crossAlphaObservations": 0,
+      "exactLabelConflicts": 0,
+      "duplicateExactRows": 128,
+      "hashCollisions": 0,
+      "crossPanelLineage": 0
+    }
+  },
+  "shortcutBaselines": {
+    "A3EndpointEquality": {
+      "rows": 12456,
+      "correct": 7822,
+      "validCorrect": 6228,
+      "invalidCorrect": 1594,
+      "bothCorrectPairs": 1594,
+      "pairs": 6228
+    },
+    "A4AlwaysReachable": {
+      "rows": 640,
+      "correct": 512
+    },
+    "A4FixedLastImplication": {
+      "reachableRows": 512,
+      "correctReference": 170
+    },
+    "A4AlwaysEntailed": {
+      "rows": 288,
+      "correct": 192
+    }
+  },
+  "generator_commit": "57d2c2268d03e698ca0d607c43b9753445e391b9",
+  "generator_blob": "7407f1cb44b4da6b725ad4381ab50c5ff75ae14e"
+}
