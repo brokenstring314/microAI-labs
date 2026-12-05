@@ -37,3 +37,7 @@ See [A4 counterfactual proof tasks](PROOF_COUNTERFACTUALS_A4.md), [generator](bu
 ## A5 implementation status
 
 See [A5 aligned supervision views](SUPERVISION_VIEWS_A5.md), [generator](build-supervision-views.mjs), and [statistics](supervision-views-summary.json). 14,974 canonical rows, 44,922 aligned views. Primary hidden-judgment proof execution: 1,515 core candidates and 75 diagnostic-only records. A3 and A4 are auxiliary task families, not independent proof counts; V2 adds proper AX partial templates only where new instantiation occurs. No autonomous proof-search or internalization claim; native CLI export and final splits pending. Next: A6 nested scale and difficulty panels, then A7 audit/freeze. No neural training.
+
+## A6 implementation status
+
+See [A6 scale and difficulty panels](SCALE_DIFFICULTY_A6.md), [generator](build-scale-panels.mjs) and [statistics](scale-panels-summary.json). Executed and verified nested 1K/4K/16K primary proof-execution candidates, fixed 108 dev + 440 long/deep candidates (109 strict-tail), group-before-augmentation, 963 used train parents and 498 provisional train groups. 64K supported but unexecuted. These are public candidate partitions, not independent or frozen splits; shared-DAG distribution shift and two reserved-panel alpha duplicates remain. A3/A4 auxiliary views unexpanded. Native CLI export pending. Next: A7 independence/benchmark/shortcut audit and freeze decision. No neural training.
