@@ -1,0 +1,1407 @@
+{
+  "version": "A8.7-public-closeout-v1",
+  "status": "pinned_public_scope_native_full_export_pending",
+  "source_pins": {
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a7r-final-reservation.json": "5ffa073646fe38906a8911bad4d05fefd45f3c5b",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a7r-scale-summary.json": "9ce7cabb8863cfb28f17baafaf93d40e446fdef0",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a87-public-panel.json": "9bc70a20c58523568c0a2dfabf7d49395869e3f9",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a87-training-audit.json": "eed2852b4daec19fe85451fe2cdf5a130336b242",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a87-benchmark-audit.json": "b1a452b92d8e48698d1624b7ffca2b16bac3dc52",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a87-legacy-audit.json": "9f849ad871ebd3f0891d600d5d389175a8ade7ba",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-t4-cross-family-results.json": "4236a304d90ce0d38e96b7a4f906e7c8d3396de3",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-t4-compiler-limit-diagnostic.json": "7a22518e71c25ec23215c13d78bde90a625986d1",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-t5-refined-results.json": "5fcd5dff3eaee5d8e06a351889c8d6ca3347fce6",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/a8-t5-retained-axiom-results.json": "3b7347e3c848da45f90b4b2e2b4b6dbaa7d9f228",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/export-a87.mjs": "0412d1508ae158850c8f9a980f666f2555cd4cf6",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/read-a87.py": "714feea6b025ab5dbad5bcc779f1ea1c72afa49e",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/export-a7r.mjs": "211baee46b45d8e8b8c6bd058f53851f9506d241",
+    "studies/S004-microformal/experiments/E019-process-learning-internalization/replay-a8-6.mjs": "6737d6dc9a29b788a2e2007f5508053fda39fe0f"
+  },
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "readiness": {
+    "exploratory_modeling": "architecture_design_only_native_data_acceptance_pending",
+    "independent_confirmation": "not_ready_no_private_set_or_custodian"
+  },
+  "primary": {
+    "counts": {
+      "train": 16000,
+      "dev": 63,
+      "test": 99,
+      "fresh_public": 90
+    },
+    "total": 16252,
+    "nestedPrefixes": [
+      1000,
+      4000,
+      16000
+    ],
+    "trainingFingerprint": "414827c6",
+    "roles": {
+      "train": "only approved H1 candidate after native gate",
+      "dev": "public development/model selection",
+      "test": "public internal diagnostic",
+      "fresh_public": "public correlated diagnostic"
+    },
+    "views": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "trainingParents": 1308,
+    "sourceGroups": {
+      "train": 185,
+      "dev": 39,
+      "test": 49
+    },
+    "excludedAuxiliary": [
+      "A3",
+      "A4"
+    ],
+    "scale64K": "not run"
+  },
+  "diagnostic": {
+    "poolPrograms": 635,
+    "conservativeGroups": 15,
+    "selectedPrograms": 124,
+    "trainScreenPassing": 123,
+    "selectedGroups": 11,
+    "panelUnits": {
+      "T1": 14,
+      "T2": 10,
+      "T3-L": 11,
+      "T3-D": 24,
+      "T3-F": 16,
+      "T3-J": 3,
+      "reuse": 6
+    },
+    "rows": [
+      {
+        "id": "a7r-structural-014",
+        "group": "public-group-11",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a7r-structural-014",
+        "group": "public-group-11",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-structural-007",
+        "group": "public-group-03",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a85-t1-a7r-structural-007",
+        "group": "public-group-03",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a8-classical-0169",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0169",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0026",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0026",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0011",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0011",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0009",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0009",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-long-005",
+        "group": "public-group-03",
+        "panels": [
+          "T1",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a85-t1-a7r-long-005",
+        "group": "public-group-03",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0006",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0006",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-structural-015",
+        "group": "public-group-12",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a7r-structural-015",
+        "group": "public-group-12",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0056",
+        "group": "public-group-08",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-L",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0056",
+        "group": "public-group-08",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0217",
+        "group": "public-group-01",
+        "panels": [
+          "T1",
+          "T3-F",
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a85-t1-a8-nd-0217",
+        "group": "public-group-01",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0071",
+        "group": "public-group-07",
+        "panels": [
+          "T1",
+          "T2",
+          "T3-L",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0071",
+        "group": "public-group-07",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0173",
+        "group": "public-group-08",
+        "panels": [
+          "T1",
+          "T3-L",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0173",
+        "group": "public-group-08",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0166",
+        "group": "public-group-07",
+        "panels": [
+          "T1",
+          "T3-L",
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t1-a8-classical-0166",
+        "group": "public-group-07",
+        "panels": [
+          "T1"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-structural-021",
+        "group": "public-group-02",
+        "panels": [
+          "T2"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0150",
+        "group": "public-group-05",
+        "panels": [
+          "T2",
+          "T3-L",
+          "T3-F",
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a84-dag-806-structural-001",
+        "group": "public-group-10",
+        "panels": [
+          "T2"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a7r-structural-017",
+        "group": "public-group-13",
+        "panels": [
+          "T2"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0101",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0068",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0178",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0189",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0195",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0208",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0185",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0121",
+        "group": "public-group-05",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0112",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": true
+      },
+      {
+        "id": "a8-classical-0204",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0176",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0031",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0117",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0139",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0171",
+        "group": "public-group-01",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-structural-022",
+        "group": "public-group-02",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a7r-long-019",
+        "group": "public-group-02",
+        "panels": [
+          "T3-L"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-001-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-001-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-002-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-002-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-003-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-003-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-004-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-004-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-005-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-005-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-006-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-006-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-007-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-007-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-008-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-008-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-009-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-009-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-010-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-010-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-011-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-011-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-012-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-012-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-013-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-013-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-014-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-014-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-015-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-015-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-016-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-016-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-017-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-017-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-018-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-018-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-019-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-019-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-020-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-020-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-021-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-021-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-022-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-022-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-023-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-023-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-024-rebalanced-low",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-chain-807-024-rebalanced-high",
+        "group": "public-group-01",
+        "panels": [
+          "T3-D"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a7r-structural-014",
+        "group": "public-group-11",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a7r-structural-007",
+        "group": "public-group-03",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0169",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0037",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0037",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0026",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0011",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0009",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a7r-long-005",
+        "group": "public-group-03",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0006",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a7r-structural-015",
+        "group": "public-group-12",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-nd-0150",
+        "group": "public-group-05",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0056",
+        "group": "public-group-08",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-nd-0217",
+        "group": "public-group-01",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0071",
+        "group": "public-group-07",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0173",
+        "group": "public-group-08",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-t3-f-a8-classical-0166",
+        "group": "public-group-07",
+        "panels": [
+          "T3-F"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0038",
+        "group": "public-group-01",
+        "panels": [
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-nd-0119",
+        "group": "public-group-01",
+        "panels": [
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0030",
+        "group": "public-group-01",
+        "panels": [
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a8-classical-0119",
+        "group": "public-group-01",
+        "panels": [
+          "T3-J"
+        ],
+        "role": "public_diagnostic",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H04",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H05",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H06",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H07",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H08",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "known_endpoint_instance",
+        "reverseLegacyOrBenchmarkInstance": false
+      },
+      {
+        "id": "a85-fork-H10",
+        "group": "public-group-09",
+        "panels": [
+          "reuse"
+        ],
+        "role": "B005_calibration_only",
+        "trainExposure": "screen_pass",
+        "reverseLegacyOrBenchmarkInstance": false
+      }
+    ],
+    "warning": "All public only. Six B005 fork controls separate from restricted structural diagnostics; H08 has known training exposure. Panels overlap. No iid or sealed claim."
+  },
+  "transfer": {
+    "T4": {
+      "goals": 67,
+      "positive": 64,
+      "negative": 3,
+      "role": "public_goal_only_calibration"
+    },
+    "T5": {
+      "observations": 162,
+      "pairs": 81,
+      "role": "public_transfer_calibration"
+    }
+  },
+  "historical": {
+    "role": "audit_only_not_H1_training",
+    "archives": [
+      {
+        "file": "e019_process_corpus_stage_a.zip",
+        "sha256": "913eafffc0af0c24d350fdc1ac331b656526790aefa3aa0085d40919661f620d",
+        "manifestEntries": 34,
+        "metadataRows": 21120,
+        "certificates": 2664
+      },
+      {
+        "file": "e019_pm_import_pilot.zip",
+        "sha256": "dbefe1dfca58a6403de0967869c764baa14cbb547e2dfb0a19f4163f70bb18aa",
+        "manifestEntries": 11,
+        "metadataRows": 50,
+        "certificates": 50
+      }
+    ]
+  },
+  "nativeReaderFixture": {
+    "readerBlob": "714feea6b025ab5dbad5bcc779f1ea1c72afa49e",
+    "ids": [
+      "a7r-train-000778",
+      "a7r-train-000790"
+    ],
+    "trainingRead": {
+      "V0": 2,
+      "V1": 2,
+      "V2": 2
+    },
+    "inferenceRead": {
+      "execution": 2,
+      "T4": 1,
+      "T5": 1
+    },
+    "negativeControls": [
+      "answer_field_rejected",
+      "misjoined_label_rejected"
+    ],
+    "scope": "actual generated sample contents manually transferred to local JSONL, not full native export"
+  },
+  "independentSeal": {
+    "status": "pending",
+    "publicRowsNeverConfirmation": true
+  }
+}
