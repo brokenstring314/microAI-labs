@@ -1,0 +1,22 @@
+{
+  "status": "public_development_only",
+  "pilot_blob": "81dcf17875eb3b13f3b360b91ccfa921f14abe90",
+  "certificates": 170,
+  "benchmark_H_rows": 654,
+  "benchmarkArchiveMatch": true,
+  "distinctEndpoints": 166,
+  "distinctIntermediates": 3123,
+  "distinctBindingRoots": 1210,
+  "distinctShapes": 11,
+  "hits": {
+    "endpointEitherInstance": [],
+    "intermediateToGoalInstance": [],
+    "goalToIntermediateInstance": [],
+    "bindingRootAlpha": [],
+    "fullUnlabeledTree": []
+  },
+  "quarantine": [],
+  "notes": [
+    "Witness audit, not all nonproof observations. Reverse intermediate instances reported but not equivalent to proof reuse."
+  ]
+}
