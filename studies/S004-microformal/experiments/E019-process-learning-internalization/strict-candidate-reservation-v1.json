@@ -1,0 +1,5433 @@
+{
+  "status": "blocked_not_frozen",
+  "version": "A7-strict-pilot-quarantine-v1",
+  "pilotBlob": "3c4a695fbb2ccba4ba0bddc9308ea498f0c7f2ff",
+  "legacyAuditBlob": "1abad507f6e46f232e40e16b8ab8dfa39bcf9fbf",
+  "counts": {
+    "train": {
+      "groups": 186,
+      "allSourceRecords": 1381,
+      "pilotRows": 1000
+    },
+    "dev": {
+      "groups": 40,
+      "allSourceRecords": 68,
+      "pilotRows": 64,
+      "distinctAlphaEndpoints": 57,
+      "distinctUnlabeledTrees": 47
+    },
+    "test": {
+      "groups": 49,
+      "allSourceRecords": 103,
+      "pilotRows": 99,
+      "distinctAlphaEndpoints": 83,
+      "distinctUnlabeledTrees": 62
+    },
+    "quarantine": {
+      "groups": 12,
+      "allSourceRecords": 38,
+      "pilotRows": 38
+    }
+  },
+  "groups": [
+    {
+      "group": "strict-0001",
+      "partition": "train",
+      "members": [
+        "pm-0001",
+        "pm-0003",
+        "pm-0004",
+        "pm-0005",
+        "pm-0006",
+        "pm-0008",
+        "pm-0009",
+        "pm-0011",
+        "pm-0012",
+        "pm-0013",
+        "pm-0015",
+        "pm-0017",
+        "pm-0018",
+        "pm-0019",
+        "pm-0020",
+        "pm-0021",
+        "pm-0022",
+        "pm-0023",
+        "pm-0024",
+        "pm-0025",
+        "pm-0026",
+        "pm-0027",
+        "pm-0028",
+        "pm-0029",
+        "pm-0030",
+        "pm-0031",
+        "pm-0032",
+        "pm-0033",
+        "pm-0036",
+        "pm-0037",
+        "pm-0039",
+        "pm-0040",
+        "pm-0041",
+        "pm-0042",
+        "pm-0043",
+        "pm-0045",
+        "pm-0046",
+        "pm-0047",
+        "pm-0048",
+        "pm-0050",
+        "pm-0051",
+        "pm-0052",
+        "pm-0053",
+        "pm-0055",
+        "pm-0056",
+        "pm-0057",
+        "pm-0059",
+        "pm-0060",
+        "pm-0061",
+        "pm-0062",
+        "pm-0063",
+        "pm-0065",
+        "pm-0066",
+        "pm-0067",
+        "pm-0068",
+        "pm-0072",
+        "pm-0073",
+        "pm-0074",
+        "pm-0077",
+        "pm-0078",
+        "pm-0079",
+        "pm-0080",
+        "pm-0081",
+        "pm-0082",
+        "pm-0083",
+        "pm-0085",
+        "pm-0086",
+        "pm-0087",
+        "pm-0088",
+        "pm-0089",
+        "pm-0090",
+        "pm-0091",
+        "pm-0092",
+        "pm-0093",
+        "pm-0094",
+        "pm-0095",
+        "pm-0096",
+        "pm-0099",
+        "pm-0100",
+        "pm-0101",
+        "pm-0103",
+        "pm-0105",
+        "pm-0106",
+        "pm-0107",
+        "pm-0108",
+        "pm-0109",
+        "pm-0110",
+        "pm-0111",
+        "pm-0112",
+        "pm-0114",
+        "pm-0115",
+        "pm-0116",
+        "pm-0118",
+        "pm-0119",
+        "pm-0121",
+        "pm-0124",
+        "pm-0125",
+        "pm-0128",
+        "pm-0129",
+        "pm-0130",
+        "pm-0131",
+        "pm-0132",
+        "pm-0134",
+        "pm-0135",
+        "pm-0136",
+        "pm-0138",
+        "pm-0139",
+        "pm-0140",
+        "pm-0141",
+        "pm-0142",
+        "pm-0144",
+        "pm-0146",
+        "pm-0148",
+        "pm-0149",
+        "pm-0150",
+        "pm-0151",
+        "pm-0152",
+        "pm-0153",
+        "pm-0156",
+        "pm-0157",
+        "pm-0159",
+        "pm-0160",
+        "pm-0163",
+        "pm-0164",
+        "pm-0165",
+        "pm-0166",
+        "pm-0167",
+        "pm-0169",
+        "pm-0170",
+        "pm-0171",
+        "pm-0172",
+        "pm-0173",
+        "pm-0174",
+        "pm-0176",
+        "pm-0177",
+        "pm-0178",
+        "pm-0179",
+        "pm-0180",
+        "pm-0181",
+        "pm-0184",
+        "pm-0186",
+        "pm-0189",
+        "pm-0191",
+        "pm-0196",
+        "pm-0197",
+        "pm-0198",
+        "pm-0199",
+        "pm-0200",
+        "pm-0201",
+        "pm-0202",
+        "pm-0204",
+        "pm-0205",
+        "pm-0207",
+        "pm-0211",
+        "pm-0213",
+        "pm-0215",
+        "pm-0217",
+        "pm-0218",
+        "pm-0219",
+        "pm-0220",
+        "pm-0221",
+        "pm-0222",
+        "pm-0225",
+        "pm-0227",
+        "pm-0228",
+        "pm-0229",
+        "pm-0230",
+        "pm-0232",
+        "pm-0235",
+        "pm-0236",
+        "pm-0237",
+        "pm-0238",
+        "pm-0239",
+        "pm-0242",
+        "pm-0247",
+        "pm-0249",
+        "pm-0253",
+        "pm-0255",
+        "pm-0256",
+        "pm-0257",
+        "pm-0258",
+        "pm-0261",
+        "pm-0262",
+        "pm-0263",
+        "pm-0264",
+        "pm-0266",
+        "pm-0268",
+        "pm-0275",
+        "pm-0277",
+        "pm-0278",
+        "pm-0279",
+        "pm-0281",
+        "pm-0284",
+        "pm-0285",
+        "pm-0286",
+        "pm-0287",
+        "pm-0288",
+        "pm-0297",
+        "pm-0298",
+        "pm-0302",
+        "pm-0303",
+        "pm-0304",
+        "pm-0305",
+        "pm-0306",
+        "pm-0307",
+        "pm-0308",
+        "pm-0309",
+        "pm-0310",
+        "pm-0311",
+        "pm-0312",
+        "pm-0316",
+        "pm-0324",
+        "pm-0325",
+        "pm-0327",
+        "pm-0328",
+        "pm-0329",
+        "pm-0330",
+        "pm-0331",
+        "pm-0332",
+        "pm-0333",
+        "pm-0334",
+        "pm-0336",
+        "pm-0337",
+        "pm-0338",
+        "pm-0342",
+        "pm-0343",
+        "pm-0344",
+        "pm-0345",
+        "pm-0346",
+        "pm-0347",
+        "pm-0348",
+        "pm-0350",
+        "pm-0351",
+        "pm-0354",
+        "pm-0355",
+        "pm-0357",
+        "pm-0359",
+        "pm-0360",
+        "pm-0361",
+        "pm-0362",
+        "pm-0363",
+        "pm-0364",
+        "pm-0366",
+        "pm-0367",
+        "pm-0372",
+        "pm-0373",
+        "pm-0374",
+        "pm-0375",
+        "pm-0377",
+        "pm-0379",
+        "pm-0380",
+        "pm-0385",
+        "pm-0386",
+        "pm-0387",
+        "pm-0388",
+        "pm-0392",
+        "pm-0394",
+        "pm-0395",
+        "pm-0396",
+        "pm-0397",
+        "pm-0398",
+        "pm-0399",
+        "pm-0401",
+        "pm-0403",
+        "pm-0404",
+        "pm-0405",
+        "pm-0409",
+        "pm-0415",
+        "pm-0418",
+        "pm-0419",
+        "pm-0421",
+        "pm-0422",
+        "pm-0424",
+        "pm-0425",
+        "pm-0426",
+        "pm-0427",
+        "pm-0428",
+        "pm-0429",
+        "pm-0430",
+        "pm-0432",
+        "pm-0433",
+        "pm-0434",
+        "pm-0435",
+        "pm-0436",
+        "pm-0445",
+        "pm-0449",
+        "pm-0452",
+        "pm-0453",
+        "pm-0455",
+        "pm-0456",
+        "pm-0457",
+        "pm-0459",
+        "pm-0462",
+        "pm-0465",
+        "pm-0467",
+        "pm-0468",
+        "pm-0473",
+        "pm-0475",
+        "pm-0476",
+        "pm-0477",
+        "pm-0479",
+        "pm-0480",
+        "pm-0485",
+        "pm-0488",
+        "pm-0489",
+        "pm-0491",
+        "pm-0496",
+        "pm-0497",
+        "pm-0499",
+        "pm-0505",
+        "pm-0507",
+        "pm-0509",
+        "pm-0512",
+        "pm-0513",
+        "pm-0516",
+        "pm-0518",
+        "pm-0519",
+        "pm-0527",
+        "pm-0529",
+        "pm-0531",
+        "pm-0538",
+        "pm-0545",
+        "pm-0549",
+        "pm-0551",
+        "pm-0553",
+        "pm-0554",
+        "pm-0556",
+        "pm-0557",
+        "pm-0558",
+        "pm-0560",
+        "pm-0563",
+        "pm-0568",
+        "pm-0578",
+        "pm-0579",
+        "pm-0589",
+        "pm-0591",
+        "pm-0594",
+        "pm-0595",
+        "pm-0597",
+        "pm-0598",
+        "pm-0599",
+        "pm-0600",
+        "pm-0602",
+        "pm-0603",
+        "pm-0605",
+        "pm-0606",
+        "pm-0609",
+        "pm-0619",
+        "pm-0621",
+        "pm-0631",
+        "pm-0633",
+        "pm-0634",
+        "pm-0635",
+        "pm-0637",
+        "pm-0638",
+        "pm-0642",
+        "pm-0645",
+        "pm-0646",
+        "pm-0649",
+        "pm-0653",
+        "pm-0654",
+        "pm-0655",
+        "pm-0656",
+        "pm-0657",
+        "pm-0658",
+        "pm-0661",
+        "pm-0666",
+        "pm-0670",
+        "pm-0672",
+        "pm-0675",
+        "pm-0676",
+        "pm-0677",
+        "pm-0680",
+        "pm-0681",
+        "pm-0682",
+        "pm-0685",
+        "pm-0686",
+        "pm-0687",
+        "pm-0689",
+        "pm-0690",
+        "pm-0691",
+        "pm-0692",
+        "pm-0694",
+        "pm-0695",
+        "pm-0700",
+        "pm-0701",
+        "pm-0702",
+        "pm-0703",
+        "pm-0706",
+        "pm-0708",
+        "pm-0710",
+        "pm-0714",
+        "pm-0715",
+        "pm-0717",
+        "pm-0718",
+        "pm-0724",
+        "pm-0727",
+        "pm-0728",
+        "pm-0730",
+        "pm-0733",
+        "pm-0738",
+        "pm-0748",
+        "pm-0749",
+        "pm-0750",
+        "pm-0751",
+        "pm-0752",
+        "pm-0754",
+        "pm-0755",
+        "pm-0756",
+        "pm-0759",
+        "pm-0768",
+        "pm-0769",
+        "pm-0772",
+        "pm-0773",
+        "pm-0774",
+        "pm-0777",
+        "pm-0778",
+        "pm-0779",
+        "pm-0781",
+        "pm-0782",
+        "pm-0784",
+        "pm-0785",
+        "pm-0789",
+        "pm-0790",
+        "pm-0791",
+        "pm-0792",
+        "pm-0794",
+        "pm-0797",
+        "pm-0798",
+        "pm-0799",
+        "pm-0802",
+        "pm-0803",
+        "pm-0813",
+        "pm-0814",
+        "pm-0816",
+        "pm-0817",
+        "pm-0821",
+        "pm-0823",
+        "pm-0824",
+        "pm-0827",
+        "pm-0835",
+        "pm-0836",
+        "pm-0839",
+        "pm-0842",
+        "pm-0845",
+        "pm-0848",
+        "pm-0849",
+        "pm-0858",
+        "pm-0867",
+        "pm-0871",
+        "pm-0874",
+        "pm-0880",
+        "pm-0881",
+        "pm-0886",
+        "pm-0902",
+        "pm-0911",
+        "pm-0912",
+        "pm-0916",
+        "pm-0918",
+        "pm-0920",
+        "pm-0923",
+        "pm-0924",
+        "pm-0925",
+        "pm-0938",
+        "pm-0939",
+        "pm-0948",
+        "pm-0952",
+        "pm-0954",
+        "pm-0962",
+        "pm-0968",
+        "pm-0970",
+        "pm-0973",
+        "pm-0976",
+        "pm-0979",
+        "pm-0986",
+        "pm-0989",
+        "pm-0991",
+        "pm-0995",
+        "pm-1000",
+        "native-identity-0",
+        "native-identity-1",
+        "native-identity-2",
+        "native-identity-3",
+        "native-identity-4",
+        "native-identity-5",
+        "native-lift-0",
+        "native-lift-1",
+        "native-lift-2",
+        "native-lift-3",
+        "native-lift-4",
+        "native-lift-5",
+        "native-ax3_lift-0",
+        "native-ax3_lift-1",
+        "native-ax3_lift-2",
+        "native-ax3_lift-3",
+        "native-ax3_lift-4",
+        "native-ax3_lift-5",
+        "native-merge-0",
+        "native-merge-1",
+        "native-merge-2",
+        "native-merge-3",
+        "native-merge-4",
+        "native-merge-5",
+        "alt-native-ax3_lift-0-1",
+        "alt-native-ax3_lift-0-2",
+        "alt-pm-0013-1",
+        "alt-native-ax3_lift-1-1",
+        "alt-pm-0066-1",
+        "alt-native-ax3_lift-2-1",
+        "alt-pm-0306-1",
+        "alt-pm-0308-1",
+        "alt-pm-0311-1",
+        "alt-pm-0312-1",
+        "alt-pm-0312-2",
+        "alt-pm-0312-3",
+        "alt-native-ax3_lift-3-1",
+        "alt-native-ax3_lift-4-1",
+        "alt-pm-0073-1",
+        "alt-native-ax3_lift-5-1",
+        "alt-pm-0037-1",
+        "alt-pm-0037-2",
+        "alt-pm-0037-3",
+        "alt-pm-0078-1",
+        "alt-pm-0078-2",
+        "alt-pm-0078-3",
+        "alt-pm-0333-1",
+        "alt-pm-0079-1",
+        "alt-pm-0165-1",
+        "alt-pm-0165-2",
+        "alt-pm-0165-3",
+        "alt-pm-0167-1",
+        "alt-pm-0337-1",
+        "alt-pm-0337-2",
+        "alt-pm-0337-3",
+        "alt-pm-0338-1",
+        "alt-pm-0338-2",
+        "alt-pm-0347-1",
+        "alt-pm-0347-2",
+        "alt-pm-0004-1",
+        "alt-pm-0360-1",
+        "alt-pm-0690-1",
+        "alt-pm-0690-2",
+        "alt-pm-0692-1",
+        "alt-pm-0695-1",
+        "alt-pm-0695-2",
+        "alt-pm-0700-1",
+        "alt-pm-0702-1",
+        "alt-pm-0005-1",
+        "alt-pm-0005-2",
+        "alt-pm-0019-1",
+        "alt-pm-0042-1",
+        "alt-pm-0042-2",
+        "alt-pm-0367-1",
+        "alt-pm-0020-1",
+        "alt-pm-0020-2",
+        "alt-pm-0021-1",
+        "alt-pm-0021-2",
+        "alt-pm-0090-1",
+        "alt-pm-0091-1",
+        "alt-pm-0184-1",
+        "alt-pm-0386-1",
+        "alt-pm-0092-1",
+        "alt-pm-0092-2",
+        "alt-pm-0093-1",
+        "alt-pm-0093-2",
+        "alt-pm-0094-1",
+        "alt-pm-0094-2",
+        "alt-pm-0095-1",
+        "alt-pm-0095-2",
+        "alt-pm-0096-1",
+        "alt-pm-0096-2",
+        "alt-pm-0096-3",
+        "alt-pm-0394-1",
+        "alt-pm-0751-1",
+        "alt-pm-0751-2",
+        "alt-pm-0006-1",
+        "alt-pm-0006-2",
+        "alt-pm-0022-1",
+        "alt-pm-0022-2",
+        "alt-pm-0023-1",
+        "alt-pm-0023-2",
+        "alt-pm-0101-1",
+        "alt-pm-0101-2",
+        "alt-pm-0101-3",
+        "alt-pm-0196-1",
+        "alt-pm-0196-2",
+        "alt-pm-0199-1",
+        "alt-pm-0199-2",
+        "alt-pm-0199-3",
+        "alt-pm-0401-1",
+        "alt-pm-0403-1",
+        "alt-pm-0404-1",
+        "alt-pm-0404-2",
+        "alt-pm-0404-3",
+        "alt-pm-0405-1",
+        "alt-pm-0415-1",
+        "alt-pm-0418-1",
+        "alt-pm-0426-1",
+        "alt-pm-0426-2",
+        "alt-pm-0426-3",
+        "alt-pm-0428-1",
+        "alt-pm-0429-1",
+        "alt-pm-0429-2",
+        "alt-pm-0429-3",
+        "alt-pm-0430-1",
+        "alt-pm-0769-1",
+        "alt-pm-0774-1",
+        "alt-pm-0774-2",
+        "alt-pm-0785-1",
+        "alt-pm-0024-1",
+        "alt-pm-0024-2",
+        "alt-pm-0025-1",
+        "alt-pm-0026-1",
+        "alt-pm-0026-2",
+        "alt-pm-0050-1",
+        "alt-pm-0050-2",
+        "alt-pm-0051-1",
+        "alt-pm-0051-2",
+        "alt-pm-0103-1",
+        "alt-pm-0103-2",
+        "alt-pm-0108-1",
+        "alt-pm-0108-2",
+        "alt-pm-0217-1",
+        "alt-pm-0435-1",
+        "alt-pm-0435-2",
+        "alt-pm-0435-3",
+        "alt-pm-0794-1",
+        "alt-pm-0794-2",
+        "alt-pm-0794-3",
+        "alt-pm-0817-1",
+        "alt-pm-0817-2",
+        "alt-pm-0817-3",
+        "alt-pm-0821-1",
+        "alt-pm-0821-2",
+        "alt-pm-0027-1",
+        "alt-pm-0052-1",
+        "alt-pm-0052-2",
+        "alt-pm-0109-1",
+        "alt-pm-0109-2",
+        "alt-pm-0111-1",
+        "alt-pm-0111-2",
+        "alt-pm-0112-1",
+        "alt-pm-0112-2",
+        "alt-pm-0116-1",
+        "alt-pm-0116-2",
+        "alt-pm-0118-1",
+        "alt-pm-0118-2",
+        "alt-pm-0219-1",
+        "alt-pm-0220-1",
+        "alt-pm-0220-2",
+        "alt-pm-0221-1",
+        "alt-pm-0228-1",
+        "alt-pm-0228-2",
+        "alt-pm-0452-1",
+        "alt-pm-0457-1",
+        "alt-pm-0459-1",
+        "alt-pm-0462-1",
+        "alt-pm-0462-2",
+        "alt-pm-0462-3",
+        "alt-pm-0465-1",
+        "alt-pm-0476-1",
+        "alt-pm-0477-1",
+        "alt-pm-0028-1",
+        "alt-pm-0028-2",
+        "alt-pm-0028-3",
+        "alt-pm-0055-1",
+        "alt-pm-0055-2",
+        "alt-pm-0121-1",
+        "alt-pm-0121-2",
+        "alt-pm-0125-1",
+        "alt-pm-0125-2",
+        "alt-pm-0128-1",
+        "alt-pm-0128-2",
+        "alt-pm-0229-1",
+        "alt-pm-0229-2",
+        "alt-pm-0237-1",
+        "alt-pm-0237-2",
+        "alt-pm-0479-1",
+        "alt-pm-0488-1",
+        "alt-pm-0491-1",
+        "alt-pm-0507-1",
+        "alt-pm-0512-1",
+        "alt-pm-0513-1",
+        "alt-pm-0516-1",
+        "alt-pm-0518-1",
+        "alt-pm-0925-1",
+        "alt-pm-0131-1",
+        "alt-pm-0131-2",
+        "alt-pm-0131-3",
+        "alt-pm-0134-1",
+        "alt-pm-0134-2",
+        "alt-pm-0135-1",
+        "alt-pm-0135-2",
+        "alt-pm-0136-1",
+        "alt-pm-0136-2",
+        "alt-pm-0136-3",
+        "alt-pm-0242-1",
+        "alt-pm-0242-2",
+        "alt-pm-0253-1",
+        "alt-pm-0253-2",
+        "alt-pm-0256-1",
+        "alt-pm-0256-2",
+        "alt-pm-0257-1",
+        "alt-pm-0257-2",
+        "alt-pm-0258-1",
+        "alt-pm-0258-2",
+        "alt-pm-0258-3",
+        "alt-pm-0527-1",
+        "alt-pm-0538-1",
+        "alt-pm-0545-1",
+        "alt-pm-0551-1",
+        "alt-pm-0553-1",
+        "alt-pm-0554-1",
+        "alt-pm-0554-2",
+        "alt-pm-0554-3",
+        "alt-pm-0057-1",
+        "alt-pm-0057-2",
+        "alt-pm-0139-1",
+        "alt-pm-0139-2",
+        "alt-pm-0140-1",
+        "alt-pm-0140-2",
+        "alt-pm-0141-1",
+        "alt-pm-0141-2",
+        "alt-pm-0142-1",
+        "alt-pm-0142-2",
+        "alt-pm-0557-1",
+        "alt-pm-0558-1",
+        "alt-pm-0560-1",
+        "alt-pm-0563-1",
+        "alt-pm-0579-1",
+        "alt-pm-0579-2",
+        "alt-pm-0591-1",
+        "alt-pm-0594-1",
+        "alt-pm-0595-1",
+        "alt-pm-0595-2",
+        "alt-pm-0595-3",
+        "alt-pm-0029-1",
+        "alt-pm-0029-2",
+        "alt-pm-0030-1",
+        "alt-pm-0030-2",
+        "alt-pm-0031-1",
+        "alt-pm-0031-2",
+        "alt-pm-0031-3",
+        "alt-pm-0060-1",
+        "alt-pm-0060-2",
+        "alt-pm-0144-1",
+        "alt-pm-0144-2",
+        "alt-pm-0146-1",
+        "alt-pm-0146-2",
+        "alt-pm-0148-1",
+        "alt-pm-0148-2",
+        "alt-pm-0148-3",
+        "alt-pm-0278-1",
+        "alt-pm-0281-1",
+        "alt-pm-0281-2",
+        "alt-pm-0284-1",
+        "alt-pm-0284-2",
+        "alt-pm-0285-1",
+        "alt-pm-0285-2",
+        "alt-pm-0598-1",
+        "alt-pm-0599-1",
+        "alt-pm-0600-1",
+        "alt-pm-0605-1",
+        "alt-pm-0609-1",
+        "alt-pm-0619-1",
+        "alt-pm-0619-2",
+        "alt-pm-0619-3",
+        "alt-pm-0621-1",
+        "alt-pm-0631-1",
+        "alt-pm-0634-1",
+        "alt-pm-0637-1",
+        "alt-pm-0638-1",
+        "alt-pm-0642-1",
+        "alt-pm-0642-2",
+        "alt-pm-0642-3",
+        "alt-pm-0646-1",
+        "alt-pm-0649-1",
+        "alt-pm-0032-1",
+        "alt-pm-0032-2",
+        "alt-pm-0033-1",
+        "alt-pm-0033-2",
+        "alt-pm-0033-3",
+        "alt-pm-0062-1",
+        "alt-pm-0062-2",
+        "alt-pm-0063-1",
+        "alt-pm-0063-2",
+        "alt-pm-0063-3",
+        "alt-pm-0149-1",
+        "alt-pm-0149-2",
+        "alt-pm-0150-1",
+        "alt-pm-0150-2",
+        "alt-pm-0151-1",
+        "alt-pm-0151-2",
+        "alt-pm-0151-3",
+        "alt-pm-0156-1",
+        "alt-pm-0156-2",
+        "alt-pm-0159-1",
+        "alt-pm-0159-2",
+        "alt-pm-0160-1",
+        "alt-pm-0160-2",
+        "alt-pm-0160-3",
+        "alt-pm-0288-1",
+        "alt-pm-0288-2",
+        "alt-pm-0302-1",
+        "alt-pm-0302-2",
+        "alt-pm-0303-1",
+        "alt-pm-0303-2",
+        "alt-pm-0303-3",
+        "alt-pm-0653-1",
+        "alt-pm-0657-1",
+        "alt-pm-0657-2",
+        "alt-pm-0680-1",
+        "alt-pm-0681-1",
+        "alt-pm-0682-1",
+        "dag-native-ax3_lift-0-1",
+        "dag-native-ax3_lift-0-2",
+        "dag-pm-0307-1",
+        "dag-pm-0307-2",
+        "dag-pm-0316-1",
+        "dag-pm-0316-2",
+        "dag-native-ax3_lift-5-1",
+        "dag-native-ax3_lift-5-2",
+        "dag-pm-0330-1",
+        "dag-pm-0330-2",
+        "dag-pm-0082-1",
+        "dag-pm-0082-2",
+        "dag-pm-0344-1",
+        "dag-pm-0344-2",
+        "dag-pm-0351-1",
+        "dag-pm-0351-2",
+        "dag-pm-0694-1",
+        "dag-pm-0694-2",
+        "dag-pm-0043-1",
+        "dag-pm-0043-2",
+        "dag-pm-0364-1",
+        "dag-pm-0364-2",
+        "dag-pm-0708-1",
+        "dag-pm-0708-2",
+        "dag-pm-0184-1",
+        "dag-pm-0184-2",
+        "dag-pm-0714-1",
+        "dag-pm-0714-2",
+        "dag-pm-0092-1",
+        "dag-pm-0092-2",
+        "dag-pm-0392-1",
+        "dag-pm-0392-2",
+        "dag-pm-0738-1",
+        "dag-pm-0738-2",
+        "dag-pm-0023-1",
+        "dag-pm-0023-2",
+        "dag-pm-0200-1",
+        "dag-pm-0200-2",
+        "dag-pm-0415-1",
+        "dag-pm-0415-2",
+        "dag-pm-0752-1",
+        "dag-pm-0752-2",
+        "dag-pm-0768-1",
+        "dag-pm-0768-2",
+        "dag-pm-0784-1",
+        "dag-pm-0784-2",
+        "dag-pm-0201-1",
+        "dag-pm-0201-2",
+        "dag-pm-0217-1",
+        "dag-pm-0217-2",
+        "dag-pm-0445-1",
+        "dag-pm-0445-2",
+        "dag-pm-0798-1",
+        "dag-pm-0798-2",
+        "dag-pm-0814-1",
+        "dag-pm-0814-2",
+        "dag-pm-0111-1",
+        "dag-pm-0111-2",
+        "dag-pm-0227-1",
+        "dag-pm-0227-2",
+        "dag-pm-0465-1",
+        "dag-pm-0465-2",
+        "dag-pm-0827-1",
+        "dag-pm-0827-2",
+        "dag-pm-0842-1",
+        "dag-pm-0842-2",
+        "dag-pm-0858-1",
+        "dag-pm-0858-2",
+        "dag-pm-0874-1",
+        "dag-pm-0874-2",
+        "dag-pm-0124-1",
+        "dag-pm-0124-2",
+        "dag-pm-0238-1",
+        "dag-pm-0238-2",
+        "dag-pm-0491-1",
+        "dag-pm-0491-2",
+        "dag-pm-0507-1",
+        "dag-pm-0507-2",
+        "dag-pm-0886-1",
+        "dag-pm-0886-2",
+        "dag-pm-0902-1",
+        "dag-pm-0902-2",
+        "dag-pm-0918-1",
+        "dag-pm-0918-2",
+        "dag-pm-0132-1",
+        "dag-pm-0132-2",
+        "dag-pm-0253-1",
+        "dag-pm-0253-2",
+        "dag-pm-0529-1",
+        "dag-pm-0529-2",
+        "dag-pm-0545-1",
+        "dag-pm-0545-2",
+        "dag-pm-0938-1",
+        "dag-pm-0938-2",
+        "dag-pm-0954-1",
+        "dag-pm-0954-2",
+        "dag-pm-0970-1",
+        "dag-pm-0970-2",
+        "dag-pm-0986-1",
+        "dag-pm-0986-2",
+        "dag-pm-0142-1",
+        "dag-pm-0142-2",
+        "dag-pm-0563-1",
+        "dag-pm-0563-2",
+        "dag-pm-0579-1",
+        "dag-pm-0579-2",
+        "dag-pm-0595-1",
+        "dag-pm-0595-2",
+        "dag-pm-0146-1",
+        "dag-pm-0146-2",
+        "dag-pm-0279-1",
+        "dag-pm-0279-2",
+        "dag-pm-0605-1",
+        "dag-pm-0605-2",
+        "dag-pm-0621-1",
+        "dag-pm-0621-2",
+        "dag-pm-0637-1",
+        "dag-pm-0637-2",
+        "dag-pm-0033-1",
+        "dag-pm-0033-2",
+        "dag-pm-0286-1",
+        "dag-pm-0286-2",
+        "dag-pm-0302-1",
+        "dag-pm-0302-2",
+        "dag-pm-0666-1",
+        "dag-pm-0666-2",
+        "dag-pm-0682-1",
+        "dag-pm-0682-2"
+      ],
+      "legacyShape": true,
+      "benchmarkRelated": true,
+      "largest": true
+    },
+    {
+      "group": "strict-0002",
+      "partition": "train",
+      "members": [
+        "pm-0054",
+        "pm-0098",
+        "pm-0104",
+        "pm-0127",
+        "pm-0147",
+        "pm-0195",
+        "pm-0212",
+        "pm-0251",
+        "pm-0417",
+        "pm-0502",
+        "pm-0540",
+        "pm-0628",
+        "alt-pm-0054-1",
+        "alt-pm-0054-2",
+        "alt-pm-0127-1",
+        "alt-pm-0127-2",
+        "alt-pm-0147-1",
+        "alt-pm-0147-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0003",
+      "partition": "train",
+      "members": [
+        "pm-0243",
+        "pm-0267",
+        "pm-0454",
+        "pm-0486",
+        "pm-0528",
+        "pm-0559",
+        "pm-0793",
+        "pm-0795",
+        "pm-0837",
+        "pm-0941",
+        "alt-pm-0486-1",
+        "alt-pm-0243-1",
+        "alt-pm-0243-2",
+        "alt-pm-0528-1",
+        "alt-pm-0559-1",
+        "alt-pm-0267-1",
+        "alt-pm-0267-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0004",
+      "partition": "quarantine",
+      "members": [
+        "pm-0122",
+        "pm-0123",
+        "pm-0143",
+        "pm-0206",
+        "pm-0244",
+        "pm-0410",
+        "pm-0495",
+        "pm-0574",
+        "pm-0957",
+        "alt-pm-0122-1",
+        "alt-pm-0122-2",
+        "alt-pm-0123-1",
+        "alt-pm-0143-1",
+        "alt-pm-0143-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0005",
+      "partition": "train",
+      "members": [
+        "pm-0145",
+        "pm-0248",
+        "pm-0276",
+        "pm-0498",
+        "pm-0542",
+        "pm-0627",
+        "pm-0629",
+        "pm-0909",
+        "pm-0977",
+        "alt-pm-0145-1",
+        "alt-pm-0145-2",
+        "alt-pm-0276-1",
+        "alt-pm-0276-2",
+        "alt-pm-0629-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0006",
+      "partition": "train",
+      "members": [
+        "pm-0296",
+        "pm-0300",
+        "pm-0506",
+        "pm-0644",
+        "pm-0647",
+        "pm-0872",
+        "pm-0878",
+        "alt-pm-0644-1",
+        "alt-pm-0647-1",
+        "alt-pm-0296-1",
+        "alt-pm-0296-2",
+        "alt-pm-0300-1",
+        "alt-pm-0300-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0007",
+      "partition": "train",
+      "members": [
+        "pm-0007",
+        "pm-0014",
+        "pm-0313",
+        "pm-0314",
+        "pm-0315",
+        "pm-0898",
+        "pm-0901",
+        "pm-0903",
+        "alt-pm-0313-1",
+        "alt-pm-0315-1",
+        "alt-pm-0315-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0008",
+      "partition": "train",
+      "members": [
+        "pm-0034",
+        "pm-0069",
+        "pm-0070",
+        "pm-0216",
+        "pm-0250",
+        "pm-0511",
+        "pm-0915",
+        "alt-pm-0070-1",
+        "alt-pm-0216-1",
+        "alt-pm-0511-1",
+        "alt-pm-0915-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0009",
+      "partition": "test",
+      "members": [
+        "pm-0280",
+        "pm-0548",
+        "pm-0632",
+        "pm-0679",
+        "pm-0922",
+        "pm-0983",
+        "pm-0987",
+        "alt-pm-0280-1",
+        "alt-pm-0280-2",
+        "alt-pm-0632-1",
+        "alt-pm-0679-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0010",
+      "partition": "train",
+      "members": [
+        "pm-0269",
+        "pm-0494",
+        "pm-0535",
+        "pm-0610",
+        "pm-0616",
+        "pm-0899",
+        "pm-0958",
+        "alt-pm-0269-1",
+        "alt-pm-0269-2",
+        "alt-pm-0610-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0011",
+      "partition": "train",
+      "members": [
+        "pm-0120",
+        "pm-0481",
+        "pm-0482",
+        "pm-0732",
+        "pm-0740",
+        "pm-0888",
+        "pm-0895",
+        "alt-pm-0481-1",
+        "alt-pm-0482-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0012",
+      "partition": "dev",
+      "members": [
+        "pm-0301",
+        "pm-0508",
+        "pm-0678",
+        "pm-0879",
+        "pm-0917",
+        "pm-0921",
+        "alt-pm-0301-1",
+        "alt-pm-0301-2",
+        "alt-pm-0678-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0013",
+      "partition": "train",
+      "members": [
+        "pm-0400",
+        "pm-0402",
+        "pm-0711",
+        "pm-0712",
+        "pm-0713",
+        "pm-0719",
+        "alt-pm-0400-1",
+        "alt-pm-0402-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0014",
+      "partition": "train",
+      "members": [
+        "pm-0016",
+        "pm-0035",
+        "pm-0058",
+        "pm-0075",
+        "pm-0612",
+        "pm-0617",
+        "alt-pm-0016-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0015",
+      "partition": "train",
+      "members": [
+        "pm-0038",
+        "pm-0154",
+        "pm-0246",
+        "pm-0340",
+        "pm-0961",
+        "alt-pm-0038-1",
+        "alt-pm-0246-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0016",
+      "partition": "test",
+      "members": [
+        "pm-0214",
+        "pm-0265",
+        "pm-0448",
+        "pm-0787",
+        "pm-0812",
+        "alt-pm-0265-1",
+        "alt-pm-0265-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0017",
+      "partition": "train",
+      "members": [
+        "pm-0292",
+        "pm-0503",
+        "pm-0625",
+        "pm-0810",
+        "alt-pm-0503-1",
+        "alt-pm-0292-1",
+        "alt-pm-0292-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0018",
+      "partition": "test",
+      "members": [
+        "pm-0555",
+        "pm-0561",
+        "pm-0882",
+        "pm-0884",
+        "pm-0892",
+        "alt-pm-0555-1",
+        "alt-pm-0561-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0019",
+      "partition": "train",
+      "members": [
+        "pm-0102",
+        "pm-0188",
+        "pm-0378",
+        "pm-0736",
+        "alt-pm-0102-1",
+        "alt-pm-0102-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0020",
+      "partition": "train",
+      "members": [
+        "pm-0406",
+        "pm-0407",
+        "pm-0721",
+        "pm-0722",
+        "alt-pm-0406-1",
+        "alt-pm-0407-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0021",
+      "partition": "dev",
+      "members": [
+        "pm-0442",
+        "pm-0611",
+        "pm-0959",
+        "pm-0966",
+        "alt-pm-0442-1",
+        "alt-pm-0611-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0022",
+      "partition": "test",
+      "members": [
+        "pm-0451",
+        "pm-0458",
+        "pm-0753",
+        "pm-0758",
+        "alt-pm-0451-1",
+        "alt-pm-0458-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0023",
+      "partition": "train",
+      "members": [
+        "pm-0526",
+        "pm-0533",
+        "pm-0832",
+        "pm-0847",
+        "alt-pm-0526-1",
+        "alt-pm-0533-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0024",
+      "partition": "train",
+      "members": [
+        "pm-0002",
+        "pm-0064",
+        "pm-0194",
+        "pm-0765",
+        "alt-pm-0064-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0025",
+      "partition": "train",
+      "members": [
+        "pm-0097",
+        "pm-0193",
+        "pm-0408",
+        "pm-0762",
+        "pm-0763"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0026",
+      "partition": "quarantine",
+      "members": [
+        "pm-0113",
+        "pm-0460",
+        "pm-0761",
+        "pm-0766",
+        "alt-pm-0460-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0027",
+      "partition": "test",
+      "members": [
+        "pm-0126",
+        "pm-0208",
+        "pm-0414",
+        "alt-pm-0126-1",
+        "alt-pm-0126-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0028",
+      "partition": "quarantine",
+      "members": [
+        "pm-0133",
+        "pm-0223",
+        "pm-0443",
+        "alt-pm-0133-1",
+        "alt-pm-0133-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0029",
+      "partition": "train",
+      "members": [
+        "pm-0155",
+        "pm-0291",
+        "pm-0541",
+        "alt-pm-0155-1",
+        "alt-pm-0155-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0030",
+      "partition": "train",
+      "members": [
+        "pm-0161",
+        "pm-0162",
+        "pm-0317",
+        "pm-0318",
+        "pm-0320"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0031",
+      "partition": "train",
+      "members": [
+        "pm-0272",
+        "pm-0875",
+        "pm-0914",
+        "alt-pm-0875-1",
+        "alt-pm-0272-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0032",
+      "partition": "train",
+      "members": [
+        "pm-0295",
+        "pm-0575",
+        "pm-0975",
+        "alt-pm-0295-1",
+        "alt-pm-0295-2"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0033",
+      "partition": "train",
+      "members": [
+        "pm-0521",
+        "pm-0829",
+        "pm-0831",
+        "pm-0846",
+        "alt-pm-0521-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0034",
+      "partition": "train",
+      "members": [
+        "pm-0522",
+        "pm-0523",
+        "pm-0532",
+        "pm-0830",
+        "alt-pm-0522-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0035",
+      "partition": "train",
+      "members": [
+        "pm-0544",
+        "pm-0626",
+        "pm-0866",
+        "alt-pm-0544-1",
+        "alt-pm-0626-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0036",
+      "partition": "train",
+      "members": [
+        "pm-0601",
+        "pm-0841",
+        "pm-0942",
+        "alt-pm-0841-1",
+        "alt-pm-0601-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0037",
+      "partition": "test",
+      "members": [
+        "pm-0137",
+        "pm-0383",
+        "pm-0723",
+        "alt-pm-0383-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0038",
+      "partition": "train",
+      "members": [
+        "pm-0233",
+        "pm-0493",
+        "pm-0897",
+        "pm-0900"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0039",
+      "partition": "train",
+      "members": [
+        "pm-0349",
+        "pm-0353",
+        "pm-0688",
+        "pm-0693"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0040",
+      "partition": "train",
+      "members": [
+        "pm-0438",
+        "pm-0439",
+        "pm-0985",
+        "alt-pm-0439-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0041",
+      "partition": "quarantine",
+      "members": [
+        "pm-0604",
+        "pm-0951",
+        "pm-0953",
+        "alt-pm-0604-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0042",
+      "partition": "train",
+      "members": [
+        "pm-0049",
+        "pm-0158",
+        "alt-pm-0049-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0043",
+      "partition": "train",
+      "members": [
+        "pm-0071",
+        "pm-0252",
+        "alt-pm-0071-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0044",
+      "partition": "dev",
+      "members": [
+        "pm-0117",
+        "pm-0283",
+        "alt-pm-0117-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0045",
+      "partition": "test",
+      "members": [
+        "pm-0241",
+        "pm-0536",
+        "alt-pm-0241-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0046",
+      "partition": "train",
+      "members": [
+        "pm-0245",
+        "pm-0804",
+        "alt-pm-0804-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0047",
+      "partition": "train",
+      "members": [
+        "pm-0411",
+        "pm-0965",
+        "alt-pm-0411-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0048",
+      "partition": "test",
+      "members": [
+        "pm-0446",
+        "pm-0726",
+        "alt-pm-0726-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0049",
+      "partition": "train",
+      "members": [
+        "pm-0450",
+        "pm-0709",
+        "alt-pm-0450-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0050",
+      "partition": "train",
+      "members": [
+        "pm-0463",
+        "pm-0982",
+        "alt-pm-0463-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0051",
+      "partition": "train",
+      "members": [
+        "pm-0464",
+        "pm-0775",
+        "alt-pm-0464-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0052",
+      "partition": "dev",
+      "members": [
+        "pm-0470",
+        "pm-0786",
+        "alt-pm-0470-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0053",
+      "partition": "train",
+      "members": [
+        "pm-0471",
+        "pm-0776",
+        "alt-pm-0471-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0054",
+      "partition": "train",
+      "members": [
+        "pm-0478",
+        "pm-0729",
+        "alt-pm-0478-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0055",
+      "partition": "test",
+      "members": [
+        "pm-0492",
+        "pm-0741",
+        "alt-pm-0492-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0056",
+      "partition": "train",
+      "members": [
+        "pm-0514",
+        "pm-0745",
+        "alt-pm-0514-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0057",
+      "partition": "train",
+      "members": [
+        "pm-0515",
+        "pm-0747",
+        "alt-pm-0515-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0058",
+      "partition": "test",
+      "members": [
+        "pm-0517",
+        "pm-0818",
+        "alt-pm-0517-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0059",
+      "partition": "dev",
+      "members": [
+        "pm-0537",
+        "pm-0856",
+        "alt-pm-0537-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0060",
+      "partition": "train",
+      "members": [
+        "pm-0539",
+        "pm-0864",
+        "alt-pm-0539-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0061",
+      "partition": "dev",
+      "members": [
+        "pm-0552",
+        "pm-0783",
+        "alt-pm-0552-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0062",
+      "partition": "test",
+      "members": [
+        "pm-0584",
+        "pm-0822",
+        "alt-pm-0584-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0063",
+      "partition": "train",
+      "members": [
+        "pm-0585",
+        "pm-0910",
+        "alt-pm-0585-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0064",
+      "partition": "dev",
+      "members": [
+        "pm-0586",
+        "pm-0928",
+        "alt-pm-0586-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0065",
+      "partition": "test",
+      "members": [
+        "pm-0587",
+        "pm-0929",
+        "alt-pm-0587-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0066",
+      "partition": "train",
+      "members": [
+        "pm-0590",
+        "pm-0815",
+        "alt-pm-0590-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0067",
+      "partition": "train",
+      "members": [
+        "pm-0592",
+        "pm-0819",
+        "alt-pm-0592-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0068",
+      "partition": "train",
+      "members": [
+        "pm-0593",
+        "pm-0820",
+        "alt-pm-0593-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0069",
+      "partition": "train",
+      "members": [
+        "pm-0620",
+        "pm-0971",
+        "alt-pm-0620-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0070",
+      "partition": "train",
+      "members": [
+        "pm-0622",
+        "pm-0972",
+        "alt-pm-0622-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0071",
+      "partition": "train",
+      "members": [
+        "pm-0623",
+        "pm-0974",
+        "alt-pm-0623-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0072",
+      "partition": "train",
+      "members": [
+        "pm-0630",
+        "pm-0978",
+        "alt-pm-0630-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0073",
+      "partition": "test",
+      "members": [
+        "pm-0648",
+        "pm-0873",
+        "alt-pm-0648-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0074",
+      "partition": "dev",
+      "members": [
+        "pm-0650",
+        "pm-0993",
+        "alt-pm-0650-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0075",
+      "partition": "train",
+      "members": [
+        "pm-0651",
+        "pm-0990",
+        "alt-pm-0651-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0076",
+      "partition": "train",
+      "members": [
+        "pm-0652",
+        "pm-0997",
+        "alt-pm-0652-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0077",
+      "partition": "train",
+      "members": [
+        "pm-0825",
+        "pm-0828",
+        "pm-0843"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0078",
+      "partition": "train",
+      "members": [
+        "pm-0919",
+        "pm-0992",
+        "alt-pm-0919-1"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0079",
+      "partition": "test",
+      "members": [
+        "pm-0084",
+        "pm-0699"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0080",
+      "partition": "quarantine",
+      "members": [
+        "pm-0175",
+        "pm-0370"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0081",
+      "partition": "test",
+      "members": [
+        "pm-0182",
+        "pm-0183"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0082",
+      "partition": "train",
+      "members": [
+        "pm-0185",
+        "pm-0382"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0083",
+      "partition": "train",
+      "members": [
+        "pm-0187",
+        "pm-0190"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0084",
+      "partition": "train",
+      "members": [
+        "pm-0270",
+        "pm-0607"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0085",
+      "partition": "dev",
+      "members": [
+        "pm-0319",
+        "pm-0321"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0086",
+      "partition": "train",
+      "members": [
+        "pm-0335",
+        "pm-0339"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0087",
+      "partition": "train",
+      "members": [
+        "pm-0412",
+        "pm-0770"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0088",
+      "partition": "train",
+      "members": [
+        "pm-0413",
+        "pm-0771"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0089",
+      "partition": "train",
+      "members": [
+        "pm-0431",
+        "pm-0788"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0090",
+      "partition": "quarantine",
+      "members": [
+        "pm-0440",
+        "pm-0800"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0091",
+      "partition": "dev",
+      "members": [
+        "pm-0461",
+        "pm-0857"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0092",
+      "partition": "train",
+      "members": [
+        "pm-0484",
+        "pm-0490"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0093",
+      "partition": "train",
+      "members": [
+        "pm-0524",
+        "pm-0935"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0094",
+      "partition": "train",
+      "members": [
+        "pm-0572",
+        "pm-0573"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0095",
+      "partition": "test",
+      "members": [
+        "pm-0608",
+        "pm-0614"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0096",
+      "partition": "train",
+      "members": [
+        "pm-0683",
+        "pm-0684"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0097",
+      "partition": "train",
+      "members": [
+        "pm-0696",
+        "pm-0697"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0098",
+      "partition": "train",
+      "members": [
+        "pm-0705",
+        "pm-0707"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0099",
+      "partition": "train",
+      "members": [
+        "pm-0716",
+        "pm-0720"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0100",
+      "partition": "dev",
+      "members": [
+        "pm-0731",
+        "pm-0739"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0101",
+      "partition": "train",
+      "members": [
+        "pm-0734",
+        "pm-0735"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0102",
+      "partition": "train",
+      "members": [
+        "pm-0826",
+        "pm-0844"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0103",
+      "partition": "train",
+      "members": [
+        "pm-0851",
+        "pm-0854"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0104",
+      "partition": "train",
+      "members": [
+        "pm-0852",
+        "pm-0853"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0105",
+      "partition": "train",
+      "members": [
+        "pm-0885",
+        "pm-0893"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0106",
+      "partition": "train",
+      "members": [
+        "pm-0887",
+        "pm-0894"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0107",
+      "partition": "test",
+      "members": [
+        "pm-0891",
+        "pm-0896"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0108",
+      "partition": "train",
+      "members": [
+        "pm-0930",
+        "pm-0931"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0109",
+      "partition": "test",
+      "members": [
+        "pm-0932",
+        "pm-0945"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0110",
+      "partition": "test",
+      "members": [
+        "pm-0933",
+        "pm-0946"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0111",
+      "partition": "train",
+      "members": [
+        "pm-0937",
+        "pm-0947"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0112",
+      "partition": "train",
+      "members": [
+        "pm-0010"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0113",
+      "partition": "train",
+      "members": [
+        "pm-0044"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0114",
+      "partition": "quarantine",
+      "members": [
+        "pm-0076"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0115",
+      "partition": "quarantine",
+      "members": [
+        "pm-0168"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0116",
+      "partition": "train",
+      "members": [
+        "pm-0192"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0117",
+      "partition": "train",
+      "members": [
+        "pm-0203"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0118",
+      "partition": "train",
+      "members": [
+        "pm-0209"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0119",
+      "partition": "train",
+      "members": [
+        "pm-0210"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0120",
+      "partition": "dev",
+      "members": [
+        "pm-0224"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0121",
+      "partition": "train",
+      "members": [
+        "pm-0226"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0122",
+      "partition": "train",
+      "members": [
+        "pm-0231"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0123",
+      "partition": "test",
+      "members": [
+        "pm-0234"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0124",
+      "partition": "test",
+      "members": [
+        "pm-0240"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0125",
+      "partition": "dev",
+      "members": [
+        "pm-0254"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0126",
+      "partition": "train",
+      "members": [
+        "pm-0259"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0127",
+      "partition": "train",
+      "members": [
+        "pm-0260"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0128",
+      "partition": "train",
+      "members": [
+        "pm-0271"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0129",
+      "partition": "train",
+      "members": [
+        "pm-0273"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0130",
+      "partition": "train",
+      "members": [
+        "pm-0274"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0131",
+      "partition": "dev",
+      "members": [
+        "pm-0282"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0132",
+      "partition": "train",
+      "members": [
+        "pm-0289"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0133",
+      "partition": "train",
+      "members": [
+        "pm-0290"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0134",
+      "partition": "train",
+      "members": [
+        "pm-0293"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0135",
+      "partition": "train",
+      "members": [
+        "pm-0294"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0136",
+      "partition": "test",
+      "members": [
+        "pm-0299"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0137",
+      "partition": "train",
+      "members": [
+        "pm-0322"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0138",
+      "partition": "train",
+      "members": [
+        "pm-0323"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0139",
+      "partition": "train",
+      "members": [
+        "pm-0326"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0140",
+      "partition": "test",
+      "members": [
+        "pm-0341"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0141",
+      "partition": "train",
+      "members": [
+        "pm-0352"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0142",
+      "partition": "train",
+      "members": [
+        "pm-0356"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0143",
+      "partition": "train",
+      "members": [
+        "pm-0358"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0144",
+      "partition": "train",
+      "members": [
+        "pm-0365"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0145",
+      "partition": "quarantine",
+      "members": [
+        "pm-0368"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0146",
+      "partition": "quarantine",
+      "members": [
+        "pm-0369"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0147",
+      "partition": "train",
+      "members": [
+        "pm-0371"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0148",
+      "partition": "train",
+      "members": [
+        "pm-0376"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0149",
+      "partition": "train",
+      "members": [
+        "pm-0381"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0150",
+      "partition": "dev",
+      "members": [
+        "pm-0384"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0151",
+      "partition": "test",
+      "members": [
+        "pm-0389"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0152",
+      "partition": "train",
+      "members": [
+        "pm-0390"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0153",
+      "partition": "train",
+      "members": [
+        "pm-0391"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0154",
+      "partition": "test",
+      "members": [
+        "pm-0393"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0155",
+      "partition": "train",
+      "members": [
+        "pm-0416"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0156",
+      "partition": "train",
+      "members": [
+        "pm-0420"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0157",
+      "partition": "train",
+      "members": [
+        "pm-0423"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0158",
+      "partition": "train",
+      "members": [
+        "pm-0437"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0159",
+      "partition": "train",
+      "members": [
+        "pm-0441"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0160",
+      "partition": "dev",
+      "members": [
+        "pm-0444"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0161",
+      "partition": "train",
+      "members": [
+        "pm-0447"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0162",
+      "partition": "train",
+      "members": [
+        "pm-0466"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0163",
+      "partition": "test",
+      "members": [
+        "pm-0469"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0164",
+      "partition": "train",
+      "members": [
+        "pm-0472"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0165",
+      "partition": "train",
+      "members": [
+        "pm-0474"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0166",
+      "partition": "quarantine",
+      "members": [
+        "pm-0483"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0167",
+      "partition": "dev",
+      "members": [
+        "pm-0487"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0168",
+      "partition": "train",
+      "members": [
+        "pm-0500"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0169",
+      "partition": "train",
+      "members": [
+        "pm-0501"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0170",
+      "partition": "test",
+      "members": [
+        "pm-0504"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0171",
+      "partition": "train",
+      "members": [
+        "pm-0510"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0172",
+      "partition": "train",
+      "members": [
+        "pm-0520"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0173",
+      "partition": "quarantine",
+      "members": [
+        "pm-0525"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0174",
+      "partition": "train",
+      "members": [
+        "pm-0530"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0175",
+      "partition": "train",
+      "members": [
+        "pm-0534"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0176",
+      "partition": "dev",
+      "members": [
+        "pm-0543"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0177",
+      "partition": "test",
+      "members": [
+        "pm-0546"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0178",
+      "partition": "train",
+      "members": [
+        "pm-0547"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0179",
+      "partition": "train",
+      "members": [
+        "pm-0550"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0180",
+      "partition": "test",
+      "members": [
+        "pm-0562"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0181",
+      "partition": "dev",
+      "members": [
+        "pm-0564"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0182",
+      "partition": "train",
+      "members": [
+        "pm-0565"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0183",
+      "partition": "train",
+      "members": [
+        "pm-0566"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0184",
+      "partition": "dev",
+      "members": [
+        "pm-0567"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0185",
+      "partition": "train",
+      "members": [
+        "pm-0569"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0186",
+      "partition": "train",
+      "members": [
+        "pm-0570"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0187",
+      "partition": "train",
+      "members": [
+        "pm-0571"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0188",
+      "partition": "train",
+      "members": [
+        "pm-0576"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0189",
+      "partition": "train",
+      "members": [
+        "pm-0577"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0190",
+      "partition": "dev",
+      "members": [
+        "pm-0580"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0191",
+      "partition": "test",
+      "members": [
+        "pm-0581"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0192",
+      "partition": "train",
+      "members": [
+        "pm-0582"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0193",
+      "partition": "train",
+      "members": [
+        "pm-0583"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0194",
+      "partition": "train",
+      "members": [
+        "pm-0588"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0195",
+      "partition": "dev",
+      "members": [
+        "pm-0596"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0196",
+      "partition": "test",
+      "members": [
+        "pm-0613"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0197",
+      "partition": "train",
+      "members": [
+        "pm-0615"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0198",
+      "partition": "train",
+      "members": [
+        "pm-0618"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0199",
+      "partition": "train",
+      "members": [
+        "pm-0624"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0200",
+      "partition": "test",
+      "members": [
+        "pm-0636"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0201",
+      "partition": "train",
+      "members": [
+        "pm-0639"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0202",
+      "partition": "train",
+      "members": [
+        "pm-0640"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0203",
+      "partition": "train",
+      "members": [
+        "pm-0641"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0204",
+      "partition": "dev",
+      "members": [
+        "pm-0643"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0205",
+      "partition": "test",
+      "members": [
+        "pm-0659"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0206",
+      "partition": "train",
+      "members": [
+        "pm-0660"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0207",
+      "partition": "train",
+      "members": [
+        "pm-0662"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0208",
+      "partition": "train",
+      "members": [
+        "pm-0663"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0209",
+      "partition": "dev",
+      "members": [
+        "pm-0664"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0210",
+      "partition": "train",
+      "members": [
+        "pm-0665"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0211",
+      "partition": "test",
+      "members": [
+        "pm-0667"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0212",
+      "partition": "dev",
+      "members": [
+        "pm-0668"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0213",
+      "partition": "train",
+      "members": [
+        "pm-0669"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0214",
+      "partition": "test",
+      "members": [
+        "pm-0671"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0215",
+      "partition": "dev",
+      "members": [
+        "pm-0673"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0216",
+      "partition": "train",
+      "members": [
+        "pm-0674"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0217",
+      "partition": "train",
+      "members": [
+        "pm-0698"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0218",
+      "partition": "dev",
+      "members": [
+        "pm-0704"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0219",
+      "partition": "train",
+      "members": [
+        "pm-0725"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0220",
+      "partition": "train",
+      "members": [
+        "pm-0737"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0221",
+      "partition": "train",
+      "members": [
+        "pm-0742"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0222",
+      "partition": "dev",
+      "members": [
+        "pm-0743"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0223",
+      "partition": "test",
+      "members": [
+        "pm-0744"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0224",
+      "partition": "test",
+      "members": [
+        "pm-0746"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0225",
+      "partition": "train",
+      "members": [
+        "pm-0757"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0226",
+      "partition": "train",
+      "members": [
+        "pm-0760"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0227",
+      "partition": "dev",
+      "members": [
+        "pm-0764"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0228",
+      "partition": "train",
+      "members": [
+        "pm-0767"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0229",
+      "partition": "train",
+      "members": [
+        "pm-0780"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": true,
+      "largest": false
+    },
+    {
+      "group": "strict-0230",
+      "partition": "train",
+      "members": [
+        "pm-0796"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0231",
+      "partition": "train",
+      "members": [
+        "pm-0801"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0232",
+      "partition": "dev",
+      "members": [
+        "pm-0805"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0233",
+      "partition": "train",
+      "members": [
+        "pm-0806"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0234",
+      "partition": "train",
+      "members": [
+        "pm-0807"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0235",
+      "partition": "train",
+      "members": [
+        "pm-0808"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0236",
+      "partition": "test",
+      "members": [
+        "pm-0809"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0237",
+      "partition": "dev",
+      "members": [
+        "pm-0811"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0238",
+      "partition": "dev",
+      "members": [
+        "pm-0833"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0239",
+      "partition": "train",
+      "members": [
+        "pm-0834"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0240",
+      "partition": "train",
+      "members": [
+        "pm-0838"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0241",
+      "partition": "train",
+      "members": [
+        "pm-0840"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0242",
+      "partition": "dev",
+      "members": [
+        "pm-0850"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0243",
+      "partition": "test",
+      "members": [
+        "pm-0855"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0244",
+      "partition": "train",
+      "members": [
+        "pm-0859"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0245",
+      "partition": "dev",
+      "members": [
+        "pm-0860"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0246",
+      "partition": "test",
+      "members": [
+        "pm-0861"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0247",
+      "partition": "train",
+      "members": [
+        "pm-0862"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0248",
+      "partition": "dev",
+      "members": [
+        "pm-0863"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0249",
+      "partition": "test",
+      "members": [
+        "pm-0865"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0250",
+      "partition": "train",
+      "members": [
+        "pm-0868"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0251",
+      "partition": "train",
+      "members": [
+        "pm-0869"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0252",
+      "partition": "train",
+      "members": [
+        "pm-0870"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0253",
+      "partition": "test",
+      "members": [
+        "pm-0876"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0254",
+      "partition": "dev",
+      "members": [
+        "pm-0877"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0255",
+      "partition": "train",
+      "members": [
+        "pm-0883"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0256",
+      "partition": "train",
+      "members": [
+        "pm-0889"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0257",
+      "partition": "train",
+      "members": [
+        "pm-0890"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0258",
+      "partition": "test",
+      "members": [
+        "pm-0904"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0259",
+      "partition": "dev",
+      "members": [
+        "pm-0905"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0260",
+      "partition": "train",
+      "members": [
+        "pm-0906"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0261",
+      "partition": "train",
+      "members": [
+        "pm-0907"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0262",
+      "partition": "test",
+      "members": [
+        "pm-0908"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0263",
+      "partition": "train",
+      "members": [
+        "pm-0913"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0264",
+      "partition": "train",
+      "members": [
+        "pm-0926"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0265",
+      "partition": "dev",
+      "members": [
+        "pm-0927"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0266",
+      "partition": "train",
+      "members": [
+        "pm-0934"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0267",
+      "partition": "train",
+      "members": [
+        "pm-0936"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0268",
+      "partition": "test",
+      "members": [
+        "pm-0940"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0269",
+      "partition": "train",
+      "members": [
+        "pm-0943"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0270",
+      "partition": "train",
+      "members": [
+        "pm-0944"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0271",
+      "partition": "test",
+      "members": [
+        "pm-0949"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0272",
+      "partition": "train",
+      "members": [
+        "pm-0950"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0273",
+      "partition": "train",
+      "members": [
+        "pm-0955"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0274",
+      "partition": "test",
+      "members": [
+        "pm-0956"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0275",
+      "partition": "dev",
+      "members": [
+        "pm-0960"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0276",
+      "partition": "train",
+      "members": [
+        "pm-0963"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0277",
+      "partition": "train",
+      "members": [
+        "pm-0964"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0278",
+      "partition": "train",
+      "members": [
+        "pm-0967"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0279",
+      "partition": "train",
+      "members": [
+        "pm-0969"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0280",
+      "partition": "test",
+      "members": [
+        "pm-0980"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0281",
+      "partition": "train",
+      "members": [
+        "pm-0981"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0282",
+      "partition": "train",
+      "members": [
+        "pm-0984"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0283",
+      "partition": "train",
+      "members": [
+        "pm-0988"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0284",
+      "partition": "dev",
+      "members": [
+        "pm-0994"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0285",
+      "partition": "test",
+      "members": [
+        "pm-0996"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0286",
+      "partition": "train",
+      "members": [
+        "pm-0998"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    },
+    {
+      "group": "strict-0287",
+      "partition": "train",
+      "members": [
+        "pm-0999"
+      ],
+      "legacyShape": false,
+      "benchmarkRelated": false,
+      "largest": false
+    }
+  ],
+  "trainRecipeIds": [
+    "a7-train-000001",
+    "a7-train-000002",
+    "a7-train-000003",
+    "a7-train-000004",
+    "a7-train-000005",
+    "a7-train-000006",
+    "a7-train-000007",
+    "a7-train-000008",
+    "a7-train-000009",
+    "a7-train-000010",
+    "a7-train-000011",
+    "a7-train-000012",
+    "a7-train-000013",
+    "a7-train-000014",
+    "a7-train-000015",
+    "a7-train-000016",
+    "a7-train-000017",
+    "a7-train-000018",
+    "a7-train-000019",
+    "a7-train-000020",
+    "a7-train-000021",
+    "a7-train-000022",
+    "a7-train-000023",
+    "a7-train-000024",
+    "a7-train-000025",
+    "a7-train-000026",
+    "a7-train-000027",
+    "a7-train-000028",
+    "a7-train-000029",
+    "a7-train-000030",
+    "a7-train-000031",
+    "a7-train-000032",
+    "a7-train-000033",
+    "a7-train-000034",
+    "a7-train-000035",
+    "a7-train-000036",
+    "a7-train-000037",
+    "a7-train-000038",
+    "a7-train-000039",
+    "a7-train-000040",
+    "a7-train-000041",
+    "a7-train-000042",
+    "a7-train-000043",
+    "a7-train-000044",
+    "a7-train-000045",
+    "a7-train-000046",
+    "a7-train-000047",
+    "a7-train-000048",
+    "a7-train-000049",
+    "a7-train-000050",
+    "a7-train-000051",
+    "a7-train-000052",
+    "a7-train-000053",
+    "a7-train-000054",
+    "a7-train-000055",
+    "a7-train-000056",
+    "a7-train-000057",
+    "a7-train-000058",
+    "a7-train-000059",
+    "a7-train-000060",
+    "a7-train-000061",
+    "a7-train-000062",
+    "a7-train-000063",
+    "a7-train-000064",
+    "a7-train-000065",
+    "a7-train-000066",
+    "a7-train-000067",
+    "a7-train-000068",
+    "a7-train-000069",
+    "a7-train-000070",
+    "a7-train-000071",
+    "a7-train-000072",
+    "a7-train-000073",
+    "a7-train-000074",
+    "a7-train-000075",
+    "a7-train-000076",
+    "a7-train-000077",
+    "a7-train-000078",
+    "a7-train-000079",
+    "a7-train-000080",
+    "a7-train-000081",
+    "a7-train-000082",
+    "a7-train-000083",
+    "a7-train-000084",
+    "a7-train-000085",
+    "a7-train-000086",
+    "a7-train-000087",
+    "a7-train-000088",
+    "a7-train-000089",
+    "a7-train-000090",
+    "a7-train-000091",
+    "a7-train-000092",
+    "a7-train-000093",
+    "a7-train-000094",
+    "a7-train-000095",
+    "a7-train-000096",
+    "a7-train-000097",
+    "a7-train-000098",
+    "a7-train-000099",
+    "a7-train-000100",
+    "a7-train-000101",
+    "a7-train-000102",
+    "a7-train-000103",
+    "a7-train-000104",
+    "a7-train-000105",
+    "a7-train-000106",
+    "a7-train-000107",
+    "a7-train-000108",
+    "a7-train-000109",
+    "a7-train-000110",
+    "a7-train-000111",
+    "a7-train-000112",
+    "a7-train-000113",
+    "a7-train-000114",
+    "a7-train-000115",
+    "a7-train-000116",
+    "a7-train-000117",
+    "a7-train-000118",
+    "a7-train-000119",
+    "a7-train-000120",
+    "a7-train-000121",
+    "a7-train-000122",
+    "a7-train-000123",
+    "a7-train-000124",
+    "a7-train-000125",
+    "a7-train-000126",
+    "a7-train-000127",
+    "a7-train-000128",
+    "a7-train-000129",
+    "a7-train-000130",
+    "a7-train-000131",
+    "a7-train-000132",
+    "a7-train-000133",
+    "a7-train-000134",
+    "a7-train-000135",
+    "a7-train-000136",
+    "a7-train-000137",
+    "a7-train-000138",
+    "a7-train-000139",
+    "a7-train-000140",
+    "a7-train-000141",
+    "a7-train-000142",
+    "a7-train-000143",
+    "a7-train-000144",
+    "a7-train-000145",
+    "a7-train-000146",
+    "a7-train-000147",
+    "a7-train-000148",
+    "a7-train-000149",
+    "a7-train-000150",
+    "a7-train-000151",
+    "a7-train-000152",
+    "a7-train-000153",
+    "a7-train-000154",
+    "a7-train-000155",
+    "a7-train-000156",
+    "a7-train-000157",
+    "a7-train-000158",
+    "a7-train-000159",
+    "a7-train-000160",
+    "a7-train-000161",
+    "a7-train-000162",
+    "a7-train-000163",
+    "a7-train-000164",
+    "a7-train-000165",
+    "a7-train-000166",
+    "a7-train-000167",
+    "a7-train-000168",
+    "a7-train-000169",
+    "a7-train-000170",
+    "a7-train-000171",
+    "a7-train-000172",
+    "a7-train-000173",
+    "a7-train-000174",
+    "a7-train-000175",
+    "a7-train-000176",
+    "a7-train-000177",
+    "a7-train-000178",
+    "a7-train-000179",
+    "a7-train-000180",
+    "a7-train-000181",
+    "a7-train-000182",
+    "a7-train-000183",
+    "a7-train-000184",
+    "a7-train-000185",
+    "a7-train-000186",
+    "a7-train-000187",
+    "a7-train-000188",
+    "a7-train-000189",
+    "a7-train-000190",
+    "a7-train-000191",
+    "a7-train-000192",
+    "a7-train-000193",
+    "a7-train-000194",
+    "a7-train-000195",
+    "a7-train-000196",
+    "a7-train-000197",
+    "a7-train-000198",
+    "a7-train-000199",
+    "a7-train-000200",
+    "a7-train-000201",
+    "a7-train-000202",
+    "a7-train-000203",
+    "a7-train-000204",
+    "a7-train-000205",
+    "a7-train-000206",
+    "a7-train-000207",
+    "a7-train-000208",
+    "a7-train-000209",
+    "a7-train-000210",
+    "a7-train-000211",
+    "a7-train-000212",
+    "a7-train-000213",
+    "a7-train-000214",
+    "a7-train-000215",
+    "a7-train-000216",
+    "a7-train-000217",
+    "a7-train-000218",
+    "a7-train-000219",
+    "a7-train-000220",
+    "a7-train-000221",
+    "a7-train-000222",
+    "a7-train-000223",
+    "a7-train-000224",
+    "a7-train-000225",
+    "a7-train-000226",
+    "a7-train-000227",
+    "a7-train-000228",
+    "a7-train-000229",
+    "a7-train-000230",
+    "a7-train-000231",
+    "a7-train-000232",
+    "a7-train-000233",
+    "a7-train-000234",
+    "a7-train-000235",
+    "a7-train-000236",
+    "a7-train-000237",
+    "a7-train-000238",
+    "a7-train-000239",
+    "a7-train-000240",
+    "a7-train-000241",
+    "a7-train-000242",
+    "a7-train-000243",
+    "a7-train-000244",
+    "a7-train-000245",
+    "a7-train-000246",
+    "a7-train-000247",
+    "a7-train-000248",
+    "a7-train-000249",
+    "a7-train-000250",
+    "a7-train-000251",
+    "a7-train-000252",
+    "a7-train-000253",
+    "a7-train-000254",
+    "a7-train-000255",
+    "a7-train-000256",
+    "a7-train-000257",
+    "a7-train-000258",
+    "a7-train-000259",
+    "a7-train-000260",
+    "a7-train-000261",
+    "a7-train-000262",
+    "a7-train-000263",
+    "a7-train-000264",
+    "a7-train-000265",
+    "a7-train-000266",
+    "a7-train-000267",
+    "a7-train-000268",
+    "a7-train-000269",
+    "a7-train-000270",
+    "a7-train-000271",
+    "a7-train-000272",
+    "a7-train-000273",
+    "a7-train-000274",
+    "a7-train-000275",
+    "a7-train-000276",
+    "a7-train-000277",
+    "a7-train-000278",
+    "a7-train-000279",
+    "a7-train-000280",
+    "a7-train-000281",
+    "a7-train-000282",
+    "a7-train-000283",
+    "a7-train-000284",
+    "a7-train-000285",
+    "a7-train-000286",
+    "a7-train-000287",
+    "a7-train-000288",
+    "a7-train-000289",
+    "a7-train-000290",
+    "a7-train-000291",
+    "a7-train-000292",
+    "a7-train-000293",
+    "a7-train-000294",
+    "a7-train-000295",
+    "a7-train-000296",
+    "a7-train-000297",
+    "a7-train-000298",
+    "a7-train-000299",
+    "a7-train-000300",
+    "a7-train-000301",
+    "a7-train-000302",
+    "a7-train-000303",
+    "a7-train-000304",
+    "a7-train-000305",
+    "a7-train-000306",
+    "a7-train-000307",
+    "a7-train-000308",
+    "a7-train-000309",
+    "a7-train-000310",
+    "a7-train-000311",
+    "a7-train-000312",
+    "a7-train-000313",
+    "a7-train-000314",
+    "a7-train-000315",
+    "a7-train-000316",
+    "a7-train-000317",
+    "a7-train-000318",
+    "a7-train-000319",
+    "a7-train-000320",
+    "a7-train-000321",
+    "a7-train-000322",
+    "a7-train-000323",
+    "a7-train-000324",
+    "a7-train-000325",
+    "a7-train-000326",
+    "a7-train-000327",
+    "a7-train-000328",
+    "a7-train-000329",
+    "a7-train-000330",
+    "a7-train-000331",
+    "a7-train-000332",
+    "a7-train-000333",
+    "a7-train-000334",
+    "a7-train-000335",
+    "a7-train-000336",
+    "a7-train-000337",
+    "a7-train-000338",
+    "a7-train-000339",
+    "a7-train-000340",
+    "a7-train-000341",
+    "a7-train-000342",
+    "a7-train-000343",
+    "a7-train-000344",
+    "a7-train-000345",
+    "a7-train-000346",
+    "a7-train-000347",
+    "a7-train-000348",
+    "a7-train-000349",
+    "a7-train-000350",
+    "a7-train-000351",
+    "a7-train-000352",
+    "a7-train-000353",
+    "a7-train-000354",
+    "a7-train-000355",
+    "a7-train-000356",
+    "a7-train-000357",
+    "a7-train-000358",
+    "a7-train-000359",
+    "a7-train-000360",
+    "a7-train-000361",
+    "a7-train-000362",
+    "a7-train-000363",
+    "a7-train-000364",
+    "a7-train-000365",
+    "a7-train-000366",
+    "a7-train-000367",
+    "a7-train-000368",
+    "a7-train-000369",
+    "a7-train-000370",
+    "a7-train-000371",
+    "a7-train-000372",
+    "a7-train-000373",
+    "a7-train-000374",
+    "a7-train-000375",
+    "a7-train-000376",
+    "a7-train-000377",
+    "a7-train-000378",
+    "a7-train-000379",
+    "a7-train-000380",
+    "a7-train-000381",
+    "a7-train-000382",
+    "a7-train-000383",
+    "a7-train-000384",
+    "a7-train-000385",
+    "a7-train-000386",
+    "a7-train-000387",
+    "a7-train-000388",
+    "a7-train-000389",
+    "a7-train-000390",
+    "a7-train-000391",
+    "a7-train-000392",
+    "a7-train-000393",
+    "a7-train-000394",
+    "a7-train-000395",
+    "a7-train-000396",
+    "a7-train-000397",
+    "a7-train-000398",
+    "a7-train-000399",
+    "a7-train-000400",
+    "a7-train-000401",
+    "a7-train-000402",
+    "a7-train-000403",
+    "a7-train-000404",
+    "a7-train-000405",
+    "a7-train-000406",
+    "a7-train-000407",
+    "a7-train-000408",
+    "a7-train-000409",
+    "a7-train-000410",
+    "a7-train-000411",
+    "a7-train-000412",
+    "a7-train-000413",
+    "a7-train-000414",
+    "a7-train-000415",
+    "a7-train-000416",
+    "a7-train-000417",
+    "a7-train-000418",
+    "a7-train-000419",
+    "a7-train-000420",
+    "a7-train-000421",
+    "a7-train-000422",
+    "a7-train-000423",
+    "a7-train-000424",
+    "a7-train-000425",
+    "a7-train-000426",
+    "a7-train-000427",
+    "a7-train-000428",
+    "a7-train-000429",
+    "a7-train-000430",
+    "a7-train-000431",
+    "a7-train-000432",
+    "a7-train-000433",
+    "a7-train-000434",
+    "a7-train-000435",
+    "a7-train-000436",
+    "a7-train-000437",
+    "a7-train-000438",
+    "a7-train-000439",
+    "a7-train-000440",
+    "a7-train-000441",
+    "a7-train-000442",
+    "a7-train-000443",
+    "a7-train-000444",
+    "a7-train-000445",
+    "a7-train-000446",
+    "a7-train-000447",
+    "a7-train-000448",
+    "a7-train-000449",
+    "a7-train-000450",
+    "a7-train-000451",
+    "a7-train-000452",
+    "a7-train-000453",
+    "a7-train-000454",
+    "a7-train-000455",
+    "a7-train-000456",
+    "a7-train-000457",
+    "a7-train-000458",
+    "a7-train-000459",
+    "a7-train-000460",
+    "a7-train-000461",
+    "a7-train-000462",
+    "a7-train-000463",
+    "a7-train-000464",
+    "a7-train-000465",
+    "a7-train-000466",
+    "a7-train-000467",
+    "a7-train-000468",
+    "a7-train-000469",
+    "a7-train-000470",
+    "a7-train-000471",
+    "a7-train-000472",
+    "a7-train-000473",
+    "a7-train-000474",
+    "a7-train-000475",
+    "a7-train-000476",
+    "a7-train-000477",
+    "a7-train-000478",
+    "a7-train-000479",
+    "a7-train-000480",
+    "a7-train-000481",
+    "a7-train-000482",
+    "a7-train-000483",
+    "a7-train-000484",
+    "a7-train-000485",
+    "a7-train-000486",
+    "a7-train-000487",
+    "a7-train-000488",
+    "a7-train-000489",
+    "a7-train-000490",
+    "a7-train-000491",
+    "a7-train-000492",
+    "a7-train-000493",
+    "a7-train-000494",
+    "a7-train-000495",
+    "a7-train-000496",
+    "a7-train-000497",
+    "a7-train-000498",
+    "a7-train-000499",
+    "a7-train-000500",
+    "a7-train-000501",
+    "a7-train-000502",
+    "a7-train-000503",
+    "a7-train-000504",
+    "a7-train-000505",
+    "a7-train-000506",
+    "a7-train-000507",
+    "a7-train-000508",
+    "a7-train-000509",
+    "a7-train-000510",
+    "a7-train-000511",
+    "a7-train-000512",
+    "a7-train-000513",
+    "a7-train-000514",
+    "a7-train-000515",
+    "a7-train-000516",
+    "a7-train-000517",
+    "a7-train-000518",
+    "a7-train-000519",
+    "a7-train-000520",
+    "a7-train-000521",
+    "a7-train-000522",
+    "a7-train-000523",
+    "a7-train-000524",
+    "a7-train-000525",
+    "a7-train-000526",
+    "a7-train-000527",
+    "a7-train-000528",
+    "a7-train-000529",
+    "a7-train-000530",
+    "a7-train-000531",
+    "a7-train-000532",
+    "a7-train-000533",
+    "a7-train-000534",
+    "a7-train-000535",
+    "a7-train-000536",
+    "a7-train-000537",
+    "a7-train-000538",
+    "a7-train-000539",
+    "a7-train-000540",
+    "a7-train-000541",
+    "a7-train-000542",
+    "a7-train-000543",
+    "a7-train-000544",
+    "a7-train-000545",
+    "a7-train-000546",
+    "a7-train-000547",
+    "a7-train-000548",
+    "a7-train-000549",
+    "a7-train-000550",
+    "a7-train-000551",
+    "a7-train-000552",
+    "a7-train-000553",
+    "a7-train-000554",
+    "a7-train-000555",
+    "a7-train-000556",
+    "a7-train-000557",
+    "a7-train-000558",
+    "a7-train-000559",
+    "a7-train-000560",
+    "a7-train-000561",
+    "a7-train-000562",
+    "a7-train-000563",
+    "a7-train-000564",
+    "a7-train-000565",
+    "a7-train-000566",
+    "a7-train-000567",
+    "a7-train-000568",
+    "a7-train-000569",
+    "a7-train-000570",
+    "a7-train-000571",
+    "a7-train-000572",
+    "a7-train-000573",
+    "a7-train-000574",
+    "a7-train-000575",
+    "a7-train-000576",
+    "a7-train-000577",
+    "a7-train-000578",
+    "a7-train-000579",
+    "a7-train-000580",
+    "a7-train-000581",
+    "a7-train-000582",
+    "a7-train-000583",
+    "a7-train-000584",
+    "a7-train-000585",
+    "a7-train-000586",
+    "a7-train-000587",
+    "a7-train-000588",
+    "a7-train-000589",
+    "a7-train-000590",
+    "a7-train-000591",
+    "a7-train-000592",
+    "a7-train-000593",
+    "a7-train-000594",
+    "a7-train-000595",
+    "a7-train-000596",
+    "a7-train-000597",
+    "a7-train-000598",
+    "a7-train-000599",
+    "a7-train-000600",
+    "a7-train-000601",
+    "a7-train-000602",
+    "a7-train-000603",
+    "a7-train-000604",
+    "a7-train-000605",
+    "a7-train-000606",
+    "a7-train-000607",
+    "a7-train-000608",
+    "a7-train-000609",
+    "a7-train-000610",
+    "a7-train-000611",
+    "a7-train-000612",
+    "a7-train-000613",
+    "a7-train-000614",
+    "a7-train-000615",
+    "a7-train-000616",
+    "a7-train-000617",
+    "a7-train-000618",
+    "a7-train-000619",
+    "a7-train-000620",
+    "a7-train-000621",
+    "a7-train-000622",
+    "a7-train-000623",
+    "a7-train-000624",
+    "a7-train-000625",
+    "a7-train-000626",
+    "a7-train-000627",
+    "a7-train-000628",
+    "a7-train-000629",
+    "a7-train-000630",
+    "a7-train-000631",
+    "a7-train-000632",
+    "a7-train-000633",
+    "a7-train-000634",
+    "a7-train-000635",
+    "a7-train-000636",
+    "a7-train-000637",
+    "a7-train-000638",
+    "a7-train-000639",
+    "a7-train-000640",
+    "a7-train-000641",
+    "a7-train-000642",
+    "a7-train-000643",
+    "a7-train-000644",
+    "a7-train-000645",
+    "a7-train-000646",
+    "a7-train-000647",
+    "a7-train-000648",
+    "a7-train-000649",
+    "a7-train-000650",
+    "a7-train-000651",
+    "a7-train-000652",
+    "a7-train-000653",
+    "a7-train-000654",
+    "a7-train-000655",
+    "a7-train-000656",
+    "a7-train-000657",
+    "a7-train-000658",
+    "a7-train-000659",
+    "a7-train-000660",
+    "a7-train-000661",
+    "a7-train-000662",
+    "a7-train-000663",
+    "a7-train-000664",
+    "a7-train-000665",
+    "a7-train-000666",
+    "a7-train-000667",
+    "a7-train-000668",
+    "a7-train-000669",
+    "a7-train-000670",
+    "a7-train-000671",
+    "a7-train-000672",
+    "a7-train-000673",
+    "a7-train-000674",
+    "a7-train-000675",
+    "a7-train-000676",
+    "a7-train-000677",
+    "a7-train-000678",
+    "a7-train-000679",
+    "a7-train-000680",
+    "a7-train-000681",
+    "a7-train-000682",
+    "a7-train-000683",
+    "a7-train-000684",
+    "a7-train-000685",
+    "a7-train-000686",
+    "a7-train-000687",
+    "a7-train-000688",
+    "a7-train-000689",
+    "a7-train-000690",
+    "a7-train-000691",
+    "a7-train-000692",
+    "a7-train-000693",
+    "a7-train-000694",
+    "a7-train-000695",
+    "a7-train-000696",
+    "a7-train-000697",
+    "a7-train-000698",
+    "a7-train-000699",
+    "a7-train-000700",
+    "a7-train-000701",
+    "a7-train-000702",
+    "a7-train-000703",
+    "a7-train-000704",
+    "a7-train-000705",
+    "a7-train-000706",
+    "a7-train-000707",
+    "a7-train-000708",
+    "a7-train-000709",
+    "a7-train-000710",
+    "a7-train-000711",
+    "a7-train-000712",
+    "a7-train-000713",
+    "a7-train-000714",
+    "a7-train-000715",
+    "a7-train-000716",
+    "a7-train-000717",
+    "a7-train-000718",
+    "a7-train-000719",
+    "a7-train-000720",
+    "a7-train-000721",
+    "a7-train-000722",
+    "a7-train-000723",
+    "a7-train-000724",
+    "a7-train-000725",
+    "a7-train-000726",
+    "a7-train-000727",
+    "a7-train-000728",
+    "a7-train-000729",
+    "a7-train-000730",
+    "a7-train-000731",
+    "a7-train-000732",
+    "a7-train-000733",
+    "a7-train-000734",
+    "a7-train-000735",
+    "a7-train-000736",
+    "a7-train-000737",
+    "a7-train-000738",
+    "a7-train-000739",
+    "a7-train-000740",
+    "a7-train-000741",
+    "a7-train-000742",
+    "a7-train-000743",
+    "a7-train-000744",
+    "a7-train-000745",
+    "a7-train-000746",
+    "a7-train-000747",
+    "a7-train-000748",
+    "a7-train-000749",
+    "a7-train-000750",
+    "a7-train-000751",
+    "a7-train-000752",
+    "a7-train-000753",
+    "a7-train-000754",
+    "a7-train-000755",
+    "a7-train-000756",
+    "a7-train-000757",
+    "a7-train-000758",
+    "a7-train-000759",
+    "a7-train-000760",
+    "a7-train-000761",
+    "a7-train-000762",
+    "a7-train-000763",
+    "a7-train-000764",
+    "a7-train-000765",
+    "a7-train-000766",
+    "a7-train-000767",
+    "a7-train-000768",
+    "a7-train-000769",
+    "a7-train-000770",
+    "a7-train-000771",
+    "a7-train-000772",
+    "a7-train-000773",
+    "a7-train-000774",
+    "a7-train-000775",
+    "a7-train-000776",
+    "a7-train-000777",
+    "a7-train-000778",
+    "a7-train-000779",
+    "a7-train-000780",
+    "a7-train-000781",
+    "a7-train-000782",
+    "a7-train-000783",
+    "a7-train-000784",
+    "a7-train-000785",
+    "a7-train-000786",
+    "a7-train-000787",
+    "a7-train-000788",
+    "a7-train-000789",
+    "a7-train-000790",
+    "a7-train-000791",
+    "a7-train-000792",
+    "a7-train-000793",
+    "a7-train-000794",
+    "a7-train-000795",
+    "a7-train-000796",
+    "a7-train-000797",
+    "a7-train-000798",
+    "a7-train-000799",
+    "a7-train-000800",
+    "a7-train-000801",
+    "a7-train-000802",
+    "a7-train-000803",
+    "a7-train-000804",
+    "a7-train-000805",
+    "a7-train-000806",
+    "a7-train-000807",
+    "a7-train-000808",
+    "a7-train-000809",
+    "a7-train-000810",
+    "a7-train-000811",
+    "a7-train-000812",
+    "a7-train-000813",
+    "a7-train-000814",
+    "a7-train-000815",
+    "a7-train-000816",
+    "a7-train-000817",
+    "a7-train-000818",
+    "a7-train-000819",
+    "a7-train-000820",
+    "a7-train-000821",
+    "a7-train-000822",
+    "a7-train-000823",
+    "a7-train-000824",
+    "a7-train-000825",
+    "a7-train-000826",
+    "a7-train-000827",
+    "a7-train-000828",
+    "a7-train-000829",
+    "a7-train-000830",
+    "a7-train-000831",
+    "a7-train-000832",
+    "a7-train-000833",
+    "a7-train-000834",
+    "a7-train-000835",
+    "a7-train-000836",
+    "a7-train-000837",
+    "a7-train-000838",
+    "a7-train-000839",
+    "a7-train-000840",
+    "a7-train-000841",
+    "a7-train-000842",
+    "a7-train-000843",
+    "a7-train-000844",
+    "a7-train-000845",
+    "a7-train-000846",
+    "a7-train-000847",
+    "a7-train-000848",
+    "a7-train-000849",
+    "a7-train-000850",
+    "a7-train-000851",
+    "a7-train-000852",
+    "a7-train-000853",
+    "a7-train-000854",
+    "a7-train-000855",
+    "a7-train-000856",
+    "a7-train-000857",
+    "a7-train-000858",
+    "a7-train-000859",
+    "a7-train-000860",
+    "a7-train-000861",
+    "a7-train-000862",
+    "a7-train-000863",
+    "a7-train-000864",
+    "a7-train-000865",
+    "a7-train-000866",
+    "a7-train-000867",
+    "a7-train-000868",
+    "a7-train-000869",
+    "a7-train-000870",
+    "a7-train-000871",
+    "a7-train-000872",
+    "a7-train-000873",
+    "a7-train-000874",
+    "a7-train-000875",
+    "a7-train-000876",
+    "a7-train-000877",
+    "a7-train-000878",
+    "a7-train-000879",
+    "a7-train-000880",
+    "a7-train-000881",
+    "a7-train-000882",
+    "a7-train-000883",
+    "a7-train-000884",
+    "a7-train-000885",
+    "a7-train-000886",
+    "a7-train-000887",
+    "a7-train-000888",
+    "a7-train-000889",
+    "a7-train-000890",
+    "a7-train-000891",
+    "a7-train-000892",
+    "a7-train-000893",
+    "a7-train-000894",
+    "a7-train-000895",
+    "a7-train-000896",
+    "a7-train-000897",
+    "a7-train-000898",
+    "a7-train-000899",
+    "a7-train-000900",
+    "a7-train-000901",
+    "a7-train-000902",
+    "a7-train-000903",
+    "a7-train-000904",
+    "a7-train-000905",
+    "a7-train-000906",
+    "a7-train-000907",
+    "a7-train-000908",
+    "a7-train-000909",
+    "a7-train-000910",
+    "a7-train-000911",
+    "a7-train-000912",
+    "a7-train-000913",
+    "a7-train-000914",
+    "a7-train-000915",
+    "a7-train-000916",
+    "a7-train-000917",
+    "a7-train-000918",
+    "a7-train-000919",
+    "a7-train-000920",
+    "a7-train-000921",
+    "a7-train-000922",
+    "a7-train-000923",
+    "a7-train-000924",
+    "a7-train-000925",
+    "a7-train-000926",
+    "a7-train-000927",
+    "a7-train-000928",
+    "a7-train-000929",
+    "a7-train-000930",
+    "a7-train-000931",
+    "a7-train-000932",
+    "a7-train-000933",
+    "a7-train-000934",
+    "a7-train-000935",
+    "a7-train-000936",
+    "a7-train-000937",
+    "a7-train-000938",
+    "a7-train-000939",
+    "a7-train-000940",
+    "a7-train-000941",
+    "a7-train-000942",
+    "a7-train-000943",
+    "a7-train-000944",
+    "a7-train-000945",
+    "a7-train-000946",
+    "a7-train-000947",
+    "a7-train-000948",
+    "a7-train-000949",
+    "a7-train-000950",
+    "a7-train-000951",
+    "a7-train-000952",
+    "a7-train-000953",
+    "a7-train-000954",
+    "a7-train-000955",
+    "a7-train-000956",
+    "a7-train-000957",
+    "a7-train-000958",
+    "a7-train-000959",
+    "a7-train-000960",
+    "a7-train-000961",
+    "a7-train-000962",
+    "a7-train-000963",
+    "a7-train-000964",
+    "a7-train-000965",
+    "a7-train-000966",
+    "a7-train-000967",
+    "a7-train-000968",
+    "a7-train-000969",
+    "a7-train-000970",
+    "a7-train-000971",
+    "a7-train-000972",
+    "a7-train-000973",
+    "a7-train-000974",
+    "a7-train-000975",
+    "a7-train-000976",
+    "a7-train-000977",
+    "a7-train-000978",
+    "a7-train-000979",
+    "a7-train-000980",
+    "a7-train-000981",
+    "a7-train-000982",
+    "a7-train-000983",
+    "a7-train-000984",
+    "a7-train-000985",
+    "a7-train-000986",
+    "a7-train-000987",
+    "a7-train-000988",
+    "a7-train-000989",
+    "a7-train-000990",
+    "a7-train-000991",
+    "a7-train-000992",
+    "a7-train-000993",
+    "a7-train-000994",
+    "a7-train-000995",
+    "a7-train-000996",
+    "a7-train-000997",
+    "a7-train-000998",
+    "a7-train-000999",
+    "a7-train-001000"
+  ],
+  "retainedEvaluationIds": [
+    "a7-dev-000003",
+    "a7-dev-000005",
+    "a7-dev-000006",
+    "a7-dev-000007",
+    "a7-dev-000008",
+    "a7-dev-000009",
+    "a7-dev-000010",
+    "a7-dev-000013",
+    "a7-dev-000014",
+    "a7-dev-000015",
+    "a7-dev-000017",
+    "a7-dev-000018",
+    "a7-dev-000019",
+    "a7-dev-000020",
+    "a7-dev-000022",
+    "a7-dev-000023",
+    "a7-dev-000024",
+    "a7-dev-000025",
+    "a7-dev-000026",
+    "a7-dev-000027",
+    "a7-dev-000028",
+    "a7-dev-000030",
+    "a7-dev-000031",
+    "a7-dev-000032",
+    "a7-dev-000033",
+    "a7-dev-000034",
+    "a7-dev-000035",
+    "a7-dev-000036",
+    "a7-dev-000037",
+    "a7-dev-000038",
+    "a7-dev-000040",
+    "a7-dev-000042",
+    "a7-dev-000043",
+    "a7-dev-000044",
+    "a7-dev-000045",
+    "a7-dev-000046",
+    "a7-dev-000047",
+    "a7-dev-000048",
+    "a7-dev-000049",
+    "a7-dev-000050",
+    "a7-dev-000051",
+    "a7-dev-000052",
+    "a7-dev-000053",
+    "a7-dev-000054",
+    "a7-dev-000055",
+    "a7-dev-000056",
+    "a7-dev-000057",
+    "a7-dev-000058",
+    "a7-dev-000061",
+    "a7-dev-000062",
+    "a7-dev-000063",
+    "a7-dev-000064",
+    "a7-dev-000065",
+    "a7-dev-000066",
+    "a7-dev-000067",
+    "a7-dev-000069",
+    "a7-dev-000070",
+    "a7-dev-000071",
+    "a7-dev-000072",
+    "a7-dev-000074",
+    "a7-dev-000075",
+    "a7-dev-000076",
+    "a7-dev-000077",
+    "a7-dev-000078",
+    "a7-test-000001",
+    "a7-test-000004",
+    "a7-test-000006",
+    "a7-test-000009",
+    "a7-test-000010",
+    "a7-test-000012",
+    "a7-test-000013",
+    "a7-test-000015",
+    "a7-test-000016",
+    "a7-test-000017",
+    "a7-test-000019",
+    "a7-test-000020",
+    "a7-test-000021",
+    "a7-test-000023",
+    "a7-test-000024",
+    "a7-test-000025",
+    "a7-test-000027",
+    "a7-test-000030",
+    "a7-test-000031",
+    "a7-test-000032",
+    "a7-test-000033",
+    "a7-test-000034",
+    "a7-test-000036",
+    "a7-test-000038",
+    "a7-test-000039",
+    "a7-test-000040",
+    "a7-test-000041",
+    "a7-test-000042",
+    "a7-test-000043",
+    "a7-test-000044",
+    "a7-test-000046",
+    "a7-test-000047",
+    "a7-test-000048",
+    "a7-test-000049",
+    "a7-test-000050",
+    "a7-test-000051",
+    "a7-test-000052",
+    "a7-test-000053",
+    "a7-test-000054",
+    "a7-test-000055",
+    "a7-test-000056",
+    "a7-test-000057",
+    "a7-test-000058",
+    "a7-test-000059",
+    "a7-test-000060",
+    "a7-test-000061",
+    "a7-test-000062",
+    "a7-test-000063",
+    "a7-test-000064",
+    "a7-test-000065",
+    "a7-test-000067",
+    "a7-test-000068",
+    "a7-test-000069",
+    "a7-test-000070",
+    "a7-test-000071",
+    "a7-test-000072",
+    "a7-test-000073",
+    "a7-test-000074",
+    "a7-test-000075",
+    "a7-test-000076",
+    "a7-test-000077",
+    "a7-test-000078",
+    "a7-test-000079",
+    "a7-test-000080",
+    "a7-test-000081",
+    "a7-test-000082",
+    "a7-test-000083",
+    "a7-test-000084",
+    "a7-test-000085",
+    "a7-test-000086",
+    "a7-test-000087",
+    "a7-test-000088",
+    "a7-test-000089",
+    "a7-test-000090",
+    "a7-test-000091",
+    "a7-test-000093",
+    "a7-test-000094",
+    "a7-test-000095",
+    "a7-test-000096",
+    "a7-test-000097",
+    "a7-test-000098",
+    "a7-test-000099",
+    "a7-test-000100",
+    "a7-test-000104",
+    "a7-test-000105",
+    "a7-test-000106",
+    "a7-test-000107",
+    "a7-test-000108",
+    "a7-test-000111",
+    "a7-test-000112",
+    "a7-test-000113",
+    "a7-test-000114",
+    "a7-test-000115",
+    "a7-test-000116",
+    "a7-test-000119",
+    "a7-test-000120",
+    "a7-test-000121",
+    "a7-test-000122",
+    "a7-test-000123"
+  ],
+  "quarantinedEvaluationIds": [
+    "a7-dev-000001",
+    "a7-dev-000002",
+    "a7-dev-000004",
+    "a7-dev-000011",
+    "a7-dev-000012",
+    "a7-dev-000016",
+    "a7-dev-000021",
+    "a7-dev-000029",
+    "a7-dev-000039",
+    "a7-dev-000041",
+    "a7-dev-000059",
+    "a7-dev-000060",
+    "a7-dev-000068",
+    "a7-dev-000073",
+    "a7-test-000002",
+    "a7-test-000003",
+    "a7-test-000005",
+    "a7-test-000007",
+    "a7-test-000008",
+    "a7-test-000011",
+    "a7-test-000014",
+    "a7-test-000018",
+    "a7-test-000022",
+    "a7-test-000026",
+    "a7-test-000028",
+    "a7-test-000029",
+    "a7-test-000035",
+    "a7-test-000037",
+    "a7-test-000045",
+    "a7-test-000066",
+    "a7-test-000092",
+    "a7-test-000101",
+    "a7-test-000102",
+    "a7-test-000103",
+    "a7-test-000109",
+    "a7-test-000110",
+    "a7-test-000117",
+    "a7-test-000118"
+  ],
+  "gate": {
+    "formalReplay": "pass_A6_16548_and_strict_pilot_1201",
+    "originalA6Independence": "fail",
+    "strictSourceGrouping": "pass_defined_full_tree_and_bidirectional_endpoint_instance_checks",
+    "legacyEndpointQuarantine": "pass_retained_subset_for_executed_endpoint_checks",
+    "historicalBenchmarkRole": "public_calibration_only",
+    "independentLongDeep": "fail_zero_strict_tail_in_repartition",
+    "sealedTest": "not_available",
+    "auxiliaryRemapping": "not_audited_under_new_partition",
+    "nativeExport": "pending",
+    "legacyFullProgramAndIntermediateAudit": "pending",
+    "broaderStructuralOOD": "pending",
+    "trainingAuthorized": false
+  },
+  "notes": [
+    "No reassignment of quarantined groups into train; quarantine is applied to whole components, including diagnostic siblings.",
+    "This is a candidate-selection manifest referencing a verified 1K pilot; not a frozen D object, not an independent evaluation authorization.",
+    "A6 16K cannot be reused as strict training. Strict 4K/16K/64K not executed. A3/A4 are excluded from the strict primary pilot."
+  ]
+}
