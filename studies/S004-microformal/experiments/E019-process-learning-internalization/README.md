@@ -33,3 +33,7 @@ See [A3 proof errors and repairs](PROOF_ERRORS_A3.md), [generator](build-proof-e
 ## A4 implementation status
 
 See [A4 counterfactual proof tasks](PROOF_COUNTERFACTUALS_A4.md), [generator](build-proof-counterfactuals.mjs), and [statistics](proof-counterfactuals-summary.json). 224 matched panels, 928 observations (800 exact distinct), 96 verified semantic countermodels, 128 goal-switch panels with disjoint MP action sets and 352 label-preserving pairs. All bounded negatives separately proved globally; no false-theorem labels. Native CLI export, broader counterfactual families and final split audit pending. Next: A5 aligned supervision views. No neural training.
+
+## A5 implementation status
+
+See [A5 aligned supervision views](SUPERVISION_VIEWS_A5.md), [generator](build-supervision-views.mjs), and [statistics](supervision-views-summary.json). 14,974 canonical rows, 44,922 aligned views. Primary hidden-judgment proof execution: 1,515 core candidates and 75 diagnostic-only records. A3 and A4 are auxiliary task families, not independent proof counts; V2 adds proper AX partial templates only where new instantiation occurs. No autonomous proof-search or internalization claim; native CLI export and final splits pending. Next: A6 nested scale and difficulty panels, then A7 audit/freeze. No neural training.
