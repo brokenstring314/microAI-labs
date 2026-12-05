@@ -1,0 +1,959 @@
+{
+  "generator_commit": "6fce0af60a8f33d1ce2789c6adba2191f7f594ec",
+  "generator_blob": "d0c785b7e7ed8cb3dbcddc91999427aa0a3d1134",
+  "a1_blob": "7554d3a981e1a34337ff9e6a3eb67b28ec01813f",
+  "a2_blob": "75c5a5798171c732ef9ab0a9344c0ac030187969",
+  "kernel_blob": "d3600ec23b89358486f22786d744ebb6c649e779",
+  "upstream_commit": "37c57f6ac2b1b6fc1fdb71d086e9f05577412643",
+  "upstream_blob": "f73bc8c59a71be1d84e97e8fb9af78971b49cbfa",
+  "execution": "Fetched final generator ran full 16K in connector V8; separate 1K run reproduced identical 1K recipe prefix, metrics and reserved-panel recipes. Native Node filesystem export not executed.",
+  "status": "public_candidate_quarantine",
+  "neural_parameters": 0,
+  "config": {
+    "scales": [
+      1000,
+      4000,
+      16000
+    ],
+    "maxScale": 16000,
+    "difficulty": "proof DAG depth, shallow <=7; medium 8..10; deep >=11",
+    "oodRule": "whole provisional component containing any core proof >39 lines or depth >=17",
+    "devRule": "FNV-1a hash of remaining group ID modulo 10 == 0",
+    "trainQuota": "round robin shallow, medium, deep; exact nested prefixes",
+    "variant": "uniform whole-proof substitution of a goal atom by a bounded coded implicational formula with fresh atoms; original at variant 0",
+    "seed": null
+  },
+  "basePool": {
+    "train": 967,
+    "dev": 108,
+    "ood": 440,
+    "provisionalGroups": {
+      "train": 498,
+      "dev": 53,
+      "ood": 62
+    }
+  },
+  "baseDifficulty": {
+    "train": {
+      "shallow": 332,
+      "medium": 395,
+      "deep": 240
+    },
+    "dev": {
+      "shallow": 31,
+      "medium": 39,
+      "deep": 38
+    },
+    "ood": {
+      "shallow": 76,
+      "medium": 184,
+      "deep": 180
+    }
+  },
+  "scales": {
+    "1000": {
+      "overall": {
+        "rows": 1000,
+        "parents": 902,
+        "groups": 485,
+        "alphaEndpoints": 806,
+        "shapes": 495,
+        "labeledTrees": 684,
+        "lines": 27087,
+        "mp": 13044,
+        "ax": 14043,
+        "partialStates": 19210,
+        "branchingMP": 1804,
+        "proofsWithReuse": 1,
+        "proofDepth": {
+          "min": 1,
+          "max": 16,
+          "mean": 9.084
+        },
+        "proofLength": {
+          "min": 3,
+          "max": 39,
+          "mean": 27.087
+        },
+        "maxFormulaNodes": {
+          "min": 13,
+          "max": 341,
+          "mean": 78.538
+        },
+        "maxFormulaDepth": {
+          "min": 3,
+          "max": 17,
+          "mean": 8.032
+        },
+        "variableCount": {
+          "min": 1,
+          "max": 8,
+          "mean": 3.564
+        },
+        "maxBindingNodes": {
+          "min": 1,
+          "max": 125,
+          "mean": 26.314
+        },
+        "jsonTokens": {
+          "observation": 1779378,
+          "V0": 71190,
+          "V1": 4233584,
+          "V2": 7087054
+        },
+        "bucketCounts": {
+          "shallow": 334,
+          "medium": 333,
+          "deep": 333
+        },
+        "sources": {
+          "schema_instance_alternative": 243,
+          "pmGenerator": 740,
+          "shared_direct": 1,
+          "contraction_lemma": 1,
+          "native": 15
+        }
+      },
+      "byDifficulty": {
+        "shallow": {
+          "rows": 334,
+          "parents": 329,
+          "groups": 198,
+          "alphaEndpoints": 292,
+          "shapes": 157,
+          "labeledTrees": 234,
+          "lines": 6759,
+          "mp": 3213,
+          "ax": 3546,
+          "partialStates": 4826,
+          "branchingMP": 546,
+          "proofsWithReuse": 1,
+          "proofDepth": {
+            "min": 1,
+            "max": 7,
+            "mean": 5.778443113772455
+          },
+          "proofLength": {
+            "min": 3,
+            "max": 39,
+            "mean": 20.236526946107784
+          },
+          "maxFormulaNodes": {
+            "min": 13,
+            "max": 269,
+            "mean": 57.68862275449102
+          },
+          "maxFormulaDepth": {
+            "min": 3,
+            "max": 12,
+            "mean": 6.583832335329341
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 8,
+            "mean": 3.42814371257485
+          },
+          "maxBindingNodes": {
+            "min": 1,
+            "max": 63,
+            "mean": 17.20359281437126
+          },
+          "jsonTokens": {
+            "observation": 400488,
+            "V0": 22170,
+            "V1": 880354,
+            "V2": 1499058
+          },
+          "bucketCounts": {
+            "shallow": 334,
+            "medium": 0,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 94,
+            "pmGenerator": 224,
+            "shared_direct": 1,
+            "native": 15
+          }
+        },
+        "medium": {
+          "rows": 333,
+          "parents": 333,
+          "groups": 209,
+          "alphaEndpoints": 301,
+          "shapes": 194,
+          "labeledTrees": 264,
+          "lines": 9419,
+          "mp": 4543,
+          "ax": 4876,
+          "partialStates": 6638,
+          "branchingMP": 668,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 8,
+            "max": 10,
+            "mean": 9.17117117117117
+          },
+          "proofLength": {
+            "min": 17,
+            "max": 39,
+            "mean": 28.285285285285287
+          },
+          "maxFormulaNodes": {
+            "min": 33,
+            "max": 341,
+            "mean": 79.83483483483484
+          },
+          "maxFormulaDepth": {
+            "min": 5,
+            "max": 15,
+            "mean": 8.135135135135135
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 8,
+            "mean": 3.5855855855855854
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 125,
+            "mean": 26.885885885885887
+          },
+          "jsonTokens": {
+            "observation": 604955,
+            "V0": 22987,
+            "V1": 1434685,
+            "V2": 2402121
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 333,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 77,
+            "pmGenerator": 255,
+            "contraction_lemma": 1
+          }
+        },
+        "deep": {
+          "rows": 333,
+          "parents": 240,
+          "groups": 156,
+          "alphaEndpoints": 304,
+          "shapes": 144,
+          "labeledTrees": 186,
+          "lines": 10909,
+          "mp": 5288,
+          "ax": 5621,
+          "partialStates": 7746,
+          "branchingMP": 590,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 11,
+            "max": 16,
+            "mean": 12.312312312312311
+          },
+          "proofLength": {
+            "min": 23,
+            "max": 39,
+            "mean": 32.75975975975976
+          },
+          "maxFormulaNodes": {
+            "min": 37,
+            "max": 251,
+            "mean": 98.15315315315316
+          },
+          "maxFormulaDepth": {
+            "min": 6,
+            "max": 17,
+            "mean": 9.381381381381381
+          },
+          "variableCount": {
+            "min": 2,
+            "max": 7,
+            "mean": 3.6786786786786787
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 95,
+            "mean": 34.87987987987988
+          },
+          "jsonTokens": {
+            "observation": 773935,
+            "V0": 26033,
+            "V1": 1918545,
+            "V2": 3185875
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 0,
+            "deep": 333
+          },
+          "sources": {
+            "schema_instance_alternative": 72,
+            "pmGenerator": 261
+          }
+        }
+      }
+    },
+    "4000": {
+      "overall": {
+        "rows": 4000,
+        "parents": 963,
+        "groups": 498,
+        "alphaEndpoints": 3169,
+        "shapes": 511,
+        "labeledTrees": 706,
+        "lines": 108690,
+        "mp": 52347,
+        "ax": 56343,
+        "partialStates": 77062,
+        "branchingMP": 7243,
+        "proofsWithReuse": 4,
+        "proofDepth": {
+          "min": 1,
+          "max": 16,
+          "mean": 9.097
+        },
+        "proofLength": {
+          "min": 3,
+          "max": 39,
+          "mean": 27.1725
+        },
+        "maxFormulaNodes": {
+          "min": 13,
+          "max": 533,
+          "mean": 102.054
+        },
+        "maxFormulaDepth": {
+          "min": 3,
+          "max": 19,
+          "mean": 9.01525
+        },
+        "variableCount": {
+          "min": 1,
+          "max": 9,
+          "mean": 4.3785
+        },
+        "maxBindingNodes": {
+          "min": 1,
+          "max": 197,
+          "mean": 33.73
+        },
+        "jsonTokens": {
+          "observation": 8729234,
+          "V0": 383788,
+          "V1": 22036298,
+          "V2": 36482050
+        },
+        "bucketCounts": {
+          "shallow": 1334,
+          "medium": 1333,
+          "deep": 1333
+        },
+        "sources": {
+          "schema_instance_alternative": 1019,
+          "pmGenerator": 2914,
+          "shared_direct": 4,
+          "contraction_lemma": 3,
+          "native": 60
+        }
+      },
+      "byDifficulty": {
+        "shallow": {
+          "rows": 1334,
+          "parents": 329,
+          "groups": 198,
+          "alphaEndpoints": 1172,
+          "shapes": 157,
+          "labeledTrees": 234,
+          "lines": 26972,
+          "mp": 12821,
+          "ax": 14151,
+          "partialStates": 19258,
+          "branchingMP": 2180,
+          "proofsWithReuse": 4,
+          "proofDepth": {
+            "min": 1,
+            "max": 7,
+            "mean": 5.772863568215892
+          },
+          "proofLength": {
+            "min": 3,
+            "max": 39,
+            "mean": 20.218890554722638
+          },
+          "maxFormulaNodes": {
+            "min": 13,
+            "max": 413,
+            "mean": 81.32683658170914
+          },
+          "maxFormulaDepth": {
+            "min": 3,
+            "max": 14,
+            "mean": 7.7233883058470765
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 9,
+            "mean": 4.284857571214393
+          },
+          "maxBindingNodes": {
+            "min": 1,
+            "max": 95,
+            "mean": 23.980509745127435
+          },
+          "jsonTokens": {
+            "observation": 2007284,
+            "V0": 123478,
+            "V1": 4810576,
+            "V2": 8072218
+          },
+          "bucketCounts": {
+            "shallow": 1334,
+            "medium": 0,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 369,
+            "pmGenerator": 901,
+            "shared_direct": 4,
+            "native": 60
+          }
+        },
+        "medium": {
+          "rows": 1333,
+          "parents": 394,
+          "groups": 226,
+          "alphaEndpoints": 1168,
+          "shapes": 210,
+          "labeledTrees": 286,
+          "lines": 37951,
+          "mp": 18309,
+          "ax": 19642,
+          "partialStates": 26744,
+          "branchingMP": 2690,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 8,
+            "max": 10,
+            "mean": 9.212303075768942
+          },
+          "proofLength": {
+            "min": 17,
+            "max": 39,
+            "mean": 28.470367591897976
+          },
+          "maxFormulaNodes": {
+            "min": 33,
+            "max": 533,
+            "mean": 100.56189047261816
+          },
+          "maxFormulaDepth": {
+            "min": 5,
+            "max": 18,
+            "mean": 9
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 9,
+            "mean": 4.3120780195048765
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 197,
+            "mean": 33.45611402850712
+          },
+          "jsonTokens": {
+            "observation": 2931215,
+            "V0": 122767,
+            "V1": 7353173,
+            "V2": 12190343
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 1333,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 352,
+            "pmGenerator": 978,
+            "contraction_lemma": 3
+          }
+        },
+        "deep": {
+          "rows": 1333,
+          "parents": 240,
+          "groups": 156,
+          "alphaEndpoints": 1198,
+          "shapes": 144,
+          "labeledTrees": 186,
+          "lines": 43767,
+          "mp": 21217,
+          "ax": 22550,
+          "partialStates": 31060,
+          "branchingMP": 2373,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 11,
+            "max": 16,
+            "mean": 12.308327081770443
+          },
+          "proofLength": {
+            "min": 23,
+            "max": 39,
+            "mean": 32.833458364591145
+          },
+          "maxFormulaNodes": {
+            "min": 37,
+            "max": 353,
+            "mean": 124.28882220555138
+          },
+          "maxFormulaDepth": {
+            "min": 6,
+            "max": 19,
+            "mean": 10.323330832708177
+          },
+          "variableCount": {
+            "min": 2,
+            "max": 8,
+            "mean": 4.538634658664666
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 127,
+            "mean": 43.760690172543136
+          },
+          "jsonTokens": {
+            "observation": 3790735,
+            "V0": 137543,
+            "V1": 9872549,
+            "V2": 16219489
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 0,
+            "deep": 1333
+          },
+          "sources": {
+            "schema_instance_alternative": 298,
+            "pmGenerator": 1035
+          }
+        }
+      }
+    },
+    "16000": {
+      "overall": {
+        "rows": 16000,
+        "parents": 963,
+        "groups": 498,
+        "alphaEndpoints": 12597,
+        "shapes": 511,
+        "labeledTrees": 706,
+        "lines": 434380,
+        "mp": 209198,
+        "ax": 225182,
+        "partialStates": 307967,
+        "branchingMP": 28969,
+        "proofsWithReuse": 16,
+        "proofDepth": {
+          "min": 1,
+          "max": 16,
+          "mean": 9.09175
+        },
+        "proofLength": {
+          "min": 3,
+          "max": 39,
+          "mean": 27.14875
+        },
+        "maxFormulaNodes": {
+          "min": 13,
+          "max": 629,
+          "mean": 125.27925
+        },
+        "maxFormulaDepth": {
+          "min": 3,
+          "max": 21,
+          "mean": 10.140125
+        },
+        "variableCount": {
+          "min": 1,
+          "max": 10,
+          "mean": 5.6450625
+        },
+        "maxBindingNodes": {
+          "min": 1,
+          "max": 233,
+          "mean": 41.319
+        },
+        "jsonTokens": {
+          "observation": 41503004,
+          "V0": 1937658,
+          "V1": 108954116,
+          "V2": 178830724
+        },
+        "bucketCounts": {
+          "shallow": 5334,
+          "medium": 5333,
+          "deep": 5333
+        },
+        "sources": {
+          "schema_instance_alternative": 4120,
+          "pmGenerator": 11610,
+          "shared_direct": 16,
+          "contraction_lemma": 14,
+          "native": 240
+        }
+      },
+      "byDifficulty": {
+        "shallow": {
+          "rows": 5334,
+          "parents": 329,
+          "groups": 198,
+          "alphaEndpoints": 4677,
+          "shapes": 157,
+          "labeledTrees": 234,
+          "lines": 107826,
+          "mp": 51254,
+          "ax": 56572,
+          "partialStates": 76979,
+          "branchingMP": 8734,
+          "proofsWithReuse": 16,
+          "proofDepth": {
+            "min": 1,
+            "max": 7,
+            "mean": 5.772590926134233
+          },
+          "proofLength": {
+            "min": 3,
+            "max": 39,
+            "mean": 20.214848143982003
+          },
+          "maxFormulaNodes": {
+            "min": 13,
+            "max": 557,
+            "mean": 102.95800524934383
+          },
+          "maxFormulaDepth": {
+            "min": 3,
+            "max": 16,
+            "mean": 8.982377202849644
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 10,
+            "mean": 5.556055493063367
+          },
+          "maxBindingNodes": {
+            "min": 1,
+            "max": 127,
+            "mean": 30.524184476940384
+          },
+          "jsonTokens": {
+            "observation": 9602434,
+            "V0": 628204,
+            "V1": 24202512,
+            "V2": 40213338
+          },
+          "bucketCounts": {
+            "shallow": 5334,
+            "medium": 0,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 1458,
+            "pmGenerator": 3620,
+            "shared_direct": 16,
+            "native": 240
+          }
+        },
+        "medium": {
+          "rows": 5333,
+          "parents": 394,
+          "groups": 226,
+          "alphaEndpoints": 4628,
+          "shapes": 210,
+          "labeledTrees": 286,
+          "lines": 151517,
+          "mp": 73092,
+          "ax": 78425,
+          "partialStates": 106782,
+          "branchingMP": 10751,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 8,
+            "max": 10,
+            "mean": 9.198199887492969
+          },
+          "proofLength": {
+            "min": 17,
+            "max": 39,
+            "mean": 28.411213200825053
+          },
+          "maxFormulaNodes": {
+            "min": 33,
+            "max": 629,
+            "mean": 121.48415525970373
+          },
+          "maxFormulaDepth": {
+            "min": 5,
+            "max": 19,
+            "mean": 9.989311831989498
+          },
+          "variableCount": {
+            "min": 1,
+            "max": 10,
+            "mean": 5.471029439339959
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 233,
+            "mean": 40.39658728670542
+          },
+          "jsonTokens": {
+            "observation": 13761011,
+            "V0": 614131,
+            "V1": 35850213,
+            "V2": 58929041
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 5333,
+            "deep": 0
+          },
+          "sources": {
+            "schema_instance_alternative": 1463,
+            "pmGenerator": 3856,
+            "contraction_lemma": 14
+          }
+        },
+        "deep": {
+          "rows": 5333,
+          "parents": 240,
+          "groups": 156,
+          "alphaEndpoints": 4780,
+          "shapes": 144,
+          "labeledTrees": 186,
+          "lines": 175037,
+          "mp": 84852,
+          "ax": 90185,
+          "partialStates": 124206,
+          "branchingMP": 9484,
+          "proofsWithReuse": 0,
+          "proofDepth": {
+            "min": 11,
+            "max": 16,
+            "mean": 12.305081567597975
+          },
+          "proofLength": {
+            "min": 23,
+            "max": 39,
+            "mean": 32.82148884305269
+          },
+          "maxFormulaNodes": {
+            "min": 37,
+            "max": 497,
+            "mean": 151.39977498593663
+          },
+          "maxFormulaDepth": {
+            "min": 6,
+            "max": 21,
+            "mean": 11.448903056441027
+          },
+          "variableCount": {
+            "min": 2,
+            "max": 10,
+            "mean": 5.908119257453591
+          },
+          "maxBindingNodes": {
+            "min": 11,
+            "max": 171,
+            "mean": 53.038252390774424
+          },
+          "jsonTokens": {
+            "observation": 18139559,
+            "V0": 695323,
+            "V1": 48901391,
+            "V2": 79688345
+          },
+          "bucketCounts": {
+            "shallow": 0,
+            "medium": 0,
+            "deep": 5333
+          },
+          "sources": {
+            "schema_instance_alternative": 1199,
+            "pmGenerator": 4134
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "dev": {
+      "rows": 108,
+      "parents": 108,
+      "groups": 53,
+      "alphaEndpoints": 81,
+      "shapes": 76,
+      "labeledTrees": 79,
+      "lines": 2862,
+      "mp": 1377,
+      "ax": 1485,
+      "partialStates": 2052,
+      "branchingMP": 175,
+      "proofsWithReuse": 0,
+      "proofDepth": {
+        "min": 3,
+        "max": 15,
+        "mean": 9.157407407407407
+      },
+      "proofLength": {
+        "min": 7,
+        "max": 39,
+        "mean": 26.5
+      },
+      "maxFormulaNodes": {
+        "min": 25,
+        "max": 207,
+        "mean": 70.01851851851852
+      },
+      "maxFormulaDepth": {
+        "min": 5,
+        "max": 16,
+        "mean": 7.712962962962963
+      },
+      "variableCount": {
+        "min": 1,
+        "max": 6,
+        "mean": 3.4537037037037037
+      },
+      "maxBindingNodes": {
+        "min": 7,
+        "max": 79,
+        "mean": 23.61111111111111
+      },
+      "jsonTokens": {
+        "observation": 176762,
+        "V0": 7142,
+        "V1": 410336,
+        "V2": 688702
+      },
+      "bucketCounts": {
+        "shallow": 31,
+        "medium": 39,
+        "deep": 38
+      },
+      "sources": {
+        "pmGenerator": 77,
+        "native": 2,
+        "schema_instance_alternative": 29
+      }
+    },
+    "ood": {
+      "rows": 440,
+      "parents": 440,
+      "groups": 62,
+      "alphaEndpoints": 249,
+      "shapes": 276,
+      "labeledTrees": 289,
+      "lines": 15221,
+      "mp": 7422,
+      "ax": 7799,
+      "partialStates": 10780,
+      "branchingMP": 1271,
+      "proofsWithReuse": 63,
+      "proofDepth": {
+        "min": 2,
+        "max": 18,
+        "mean": 10.106818181818182
+      },
+      "proofLength": {
+        "min": 7,
+        "max": 73,
+        "mean": 34.59318181818182
+      },
+      "maxFormulaNodes": {
+        "min": 21,
+        "max": 581,
+        "mean": 143.38636363636363
+      },
+      "maxFormulaDepth": {
+        "min": 5,
+        "max": 17,
+        "mean": 9.179545454545455
+      },
+      "variableCount": {
+        "min": 1,
+        "max": 9,
+        "mean": 3.9954545454545456
+      },
+      "maxBindingNodes": {
+        "min": 5,
+        "max": 215,
+        "mean": 43.79090909090909
+      },
+      "jsonTokens": {
+        "observation": 1362472,
+        "V0": 40204,
+        "V1": 3563070,
+        "V2": 5925326
+      },
+      "bucketCounts": {
+        "shallow": 76,
+        "medium": 184,
+        "deep": 180
+      },
+      "sources": {
+        "pmGenerator": 161,
+        "native": 2,
+        "schema_instance_alternative": 151,
+        "shared_direct": 63,
+        "contraction_lemma": 63
+      }
+    },
+    "oodStrictTail": 109,
+    "notes": "OOD includes entire linked components, some easier siblings; strict long/deep tail separately marked by measured metrics. Both panels use public source data, not sealed or independently audited. Whole-group long/deep reservation can shift proof family and dependency reuse distribution; do not interpret this as isolated depth generalization."
+  },
+  "audit": {
+    "sourceCore": 1515,
+    "sourceDiagnostic": 75,
+    "attempts": 16609,
+    "rejectedCopyRisk": 0,
+    "rejectedReservedEndpoint": 0,
+    "rejectedReservedProgram": 0,
+    "rejectedDuplicateProgram": 61,
+    "kernelFailures": 0,
+    "trainCertificates": 16000,
+    "devCertificates": 108,
+    "oodCertificates": 440,
+    "partialStatesVerified": 320799,
+    "exactDuplicateTrainPrograms": 0,
+    "alphaDuplicateTrainPrograms": 0
+  },
+  "evalAudit": {
+    "alphaDuplicatePrograms": {
+      "dev": 1,
+      "ood": 1
+    },
+    "crossPanelPrograms": 0,
+    "crossPanelEndpoints": 0
+  },
+  "recipeRows": 16000,
+  "evalRecipeRows": 548,
+  "fingerprintFNV1a32": "a88a441a",
+  "notes": [
+    "Split only existing provisional A2 groups BEFORE augmentation. No final independence, skeleton, general-instance or B005/B006 overlap audit; A7 may reassign or quarantine groups. All auxiliary views inherit parent lineage but are not scaled here.",
+    "All scales are nested prefixes of one deterministic balanced difficulty sequence; same fixed public evaluation panels. Uniform substitutions preserve proof DAG and create expression variants, not new independent skeletons; exact and alpha-normalized whole program duplicate checks for train, plus reserved endpoint/program rejection. No claim of independent theorem count.",
+    "Token counts use A5 JSON lexical-unit proxy; not model tokens. Actual replay of certificate and proper partial template states, not neural training. 64K optional CLI size; only report executed scales."
+  ],
+  "additionalAudit": {
+    "independent1KInvocationMatches16KPrefix": true,
+    "independent1KInvocationMatchesEvaluation": true,
+    "uniqueRecipeIds": 16548,
+    "scalesNotExecuted": [
+      64000
+    ]
+  }
+}
