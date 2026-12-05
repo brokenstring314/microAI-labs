@@ -1,0 +1,2124 @@
+{
+  "audit_commit": "e820a50ad1f18d6397232117d4036644dadba330",
+  "audit_blob": "e9a729d76b504e65be8b59be10bea3175027d6a8",
+  "pilot_blob": "81dcf17875eb3b13f3b360b91ccfa921f14abe90",
+  "summary": {
+    "status": "public_development_only",
+    "trainingRows": 16000,
+    "trainReplayFingerprint": "414827c6",
+    "intermediateJudgements": 445637,
+    "axiomBindings": 565615,
+    "uniqueEndpointKeys": 11303,
+    "endpointComparisons": 2351024,
+    "distinctIntermediatePatternsWithinSize": 53665,
+    "intermediateComparisons": 4559756,
+    "pilotRows": 208,
+    "quarantined": 0,
+    "retained": 208,
+    "hitCounts": {
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    "retainedFamilies": {
+      "target_chain": 24,
+      "target_diamond": 24,
+      "target_merge": 24,
+      "target_layered": 24,
+      "target_alternate": 24,
+      "target_signed": 24,
+      "lemma_composition": 64
+    },
+    "notes": [
+      "Actual A7-R 16K primary training stream checked. Full endpoint bidirectional instance matching and forward instance from any proved nonfinal judgement to candidate goal, exact alpha judgement/binding-root exposure and full unfolded unlabeled shape. Intermediate hit counts count distinct patterns for forward instance, not rows. No semantic equivalence/arbitrary subterm exclusion. Historical archive audit still pending."
+    ]
+  },
+  "hits": [
+    {
+      "id": "a8-classical-0001",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0002",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0003",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0004",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0005",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0006",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0007",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0008",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0009",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0010",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0011",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0012",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0013",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0014",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0015",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0016",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0017",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0018",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0019",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0020",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0021",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0022",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0023",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0024",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0025",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0026",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0027",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0028",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0029",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0030",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0031",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0032",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0033",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0034",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0035",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0036",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0037",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0038",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0039",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0040",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0041",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0042",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0043",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0044",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0045",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0046",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0047",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0048",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0049",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0050",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0051",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0052",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0053",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0054",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0055",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0056",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0057",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0058",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0059",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0060",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0061",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0062",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0063",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0064",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0065",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0066",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0067",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0068",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0069",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0070",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0071",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0072",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0073",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0074",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0075",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0076",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0077",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0078",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0079",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0080",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0081",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0082",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0083",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0084",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0085",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0086",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0087",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0088",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0089",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0090",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0091",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0092",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0093",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0094",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0095",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0096",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0097",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0098",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0099",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0100",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0101",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0102",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0103",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0104",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0105",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0106",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0107",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0108",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0109",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0110",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0111",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0112",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0113",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0114",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0115",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0116",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0117",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0118",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0119",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0120",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0121",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0122",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0123",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0124",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0125",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0126",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0127",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0128",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0129",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0130",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0131",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0132",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0133",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0134",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0135",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0136",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0137",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0138",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0139",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0140",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0141",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0142",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0143",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0144",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0145",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0146",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0147",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0148",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0149",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0150",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0151",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0152",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0153",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0154",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0155",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0156",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0157",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0158",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0159",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0160",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0161",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0162",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0163",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0164",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0165",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0166",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0167",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0168",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0169",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0170",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0171",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0172",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0173",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0174",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0175",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0176",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0177",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0178",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0179",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0180",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0181",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0182",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0183",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0184",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0185",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0186",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0187",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0188",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0189",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0190",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0191",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0192",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0193",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0194",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0195",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0196",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0197",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0198",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0199",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0200",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0201",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0202",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0203",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0204",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0205",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0206",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0207",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    },
+    {
+      "id": "a8-classical-0208",
+      "trainEndpointAlpha": 0,
+      "trainEndpointInstance": 0,
+      "trainJudgementAlpha": 0,
+      "trainBindingAlpha": 0,
+      "trainProvenIntermediateToGoalInstance": 0,
+      "fullShape": 0
+    }
+  ],
+  "quarantine": [],
+  "retainedIds": [
+    "a8-classical-0001",
+    "a8-classical-0002",
+    "a8-classical-0003",
+    "a8-classical-0004",
+    "a8-classical-0005",
+    "a8-classical-0006",
+    "a8-classical-0007",
+    "a8-classical-0008",
+    "a8-classical-0009",
+    "a8-classical-0010",
+    "a8-classical-0011",
+    "a8-classical-0012",
+    "a8-classical-0013",
+    "a8-classical-0014",
+    "a8-classical-0015",
+    "a8-classical-0016",
+    "a8-classical-0017",
+    "a8-classical-0018",
+    "a8-classical-0019",
+    "a8-classical-0020",
+    "a8-classical-0021",
+    "a8-classical-0022",
+    "a8-classical-0023",
+    "a8-classical-0024",
+    "a8-classical-0025",
+    "a8-classical-0026",
+    "a8-classical-0027",
+    "a8-classical-0028",
+    "a8-classical-0029",
+    "a8-classical-0030",
+    "a8-classical-0031",
+    "a8-classical-0032",
+    "a8-classical-0033",
+    "a8-classical-0034",
+    "a8-classical-0035",
+    "a8-classical-0036",
+    "a8-classical-0037",
+    "a8-classical-0038",
+    "a8-classical-0039",
+    "a8-classical-0040",
+    "a8-classical-0041",
+    "a8-classical-0042",
+    "a8-classical-0043",
+    "a8-classical-0044",
+    "a8-classical-0045",
+    "a8-classical-0046",
+    "a8-classical-0047",
+    "a8-classical-0048",
+    "a8-classical-0049",
+    "a8-classical-0050",
+    "a8-classical-0051",
+    "a8-classical-0052",
+    "a8-classical-0053",
+    "a8-classical-0054",
+    "a8-classical-0055",
+    "a8-classical-0056",
+    "a8-classical-0057",
+    "a8-classical-0058",
+    "a8-classical-0059",
+    "a8-classical-0060",
+    "a8-classical-0061",
+    "a8-classical-0062",
+    "a8-classical-0063",
+    "a8-classical-0064",
+    "a8-classical-0065",
+    "a8-classical-0066",
+    "a8-classical-0067",
+    "a8-classical-0068",
+    "a8-classical-0069",
+    "a8-classical-0070",
+    "a8-classical-0071",
+    "a8-classical-0072",
+    "a8-classical-0073",
+    "a8-classical-0074",
+    "a8-classical-0075",
+    "a8-classical-0076",
+    "a8-classical-0077",
+    "a8-classical-0078",
+    "a8-classical-0079",
+    "a8-classical-0080",
+    "a8-classical-0081",
+    "a8-classical-0082",
+    "a8-classical-0083",
+    "a8-classical-0084",
+    "a8-classical-0085",
+    "a8-classical-0086",
+    "a8-classical-0087",
+    "a8-classical-0088",
+    "a8-classical-0089",
+    "a8-classical-0090",
+    "a8-classical-0091",
+    "a8-classical-0092",
+    "a8-classical-0093",
+    "a8-classical-0094",
+    "a8-classical-0095",
+    "a8-classical-0096",
+    "a8-classical-0097",
+    "a8-classical-0098",
+    "a8-classical-0099",
+    "a8-classical-0100",
+    "a8-classical-0101",
+    "a8-classical-0102",
+    "a8-classical-0103",
+    "a8-classical-0104",
+    "a8-classical-0105",
+    "a8-classical-0106",
+    "a8-classical-0107",
+    "a8-classical-0108",
+    "a8-classical-0109",
+    "a8-classical-0110",
+    "a8-classical-0111",
+    "a8-classical-0112",
+    "a8-classical-0113",
+    "a8-classical-0114",
+    "a8-classical-0115",
+    "a8-classical-0116",
+    "a8-classical-0117",
+    "a8-classical-0118",
+    "a8-classical-0119",
+    "a8-classical-0120",
+    "a8-classical-0121",
+    "a8-classical-0122",
+    "a8-classical-0123",
+    "a8-classical-0124",
+    "a8-classical-0125",
+    "a8-classical-0126",
+    "a8-classical-0127",
+    "a8-classical-0128",
+    "a8-classical-0129",
+    "a8-classical-0130",
+    "a8-classical-0131",
+    "a8-classical-0132",
+    "a8-classical-0133",
+    "a8-classical-0134",
+    "a8-classical-0135",
+    "a8-classical-0136",
+    "a8-classical-0137",
+    "a8-classical-0138",
+    "a8-classical-0139",
+    "a8-classical-0140",
+    "a8-classical-0141",
+    "a8-classical-0142",
+    "a8-classical-0143",
+    "a8-classical-0144",
+    "a8-classical-0145",
+    "a8-classical-0146",
+    "a8-classical-0147",
+    "a8-classical-0148",
+    "a8-classical-0149",
+    "a8-classical-0150",
+    "a8-classical-0151",
+    "a8-classical-0152",
+    "a8-classical-0153",
+    "a8-classical-0154",
+    "a8-classical-0155",
+    "a8-classical-0156",
+    "a8-classical-0157",
+    "a8-classical-0158",
+    "a8-classical-0159",
+    "a8-classical-0160",
+    "a8-classical-0161",
+    "a8-classical-0162",
+    "a8-classical-0163",
+    "a8-classical-0164",
+    "a8-classical-0165",
+    "a8-classical-0166",
+    "a8-classical-0167",
+    "a8-classical-0168",
+    "a8-classical-0169",
+    "a8-classical-0170",
+    "a8-classical-0171",
+    "a8-classical-0172",
+    "a8-classical-0173",
+    "a8-classical-0174",
+    "a8-classical-0175",
+    "a8-classical-0176",
+    "a8-classical-0177",
+    "a8-classical-0178",
+    "a8-classical-0179",
+    "a8-classical-0180",
+    "a8-classical-0181",
+    "a8-classical-0182",
+    "a8-classical-0183",
+    "a8-classical-0184",
+    "a8-classical-0185",
+    "a8-classical-0186",
+    "a8-classical-0187",
+    "a8-classical-0188",
+    "a8-classical-0189",
+    "a8-classical-0190",
+    "a8-classical-0191",
+    "a8-classical-0192",
+    "a8-classical-0193",
+    "a8-classical-0194",
+    "a8-classical-0195",
+    "a8-classical-0196",
+    "a8-classical-0197",
+    "a8-classical-0198",
+    "a8-classical-0199",
+    "a8-classical-0200",
+    "a8-classical-0201",
+    "a8-classical-0202",
+    "a8-classical-0203",
+    "a8-classical-0204",
+    "a8-classical-0205",
+    "a8-classical-0206",
+    "a8-classical-0207",
+    "a8-classical-0208"
+  ]
+}
