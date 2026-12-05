@@ -1,0 +1,46 @@
+{
+  "status": "executed_local_archive_endpoint_audit",
+  "manifests": [
+    {
+      "name": "e019_process_corpus_stage_a.zip",
+      "sha256": "913eafffc0af0c24d350fdc1ac331b656526790aefa3aa0085d40919661f620d",
+      "checks": 34
+    },
+    {
+      "name": "e019_pm_import_pilot.zip",
+      "sha256": "dbefe1dfca58a6403de0967869c764baa14cbb547e2dfb0a19f4163f70bb18aa",
+      "checks": 11
+    }
+  ],
+  "metadata_rows": 21170,
+  "proof_certificates": 2714,
+  "distinct_alpha_metadata": 18521,
+  "distinct_alpha_proof_endpoints": 2709,
+  "distinct_alpha_intermediate": 17837,
+  "distinct_alpha_binding_roots": 10312,
+  "distinct_unlabeled_shapes": 58,
+  "goal_transfer_fnv32": "c479793b",
+  "hits": {
+    "metadata_alpha": [],
+    "proof_endpoint_alpha": [],
+    "proof_endpoint_either_instance": [
+      "a8-nd-0013",
+      "a8-nd-0035",
+      "a8-nd-0194",
+      "a8-nd-0242",
+      "a8-nd-0245",
+      "a8-nd-0247",
+      "a8-nd-0251",
+      "a8-nd-0253"
+    ],
+    "proven_intermediate_alpha": [],
+    "proven_intermediate_to_goal_instance": [],
+    "binding_root_alpha": []
+  },
+  "reverse_intermediate_scan": "deferred_after_timeout",
+  "full_program_cross_check": "pending",
+  "retained": 248,
+  "notes": [
+    "256 goal strings transferred in compact prefix notation and FNV-1a verified. Actual ZIP CRC and SHA256SUMS checks executed in Python. First exhaustive scan exceeded time limit; second scan indexed by size and bot presence and completed required endpoint directions and forward proven intermediate matching. No reverse intermediate result claimed."
+  ]
+}
