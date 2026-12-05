@@ -1,0 +1,50 @@
+{
+  "source_panel_blob": "b5446bf5e775a5f1b513d7bc7629848d610d8808",
+  "execution": "Python container read and verified archive bytes and compact endpoint transfer; no native repo checkout (DNS unavailable)",
+  "manifests": [
+    {
+      "filename": "e019_process_corpus_stage_a.zip",
+      "sha256": "913eafffc0af0c24d350fdc1ac331b656526790aefa3aa0085d40919661f620d",
+      "manifest_checks": 34
+    },
+    {
+      "filename": "e019_pm_import_pilot.zip",
+      "sha256": "dbefe1dfca58a6403de0967869c764baa14cbb547e2dfb0a19f4163f70bb18aa",
+      "manifest_checks": 11
+    }
+  ],
+  "transfer_fnv32": "086e1307",
+  "metadataRows": 21170,
+  "proofCertificates": 2714,
+  "distinctAlphaMetadataEndpoints": 18521,
+  "distinctAlphaProofEndpoints": 2709,
+  "distinctAlphaProofIntermediates": 17837,
+  "distinctAlphaAXBindings": 10312,
+  "distinctUnlabeledTrees": 58,
+  "maxHistoricalTreeLength": 39,
+  "hits": {
+    "alphaMetadataEndpoint": [],
+    "alphaProofEndpoint": [],
+    "oldProofEndpointToFresh": [],
+    "freshToOldProofEndpoint": [
+      "a7r-long-004"
+    ],
+    "alphaProofIntermediate": [],
+    "oldProofIntermediateToFresh": [],
+    "freshToOldProofIntermediate": [
+      "a7r-long-002",
+      "a7r-long-004",
+      "a7r-long-005",
+      "a7r-long-010",
+      "a7r-long-011",
+      "a7r-structural-013",
+      "a7r-long_deep-002",
+      "a7r-structural-019"
+    ],
+    "alphaAXBinding": []
+  },
+  "quarantine": [
+    "a7r-long-004"
+  ],
+  "note": "No semantic equivalence claim. Exact endpoint/binding and either endpoint instance direction, old proven intermediate -> fresh quarantine; reverse intermediate direction reported separately. Prior PM subset included."
+}
