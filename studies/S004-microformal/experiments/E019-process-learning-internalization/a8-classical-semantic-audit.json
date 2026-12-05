@@ -1,0 +1,3725 @@
+{
+  "summary": {
+    "status": "public_development_only",
+    "pilot_blob": "81dcf17875eb3b13f3b360b91ccfa921f14abe90",
+    "rows": 208,
+    "classicalValuations": 9368,
+    "kripkeValuations": 217179,
+    "refutedIntuitionistic": 194,
+    "byFamily": {
+      "target_chain": {
+        "rows": 24,
+        "refutedIntuitionistic": 24,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 0
+      },
+      "target_diamond": {
+        "rows": 24,
+        "refutedIntuitionistic": 24,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 0
+      },
+      "target_merge": {
+        "rows": 24,
+        "refutedIntuitionistic": 24,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 0
+      },
+      "target_layered": {
+        "rows": 24,
+        "refutedIntuitionistic": 24,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 0
+      },
+      "target_alternate": {
+        "rows": 24,
+        "refutedIntuitionistic": 24,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 0
+      },
+      "target_signed": {
+        "rows": 24,
+        "refutedIntuitionistic": 14,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 10
+      },
+      "lemma_composition": {
+        "rows": 64,
+        "refutedIntuitionistic": 60,
+        "inconclusive": 0,
+        "fullyEnumeratedNoWitness": 4
+      }
+    },
+    "frames": [
+      {
+        "name": "chain2",
+        "worlds": 2,
+        "above": [
+          3,
+          2
+        ],
+        "allowed": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "fork3",
+        "worlds": 3,
+        "above": [
+          7,
+          2,
+          4
+        ],
+        "allowed": [
+          0,
+          2,
+          4,
+          6,
+          7
+        ]
+      }
+    ],
+    "notes": [
+      "Finite rooted Kripke semantics for implication/bottom. A root countermodel proves non-intuitionistic validity. No countermodel on these frames does NOT prove intuitionistic validity; enumeration capped per row/frame. All classical truth assignments checked."
+    ]
+  },
+  "reports": [
+    {
+      "id": "a8-classical-0001",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0002",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0003",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0004",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0005",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0006",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 0,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 33
+    },
+    {
+      "id": "a8-classical-0007",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0008",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0009",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0010",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0011",
+      "family": "target_alternate",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0012",
+      "family": "target_signed",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 0,
+          "p4": 3,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1149
+    },
+    {
+      "id": "a8-classical-0013",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0014",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0015",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0016",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0017",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0018",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 0,
+          "p2": 3,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 48
+    },
+    {
+      "id": "a8-classical-0019",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0020",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0021",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0022",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0023",
+      "family": "target_alternate",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0024",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 0,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 33
+    },
+    {
+      "id": "a8-classical-0025",
+      "family": "target_chain",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0026",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 51
+    },
+    {
+      "id": "a8-classical-0027",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0028",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0029",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0030",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": null,
+      "complete": true,
+      "checked": 706
+    },
+    {
+      "id": "a8-classical-0031",
+      "family": "target_chain",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0032",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0033",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0034",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0035",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0036",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": null,
+      "complete": true,
+      "checked": 16354
+    },
+    {
+      "id": "a8-classical-0037",
+      "family": "target_chain",
+      "atoms": 3,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 15
+    },
+    {
+      "id": "a8-classical-0038",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0039",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0040",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0041",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0042",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": null,
+      "complete": true,
+      "checked": 706
+    },
+    {
+      "id": "a8-classical-0043",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0044",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0045",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0046",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0047",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0048",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 0,
+          "p1": 0,
+          "p2": 0,
+          "p3": 0,
+          "p4": 0,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 244
+    },
+    {
+      "id": "a8-classical-0049",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0050",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0051",
+      "family": "target_merge",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 369
+    },
+    {
+      "id": "a8-classical-0052",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0053",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0054",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 0,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 40
+    },
+    {
+      "id": "a8-classical-0055",
+      "family": "target_chain",
+      "atoms": 3,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 15
+    },
+    {
+      "id": "a8-classical-0056",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0057",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0058",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0059",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0060",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": null,
+      "complete": true,
+      "checked": 706
+    },
+    {
+      "id": "a8-classical-0061",
+      "family": "target_chain",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0062",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0063",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0064",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0065",
+      "family": "target_alternate",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0066",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": null,
+      "complete": true,
+      "checked": 16354
+    },
+    {
+      "id": "a8-classical-0067",
+      "family": "target_chain",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0068",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 51
+    },
+    {
+      "id": "a8-classical-0069",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0070",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0071",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0072",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": null,
+      "complete": true,
+      "checked": 16354
+    },
+    {
+      "id": "a8-classical-0073",
+      "family": "target_chain",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0074",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0075",
+      "family": "target_merge",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 369
+    },
+    {
+      "id": "a8-classical-0076",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0077",
+      "family": "target_alternate",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0078",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0079",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0080",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0081",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0082",
+      "family": "target_layered",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0083",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0084",
+      "family": "target_signed",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 0,
+          "p2": 0,
+          "p3": 3,
+          "p4": 3,
+          "p5": 0,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 948
+    },
+    {
+      "id": "a8-classical-0085",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0086",
+      "family": "target_diamond",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0087",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0088",
+      "family": "target_layered",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0089",
+      "family": "target_alternate",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0090",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 0,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 33
+    },
+    {
+      "id": "a8-classical-0091",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0092",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0093",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0094",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0095",
+      "family": "target_signed",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 0,
+          "p4": 0,
+          "p5": 3,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1230
+    },
+    {
+      "id": "a8-classical-0096",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0097",
+      "family": "target_merge",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 369
+    },
+    {
+      "id": "a8-classical-0098",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0099",
+      "family": "target_signed",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 0,
+          "p1": 2,
+          "p2": 2,
+          "p3": 0,
+          "p4": 0,
+          "p5": 3,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1228
+    },
+    {
+      "id": "a8-classical-0100",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0101",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 51
+    },
+    {
+      "id": "a8-classical-0102",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0103",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0104",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0105",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0106",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0107",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0108",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0109",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0110",
+      "family": "target_signed",
+      "atoms": 5,
+      "witness": null,
+      "complete": true,
+      "checked": 3368
+    },
+    {
+      "id": "a8-classical-0111",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0112",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0113",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0114",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0115",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0116",
+      "family": "target_signed",
+      "atoms": 7,
+      "witness": null,
+      "complete": true,
+      "checked": 80312
+    },
+    {
+      "id": "a8-classical-0117",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0118",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0119",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0120",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0121",
+      "family": "target_signed",
+      "atoms": 5,
+      "witness": null,
+      "complete": true,
+      "checked": 3368
+    },
+    {
+      "id": "a8-classical-0122",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0123",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0124",
+      "family": "target_merge",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0125",
+      "family": "target_layered",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0126",
+      "family": "target_signed",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 0,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 40
+    },
+    {
+      "id": "a8-classical-0127",
+      "family": "target_diamond",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0128",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0129",
+      "family": "target_layered",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0130",
+      "family": "target_alternate",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0131",
+      "family": "target_signed",
+      "atoms": 6,
+      "witness": null,
+      "complete": true,
+      "checked": 16354
+    },
+    {
+      "id": "a8-classical-0132",
+      "family": "target_diamond",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 3,
+          "p3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 51
+    },
+    {
+      "id": "a8-classical-0133",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0134",
+      "family": "target_layered",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0135",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0136",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0137",
+      "family": "target_merge",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 3,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0138",
+      "family": "target_layered",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2,
+          "p6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1095
+    },
+    {
+      "id": "a8-classical-0139",
+      "family": "target_alternate",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0140",
+      "family": "target_signed",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0141",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0142",
+      "family": "target_chain",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2,
+          "p5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 366
+    },
+    {
+      "id": "a8-classical-0143",
+      "family": "target_chain",
+      "atoms": 3,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 15
+    },
+    {
+      "id": "a8-classical-0144",
+      "family": "target_chain",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "p0": 3,
+          "p1": 2,
+          "p2": 2,
+          "p3": 2,
+          "p4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0145",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 135
+    },
+    {
+      "id": "a8-classical-0146",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": null,
+      "complete": true,
+      "checked": 706
+    },
+    {
+      "id": "a8-classical-0147",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 0,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 105
+    },
+    {
+      "id": "a8-classical-0148",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 393
+    },
+    {
+      "id": "a8-classical-0149",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0150",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0151",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 159
+    },
+    {
+      "id": "a8-classical-0152",
+      "family": "lemma_composition",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2,
+          "a6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1104
+    },
+    {
+      "id": "a8-classical-0153",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 230
+    },
+    {
+      "id": "a8-classical-0154",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 125
+    },
+    {
+      "id": "a8-classical-0155",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 369
+    },
+    {
+      "id": "a8-classical-0156",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 0,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 105
+    },
+    {
+      "id": "a8-classical-0157",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 159
+    },
+    {
+      "id": "a8-classical-0158",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 447
+    },
+    {
+      "id": "a8-classical-0159",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 374
+    },
+    {
+      "id": "a8-classical-0160",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 150
+    },
+    {
+      "id": "a8-classical-0161",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0162",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0163",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 69
+    },
+    {
+      "id": "a8-classical-0164",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 3,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 402
+    },
+    {
+      "id": "a8-classical-0165",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0166",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0167",
+      "family": "lemma_composition",
+      "atoms": 3,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 2,
+          "a2": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 23
+    },
+    {
+      "id": "a8-classical-0168",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 204
+    },
+    {
+      "id": "a8-classical-0169",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 51
+    },
+    {
+      "id": "a8-classical-0170",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 207
+    },
+    {
+      "id": "a8-classical-0171",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 150
+    },
+    {
+      "id": "a8-classical-0172",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 393
+    },
+    {
+      "id": "a8-classical-0173",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0174",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 0,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 144
+    },
+    {
+      "id": "a8-classical-0175",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 153
+    },
+    {
+      "id": "a8-classical-0176",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0177",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": null,
+      "complete": true,
+      "checked": 3368
+    },
+    {
+      "id": "a8-classical-0178",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 3,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 53
+    },
+    {
+      "id": "a8-classical-0179",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0180",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 207
+    },
+    {
+      "id": "a8-classical-0181",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 378
+    },
+    {
+      "id": "a8-classical-0182",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 374
+    },
+    {
+      "id": "a8-classical-0183",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0184",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2,
+          "a5": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 612
+    },
+    {
+      "id": "a8-classical-0185",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 42
+    },
+    {
+      "id": "a8-classical-0186",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 3,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 53
+    },
+    {
+      "id": "a8-classical-0187",
+      "family": "lemma_composition",
+      "atoms": 3,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 15
+    },
+    {
+      "id": "a8-classical-0188",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 2,
+          "a3": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 71
+    },
+    {
+      "id": "a8-classical-0189",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 3,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 53
+    },
+    {
+      "id": "a8-classical-0190",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 0,
+          "a2": 2,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 38
+    },
+    {
+      "id": "a8-classical-0191",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 126
+    },
+    {
+      "id": "a8-classical-0192",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": null,
+      "complete": true,
+      "checked": 3368
+    },
+    {
+      "id": "a8-classical-0193",
+      "family": "lemma_composition",
+      "atoms": 7,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2,
+          "a6": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 1104
+    },
+    {
+      "id": "a8-classical-0194",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 150
+    },
+    {
+      "id": "a8-classical-0195",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 447
+    },
+    {
+      "id": "a8-classical-0196",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 0,
+          "a3": 2,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 195
+    },
+    {
+      "id": "a8-classical-0197",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": null,
+      "complete": true,
+      "checked": 3368
+    },
+    {
+      "id": "a8-classical-0198",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 45
+    },
+    {
+      "id": "a8-classical-0199",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 132
+    },
+    {
+      "id": "a8-classical-0200",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 131
+    },
+    {
+      "id": "a8-classical-0201",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 69
+    },
+    {
+      "id": "a8-classical-0202",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 150
+    },
+    {
+      "id": "a8-classical-0203",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 123
+    },
+    {
+      "id": "a8-classical-0204",
+      "family": "lemma_composition",
+      "atoms": 5,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 204
+    },
+    {
+      "id": "a8-classical-0205",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 3,
+          "a3": 2,
+          "a4": 2,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 375
+    },
+    {
+      "id": "a8-classical-0206",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 2,
+          "a1": 3,
+          "a2": 2,
+          "a3": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 44
+    },
+    {
+      "id": "a8-classical-0207",
+      "family": "lemma_composition",
+      "atoms": 6,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 2,
+          "a4": 3,
+          "a5": 2
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 447
+    },
+    {
+      "id": "a8-classical-0208",
+      "family": "lemma_composition",
+      "atoms": 4,
+      "witness": {
+        "frame": "chain2",
+        "valuationMasks": {
+          "a0": 3,
+          "a1": 2,
+          "a2": 2,
+          "a3": 3
+        },
+        "goalMask": 2
+      },
+      "complete": true,
+      "checked": 69
+    }
+  ]
+}
