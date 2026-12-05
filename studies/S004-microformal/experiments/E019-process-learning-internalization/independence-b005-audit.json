@@ -1,0 +1,80 @@
+{
+  "phase": "benchmark5",
+  "source": {
+    "rows": 16548,
+    "fingerprint": "a88a441a"
+  },
+  "historicalBenchmarks": {
+    "B005": {
+      "train": {
+        "benchmarkRows": 13,
+        "distinctAlphaTargets": 13,
+        "distinctWitnessPrograms": 10,
+        "distinctContextFormulas": 251,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 10,
+        "endpointInstanceAnyRows": 16000,
+        "endpointInstanceForwardRows": 13,
+        "endpointInstanceReverseRows": 16000,
+        "endpointOccursInContextRows": 11,
+        "alphaWitnessProgramRows": 2,
+        "witnessProgramNonAlphaInstanceRows": 83,
+        "witnessLabeledTreeRows": 130,
+        "witnessUnlabeledTreeRows": 146,
+        "sharedProperLabeledSubtrees": 12,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 10,
+          "source_proof_endpoint": 10,
+          "countermodel": 0
+        }
+      },
+      "dev": {
+        "benchmarkRows": 13,
+        "distinctAlphaTargets": 13,
+        "distinctWitnessPrograms": 10,
+        "distinctContextFormulas": 251,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 0,
+        "endpointInstanceAnyRows": 108,
+        "endpointInstanceForwardRows": 0,
+        "endpointInstanceReverseRows": 108,
+        "endpointOccursInContextRows": 0,
+        "alphaWitnessProgramRows": 0,
+        "witnessProgramNonAlphaInstanceRows": 0,
+        "witnessLabeledTreeRows": 0,
+        "witnessUnlabeledTreeRows": 0,
+        "sharedProperLabeledSubtrees": 7,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 0,
+          "source_proof_endpoint": 0,
+          "countermodel": 0
+        }
+      },
+      "ood": {
+        "benchmarkRows": 13,
+        "distinctAlphaTargets": 13,
+        "distinctWitnessPrograms": 10,
+        "distinctContextFormulas": 251,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 0,
+        "endpointInstanceAnyRows": 440,
+        "endpointInstanceForwardRows": 0,
+        "endpointInstanceReverseRows": 440,
+        "endpointOccursInContextRows": 0,
+        "alphaWitnessProgramRows": 0,
+        "witnessProgramNonAlphaInstanceRows": 0,
+        "witnessLabeledTreeRows": 0,
+        "witnessUnlabeledTreeRows": 0,
+        "sharedProperLabeledSubtrees": 12,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 0,
+          "source_proof_endpoint": 0,
+          "countermodel": 0
+        }
+      }
+    }
+  },
+  "generator_commit": "24122d2673a909e1fb5faa468988aa4804c4d445",
+  "generator_blob": "a69acd630067c61263fcf447ef3542f75aea2310",
+  "benchmark_blob": "8fad89a534b683bf710a7777f60c80521fb0eda5"
+}
