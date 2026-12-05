@@ -45,3 +45,7 @@ See [A6 scale and difficulty panels](SCALE_DIFFICULTY_A6.md), [generator](build-
 ## A7 implementation status — freeze blocked
 
 See [A7 independence audit](INDEPENDENCE_AUDIT_A7.md) and [machine-readable reservation/gate](strict-candidate-reservation-v1.json). Actual A6 16K cross-panel audit fails strict structural/instance independence; transitive grouping produces 287 components, largest 942/1,590. B005/B006 remain calibration only. A strict 1K pilot verified 1,201 certificates; historical archive audit quarantined 12 components (38 evaluation rows), retaining 1,000 train + 64 dev + 99 test candidates. This is a selection manifest, not frozen data. Zero independent long/deep tail; sealed panel, strict scale rebuild, auxiliary remap, remaining legacy audit and native export are pending. **No training authorized.** Do not create a final D object or proceed to model training on this candidate.
+
+## A7-R update
+
+A7-R public candidate repair executed: 16,000 train / 63 dev / 99 internal test / 90 fresh public diagnostic rows. Nested 1K/4K/16K generation and independent replay verified; original A6 remains blocked. See [repair report](A7R_REPAIR_REPORT.md), [final reservation](a7r-final-reservation.json), [scale audit](a7r-scale-summary.json), and [native export entrypoint](export-a7r.mjs). Native filesystem export has not run. Fresh diagnostics are correlated and public; sealed independent confirmation and formal dataset freeze remain blocked. A3/A4 audited separately; no training started.
