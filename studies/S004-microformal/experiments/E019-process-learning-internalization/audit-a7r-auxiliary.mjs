@@ -17,10 +17,13 @@ function auditA7RAuxiliary(bank,alts,errors,cf,reservation,scoredGoals){
   a4.push({panel:panel.panel,partition:role,source:panel.source??null,members:panel.members,reason})
  }
  // Full observation equality checked on hash hits, with a single variable-renaming map per observation.
- function scan(items,get,quarantine){const map=new Map(),cross=new Set(),conflicts=0,dups=0,collisions=0,activeRows=0;for(const x of items){if(x.role.partition==="quarantine")continue;const {o,label}=get(x),s=J(normObject(o)),k=hash(s),ys=map.get(k)??[];activeRows++;let found=false;
-   for(const y of ys){const b=get(y),t=J(normObject(b.o));if(t!==s){collisions++;continue}found=true;dups++;if(J(label)!==J(b.label))conflicts++;if(x.role.partition!==y.role.partition){cross.add(x.role);cross.add(y.role)}}
-   if(!found||ys.every(y=>y.role.partition!==x.role.partition))ys.push(x);map.set(k,ys)
-  }if(quarantine)for(const x of cross){x.partition="quarantine";x.reason="cross_role_alpha_observation"}
+ function scan(items,get,quarantine){const map=new Map(),cross=new Set();let conflicts=0,dups=0,collisions=0,activeRows=0;
+  for(const x of items){if(x.role.partition==="quarantine")continue;const {o,label}=get(x),s=J(normObject(o)),k=hash(s),ys=map.get(k)??[];activeRows++;let found=null;
+   for(const bucket of ys){if(J(normObject(get(bucket.rep).o))!==s){collisions++;continue}found=bucket;break}
+   if(found){dups++;if(J(label)!==J(found.label))conflicts++;found.roles.add(x.role)}else{ys.push({rep:x,label,roles:new Set([x.role])});map.set(k,ys)}
+  }
+  for(const ys of map.values())for(const b of ys)if(new Set([...b.roles].map(r=>r.partition)).size>1)for(const role of b.roles)cross.add(role);
+  if(quarantine)for(const x of cross){x.partition="quarantine";x.reason="cross_role_alpha_observation"}
   return {activeRows,duplicates:dups,primaryLabelConflicts:conflicts,crossRoleGroups:cross.size,hashCollisions:collisions}
  }
  const a3items=errors.pairs.flatMap((p,i)=>[true,false].map(valid=>({p,valid,role:a3[i]}))),a3get=x=>{const m=errors.materialize(x.p);return {o:{goal:m.goal,steps:x.valid?m.positive:m.negative},label:{valid:x.valid}}};
