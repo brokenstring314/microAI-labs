@@ -1,0 +1,112 @@
+{
+  "phase": "benchmark6",
+  "source": {
+    "rows": 16548,
+    "fingerprint": "a88a441a"
+  },
+  "historicalBenchmarks": {
+    "B006": {
+      "train": {
+        "positiveWitnessEndpointAlphaRows": 9,
+        "positiveWitnessEndpointInstanceRows": 312,
+        "positiveWitnessEndpointNonAlphaInstanceRows": 312,
+        "positiveWitnessEndpointInstanceForwardRows": 211,
+        "positiveWitnessEndpointInstanceReverseRows": 129,
+        "benchmarkRows": 654,
+        "distinctAlphaTargets": 464,
+        "distinctWitnessPrograms": 160,
+        "distinctContextFormulas": 3344,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 9,
+        "endpointInstanceAnyRows": 16000,
+        "endpointInstanceForwardRows": 449,
+        "endpointInstanceReverseRows": 16000,
+        "endpointOccursInContextRows": 12,
+        "alphaWitnessProgramRows": 1,
+        "witnessProgramNonAlphaInstanceRows": 72,
+        "witnessLabeledTreeRows": 226,
+        "witnessUnlabeledTreeRows": 354,
+        "sharedProperLabeledSubtrees": 15,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 9,
+          "source_proof_endpoint": 9,
+          "countermodel": 0,
+          "complete_step": 0,
+          "verify_certificate": 0,
+          "schema_match": 1,
+          "goal_switch": 1,
+          "forward_inference": 0
+        }
+      },
+      "dev": {
+        "positiveWitnessEndpointAlphaRows": 0,
+        "positiveWitnessEndpointInstanceRows": 7,
+        "positiveWitnessEndpointNonAlphaInstanceRows": 7,
+        "positiveWitnessEndpointInstanceForwardRows": 7,
+        "positiveWitnessEndpointInstanceReverseRows": 0,
+        "benchmarkRows": 654,
+        "distinctAlphaTargets": 464,
+        "distinctWitnessPrograms": 160,
+        "distinctContextFormulas": 3344,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 0,
+        "endpointInstanceAnyRows": 108,
+        "endpointInstanceForwardRows": 16,
+        "endpointInstanceReverseRows": 108,
+        "endpointOccursInContextRows": 0,
+        "alphaWitnessProgramRows": 0,
+        "witnessProgramNonAlphaInstanceRows": 0,
+        "witnessLabeledTreeRows": 0,
+        "witnessUnlabeledTreeRows": 1,
+        "sharedProperLabeledSubtrees": 7,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 0,
+          "source_proof_endpoint": 0,
+          "countermodel": 0,
+          "complete_step": 0,
+          "verify_certificate": 0,
+          "schema_match": 0,
+          "goal_switch": 0,
+          "forward_inference": 0
+        }
+      },
+      "ood": {
+        "positiveWitnessEndpointAlphaRows": 0,
+        "positiveWitnessEndpointInstanceRows": 23,
+        "positiveWitnessEndpointNonAlphaInstanceRows": 23,
+        "positiveWitnessEndpointInstanceForwardRows": 23,
+        "positiveWitnessEndpointInstanceReverseRows": 0,
+        "benchmarkRows": 654,
+        "distinctAlphaTargets": 464,
+        "distinctWitnessPrograms": 160,
+        "distinctContextFormulas": 3344,
+        "exactEndpointRows": 0,
+        "alphaEndpointRows": 0,
+        "endpointInstanceAnyRows": 440,
+        "endpointInstanceForwardRows": 28,
+        "endpointInstanceReverseRows": 440,
+        "endpointOccursInContextRows": 0,
+        "alphaWitnessProgramRows": 0,
+        "witnessProgramNonAlphaInstanceRows": 0,
+        "witnessLabeledTreeRows": 0,
+        "witnessUnlabeledTreeRows": 1,
+        "sharedProperLabeledSubtrees": 13,
+        "alphaEndpointRowsByTaskType": {
+          "derive": 0,
+          "source_proof_endpoint": 0,
+          "countermodel": 0,
+          "complete_step": 0,
+          "verify_certificate": 0,
+          "schema_match": 0,
+          "goal_switch": 0,
+          "forward_inference": 0
+        }
+      }
+    }
+  },
+  "generator_commit": "57d2c2268d03e698ca0d607c43b9753445e391b9",
+  "generator_blob": "7407f1cb44b4da6b725ad4381ab50c5ff75ae14e",
+  "benchmark_H_archive_blob": "aaadf3539ee72a5f4d7b8fd409572205c887881f",
+  "benchmark_regenerated_H_records": 654,
+  "benchmark_regenerated_all_tasks": 2120
+}
