@@ -49,3 +49,7 @@ See [A7 independence audit](INDEPENDENCE_AUDIT_A7.md) and [machine-readable rese
 ## A7-R update
 
 A7-R public candidate repair executed: 16,000 train / 63 dev / 99 internal test / 90 fresh public diagnostic rows. Nested 1K/4K/16K generation and independent replay verified; original A6 remains blocked. See [repair report](A7R_REPAIR_REPORT.md), [final reservation](a7r-final-reservation.json), [scale audit](a7r-scale-summary.json), and [native export entrypoint](export-a7r.mjs). Native filesystem export has not run. Fresh diagnostics are correlated and public; sealed independent confirmation and formal dataset freeze remain blocked. A3/A4 audited separately; no training started.
+
+## A8 initial evaluation pilot
+
+See [capability evaluation protocol](CAPABILITY_EVALUATION_A8.md). Natural-deduction compiler generated and verified 256 proof candidates; actual A7-R 16K stream and historical witness audits executed; eight legacy endpoint-linked rows quarantined, 248 public candidates retained. Deterministic replay and execution scorer controls passed. Severe subtree correlation (conservative components 244/3/1) and uneven difficulty remain; proposed 1200-row matched panel and private seal not complete. Legacy full-program audit, native export and T4/T5 remain pending. No training or formal freeze.
