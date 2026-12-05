@@ -53,3 +53,7 @@ A7-R public candidate repair executed: 16,000 train / 63 dev / 99 internal test 
 ## A8 initial evaluation pilot
 
 See [capability evaluation protocol](CAPABILITY_EVALUATION_A8.md). Natural-deduction compiler generated and verified 256 proof candidates; actual A7-R 16K stream and historical witness audits executed; eight legacy endpoint-linked rows quarantined, 248 public candidates retained. Deterministic replay and execution scorer controls passed. Severe subtree correlation (conservative components 244/3/1) and uneven difficulty remain; proposed 1200-row matched panel and private seal not complete. Legacy full-program audit, native export and T4/T5 remain pending. No training or formal freeze.
+
+## A8.4 classical and lemma-generation update
+
+See [A8.4 report](CLASSICAL_GENERATORS_A8_4.md). 144 goal-directed classical +64 closed-lemma composition candidates, all 208 kernel verified and classically valid; 194 have finite Kripke countermodels to intuitionistic validity. Actual A7-R 16K, benchmark witness and legacy archive checks pass under specified exclusions. Combined 546 public diagnostic rows have 13 large-subtree components, largest402; no claim of independent families or matched tests. Next A8.5 controlled difficulty/instance panels and family selection, not blind expansion. Native export and private seal pending; no training.
