@@ -2,6 +2,17 @@
 
 Read the repository's own instructions and S004 design before acting. This is the current cross-session checkpoint, superseding stale status wording in older reports, not a new training authorization.
 
+## D9 C diagnostic continuation — latest (2026-12-06)
+Owner approved ordered C-D1 through C-D6 diagnostic route; D1–D3 executed, D4–D6 deferred because same architecture learned all four fixed-content tasks with early AX1 weighting. Preserve original C100 baseline. New C100 fresh-weighted candidate, seed42, unchanged 98,055 params, 48 epochs/1536 steps, train 1024/1024, new content 64/64/58/64, new structure 0/64, long AX1 0/64. Original C100 remains 256/256/256/5 train. D1 original weights mixed and AX1-only +512 updates both AX1 5/256; AX-only forgetting. D2 fresh AX1-only achieves AX1 256/256 train and 64/64 new by 384 updates; no OOD. D3 AX1 loss weight4 from old checkpoint +512 fails, from fresh initialization succeeds. Frozen AX1 probe: original Y right/global .99756/.00244, fresh weighted .00046/.99951. Path-dependent mechanism selection under tested seed/budget; no architectural impossibility or independent confirmation. See [frozen diagnosis](B0_D9_C100_DIAGNOSTICS.md), [D1](B0_D9_C_D1_REPORT.md), [D2](B0_D9_C_D2_REPORT.md), [D3](B0_D9_C_D3_REPORT.md). Fresh weighted training finished, final verification command timed out after checkpoint and counts saved; separate reload confirmed counts and regenerated identical label-free predictions across two loads. Full original wall/eval timing unavailable.
+
+External recovery archives (not binary published):
+- E019-D9-C100-frozen-diagnostic.zip — 4fe7347d9c77f09261d2447e6934a2443cef8ad51caaae8710dfe8f2b1fedc51 (requires D6)
+- E019-D9-C-D1.zip — 878eff19ff61de5c70c1e82fb2a2e7e5a60b15f54727de116e4e6e96345060b6
+- E019-D9-C-D2.zip — b5c1cc96a07b2dd087db067fad10d8d769bc453048b6043622de576d2e52e96f
+- E019-D9-C-D3.zip — bd90c0db536834a4492b1a3d7d96e5154b3871248481899e4dd5112d0a30d540
+
+D/E/F/G unchanged. Suggested next: multi-seed weighted/unweighted replication and fresh structure/length tests, or continue one-by-one architecture diagnosis according to owner. No further training executed or assumed. D4–D6 remain possible future controls; don't treat their deferral as proof of structural generalization.
+
 ## Latest D8 continuation — supersedes the earlier checkpoint table
 
 Owner requested D/E/F/G exact continuation to epoch48, one at a time, with a separate commit after each. All four completed and were verified before starting the next. Active A–G are now all at epoch48, 1536 updates each; H/I remain deferred at epoch32. No additional training authorized.
