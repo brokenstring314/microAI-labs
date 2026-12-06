@@ -1,0 +1,20 @@
+# E019 D-D3 — matched positional continuation 16→32 (2026-12-06)
+Owner authorized both DAbs100 and DRoPE100 to32. Original D100 epoch80 unchanged; neither new arm designated main. Verified source ZIP SHA256 af9de33a048e18059b629e20e80e014d0518a068f286da135ba7fbe2521b8a19, ZIP integrity and all26 member hashes. Independently reproduced all1920 starting target-free predictions per arm, restored model/AdamW/torch RNG/Python shuffle RNG with unchanged position_d3.py. Seed42, 96,982 trainable parameters each, original D3 data SHA256 0c47c94d0aa15d56dcc3f134a5d5b9fa324f8d136c2020ef06f983f0b52afb1e, batch32, lr .001, wd .01, clip1, 512 added updates each, 1024 cumulative. Sequential deterministic single-thread CPU, AMD EPYC 9V74, quota4, 4GiB, Python3.13.5, torch2.10.0+cpu. Final all1920 label-free predictions reproduced per arm; full vs incremental argmax matched on 210 valid tokens, max logp diff 1.073e-5 Abs/8.345e-6 RoPE. No architecture/data changes or other arms trained.
+## Results
+|Arm|Epoch|Train /1024|New content COPY/REPEAT/CONCAT/AX1 /64|New structure /64|Shape control /64|Long total /256|Loss|
+|---|---:|---:|---|---:|---:|---:|---:|
+|Abs|16|693|60/39/9/23|1|3|5|.18476428|
+|Abs|20|704|58/34/10/27|0|3|4|.11446098|
+|Abs|24|886|61/49/29/33|0|15|6|.08397524|
+|Abs|28|854|60/41/25/41|0|21|7|.06163551|
+|Abs|32|945|60/49/35/47|0|23|6|.02974975|
+|RoPE|16|885|64/59/19/41|19|33|1|.05095438|
+|RoPE|20|985|64/61/26/51|19|39|4|.02676502|
+|RoPE|24|974|64/59/34/53|27|51|1|.01721620|
+|RoPE|28|998|64/60/31/59|30|59|6|.00959432|
+|RoPE|32|1024|64/63/45/63|32|62|1|.00255592|
+Final Abs train256/247/224/218; RoPE all256. Long final Abs4/2/0/0, RoPE1/0/0/0; all very-long exact zero throughout. RoPE short new content235/256 at32 exceeds historical D100 epoch80 230/256 (not a matched-budget or independent comparison). 
+## Frozen audit
+New structure X changed/Y changed Abs0/0; RoPE0/32. RoPE paired X group: 0 both correct,30 only control,0 only changed,2 neither; Y group all32 both correct. Thus improvement from19 to32 is entirely Y, repeated X generalization remains zero despite near-perfect matched control. Long teacher-forced token accuracy including EOS, Abs16→32 COPY62.44→61.93%, REPEAT54.41→61.33%, CONCAT37.29→42.29%, AX1 42.69→42.63%; RoPE69.37→69.37%,52.07→50.09%,54.84→55.47%,64.19→68.96%. Final true EOS /64 long Abs64/31/0/0, RoPE44/48/0/0. Very-long RoPE AX1 token57.14%, all non-COPY true EOS zero both arms. No stable length improvement. Position encoding has a substantial observed effect on short learning and Y-specific shape transfer in this seed; intervention changes all attention sites plus additive embedding positions, no isolated site or sole-cause claim. Public reused diagnostics, no H1 or independent validation.
+## Cost and recovery
+Added pure train Abs8.960/RoPE11.514s, checkpoint eval6.846/10.343s, segment wall17.430/24.413s CPU17.424/24.409s (excludes initial independent replay), peak process RSS360884/362684 KiB. Equal updates not equal compute. External ZIP E019-D-D3-position-epoch32.zip, 20,338,974 bytes, SHA256 ed977f490179d40b568ecc57f28251275c5619b7655c1c31e8f1e8d9552fabc0; ZIP integrity and 48 listed member hashes passed. Final checkpoint SHA256 Abs600b58ac79ddf620711aa7799445d6546ec79ca63019b6173281c97806a06534, RoPEc48226dfa5c599d6e07e52548ab969ddee92e64257f56de7ac40c5965b744cc2. Includes all18 checkpoints (1/4/8/12/16/20/24/28/32 per arm), optimizer/RNG, unchanged code/data, original and extended histories/results, frozen audits, logs, manifests. In disposable copy verify new SHA256SUMS, python verify_start.py; restore ARM-epoch16-history.json to ARM-history.json then OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python position_d3.py ARM --resume 16 --epochs 32; audit_position_32.py reproduces frozen audit. Old epoch16 manifest references original mutable filenames; new manifest authoritative for bundle. New history seconds segment-relative. Binary not published in Git. No further training authorized. Proposed next frozen role/address/EOS diagnostics in RoPE, then controlled position-site or copy-head experiments only after approval. Preserve original D100 and both candidates.
