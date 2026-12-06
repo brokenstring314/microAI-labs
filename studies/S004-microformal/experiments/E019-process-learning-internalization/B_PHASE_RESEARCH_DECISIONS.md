@@ -29,3 +29,7 @@ Do not prematurely reject architectures at 16/32 epochs or one small width: inad
 Current execution sandbox roughly 4 GiB RAM, 4 CPU-equivalent quota in the observed environment; actual allocation can vary. Use bounded parallel single-thread jobs, checkpoints, measured peak RAM/time; no assumption of continuous background execution. Owner's laptop is not continuously powered; local/cloud are optional supplementary compute. Prioritize agent-operable, recoverable experiments. No large exhaustive parameter x architecture x epoch grid. Do not mistake a reduced resource priority for a negative scientific result.
 
 This note records approved direction, not a new frozen formal protocol. Actual run records must distinguish completed, partial, deferred and failed work.
+
+## D6 owner decision (2026-12-06)
+
+Exploratory parameter ceiling now strictly <100,000 trainable parameters, counting all registered trainable weights including inactive modules. Historical <=50K controls preserved. A/B/C width-matched near-100K controls to epoch48; see [D6 report](B0_D6_REPORT.md). No 300K or 1M authorization implied. Keep budget-specific interpretations, retain checkpoints, no architecture elimination based on one run.
