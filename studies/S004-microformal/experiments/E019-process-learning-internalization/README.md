@@ -1,5 +1,7 @@
 # E019 — Process learning and reasoning internalization
 
+**Current B-phase update (2026-12-06):** [research decisions](B_PHASE_RESEARCH_DECISIONS.md) and [B0-D5 results and archive registry](B0_D5_REPORT.md). B0–D5 exploratory operator experiments executed, including six exact epoch16→32 continuations and three near-100K fresh capacity pilots. The historical Phase A status and acceptance contract below remain intact; no H1 claim, full native A8.7 acceptance or independent seal. The older planning/status passages describe the earlier stages. Binary archives remain external until verified publication.
+
 **Status: planned (design started 2026-12-04).** Successor hypothesis to [E018 final report](../E018-gru-failure-diagnostics/FINAL_REPORT.md), within S004 MicroFormal. No neural training or frozen dataset yet; exploratory conversation-side corpus/import pilots are documented in the proof-first supplement. Historical B, E016–E018 models and B005/B006 remain unchanged.
 
 ## Research question
