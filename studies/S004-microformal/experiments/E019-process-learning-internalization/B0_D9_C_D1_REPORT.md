@@ -1,0 +1,12 @@
+# D9 C-D1 — AX1-only continuation (2026-12-06)
+Owner approved ordered C diagnostic experiments. Original C100 epoch48 frozen history remains immutable. D6 archive SHA256 and internal checksums verified; original full 1920 predictions reproduced before both arms. C100 98,055 registered parameters (76,719 active), seed42, AdamW .001 wd .01 clip1, batch32, deterministic CPU single thread, AMD EPYC 9V74, PyTorch 2.10.0+cpu, cgroup 4 GiB/4 CPU equivalents. No architectural or data changes; data SHA256 0c47c94d0aa15d56dcc3f134a5d5b9fa324f8d136c2020ef06f983f0b52afb1e. Both restore weights, optimizer, torch and Python RNG. 512 additional updates (2048 cumulative); original mixed shuffle versus AX1-only shuffled subset, 4096 versus 16384 AX1 row exposures. Thus equal updates, unequal target exposures and compute. Checkpoints +64/128/256/384/512. Label-free full final checkpoint predictions reproduced.
+
+| Arm | Train COPY/REPEAT/CONCAT/AX1 /256 | New content /64 | New shape /64 | Long AX1 /64 | Training seconds | Eval seconds |
+|---|---|---|---:|---:|---:|---:|
+| Original |256/256/256/5|64/64/64/0|0|0|—|—|
+| Mixed continuation |256/256/256/5|64/64/64/0|0|0|7.523|1.933|
+| AX1 only |256/176/160/5|64/42/26/0|0|0|8.333|2.044|
+
+All sampled AX1 exact counts stay 5/256 train, 0/64 new content. Final epoch loss .131325 mixed, .496359 AX-only (not directly comparable objectives). Long COPY 34 original, 31 mixed, 15 AX-only; no very-long success. Single-task continuation fails to escape the learned strategy despite four times target exposures at equal updates, with forgetting. Does not rule out early task interference, another initialization, optimization/architecture issue or other budget. Next C-D2 fresh AX1-only, matched 512 updates; compare historical fresh mixed at 512 updates and 128 updates for AX exposure matching where available. Public diagnostics, one seed, no formal H1 claim.
+
+Archive E019-D9-C-D1.zip SHA256 878eff19ff61de5c70c1e82fb2a2e7e5a60b15f54727de116e4e6e96345060b6 (10,612,190 bytes), ZIP integrity passed. Contains original C48 checkpoint/result, original source/data, run_cd.py, histories, checkpoints with optimizer/RNG, full predictions, logs and SHA256SUMS. External attachment, not binary-published in git. Extract disposable copy, sha256sum -c SHA256SUMS; python run_cd.py resume_mix; python run_cd.py resume_ax. No overwrite historical checkpoints. D/E/F/G remain unchanged.
