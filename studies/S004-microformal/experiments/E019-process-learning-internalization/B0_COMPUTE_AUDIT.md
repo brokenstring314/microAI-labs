@@ -1,0 +1,17 @@
+# E019 B0 — architecture compute audit (2026-12-06)
+
+Follow-up to D7 and the owner's resource-cost concern. No new training result, no permanent elimination. All nine expanded arms at epoch32, 1024 historical updates, same 1024 training rows and seed42. Historical seconds are cumulative history timestamps immediately before ep32 evaluation, include earlier evaluations/checkpoints, contention, and possibly different CPUs; A/B/C segments need not be comparable across sessions. Controlled microbenchmark: Intel Xeon Platinum 8573C, 4 CPU-equivalent quota, 4 GiB, PyTorch CPU, one thread, sequential arms; load actual ep32 model and optimizer, identical shuffled training rows/batch32; 2 warmups then 8 timed training steps (loss, backward, gradient clipping, AdamW); temporary weights only, no checkpoint modified. Inference reloads original weights, warms one batch, times all eight shuffled new-content batches of 32 without grad. Mean wall time, CPU time approximately equal. No isolated peak memory or energy measurement. Forward MAC estimate uses actual calls to Linear, Conv2d, GRU/GRUCell on 8 padded batches; counts dense matrix/conv multiply-accumulates including padded positions, excludes attention BMM/SDPA, softmax, nonlinearities, scatter/gather, Python tree/graph processing, backward and optimizer. It is a selected operator estimate, not complete FLOPs. Projected 32-epoch step-only seconds = mean step ms * 1.024, not a measured full run.
+
+| Arm | Registered / active params | Historic s | Step ms | Inference ms/batch32 | Selected forward MMAC/batch32 | Projected step-only s /1024 | New content /256 | New shape AX1 /64 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| A100 | 97546/76210 | 19.77 | 12.819 | 8.284 | 42.427 | 13.1 | 185 | 2 |
+| B100 | 97715/76379 | 27.45 | 14.089 | 10.669 | 42.519 | 14.4 | 248 | 7 |
+| C100 | 98055/76719 | 24.81 | 17.586 | 12.246 | 42.702 | 18.0 | 182 | 0 |
+| D100 | 96982/96982 | 41.28 | 20.196 | 48.854 | 53.659 | 20.7 | 164 | 0 |
+| E100 | 92078/92078 | 66.56 | 32.460 | 11.897 | 50.643 | 33.2 | 256 | 6 |
+| F100 | 93497/93497 | 79.77 | 79.625 | 20.961 | 282.430 | 81.5 | 135 | 64 |
+| G100 | 94055/94055 | 38.60 | 25.490 | 23.349 | 147.617 | 26.1 | 172 | 0 |
+| H100 | 87494/87494 | 379.61 | 326.809 | 101.087 | 4943.633 | 334.7 | 0 | 0 |
+| I100 | 91113/91113 | 65.92 | 33.414 | 60.460 | 47.397 | 34.2 | 32 | 0 |
+
+A/B/C include unused 21,336-parameter MP module; all registered weights count against <100K cap. H has 16 repeated shared conv updates on 3-row padded canvas of width min(80,2N); roughly 116.5x A's selected forward MACs and 25.5x step time. F's four tree propagation rounds and recursive generation loss also cost compute, but F is the only full-pass shape control (uses host parsing/subtree operations). G has four graph propagation rounds; E/I sequential per-output-token controllers, with I straight-through state decisions. Equal MAC estimates do not imply equal CPU wall time, and no energy or GPU cost inferred. B has favorable fixed-task content efficiency; E reaches all four held-out content tasks; F strongest shape accuracy despite higher cost; H/I poorly fitted, optimization diagnosis before costly continuation. These are single-seed public diagnostics, different interfaces and losses, not universal rankings. Future comparisons should include same-update, same measured CPU-budget, and accuracy-versus-compute curves; record per-task results and external operations. At equal time, number of steps is an estimate only, not an observed performance result. No new formal H1 claim.
