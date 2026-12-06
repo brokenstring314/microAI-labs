@@ -1,0 +1,19 @@
+# D12 — F-Path100 exact continuation to epoch32 (2026-12-06)
+
+Owner requested continuing the D11 F-Path100 training; interpreted as the proposed epoch16→32 budget. Original F100 and D11 checkpoints unchanged. D11 archive SHA256 c9a2c969d59250d87c51271e6a0ccd0bd305fe190dd2071b23884eb1fb831983 and all internal hashes verified. Same architecture (93,497 trainable weights), seed42, data SHA256 0c47c94d0aa15d56dcc3f134a5d5b9fa324f8d136c2020ef06f983f0b52afb1e, 1,024 training rows, batch32, AdamW lr .001 wd .01, clip1, deterministic single-thread CPU. Restored model, optimizer, torch/Python RNG; reproduced all 1,920 D11 predictions without targets. Four successive exact 4-epoch segments, restoring and verifying every boundary. New 512 updates; cumulative 1,024. Each final checkpoint reloaded and all 1,920 target-free predictions matched. No parameter/interface/data changes.
+
+| Epoch | Loss | Train COPY/REPEAT/CONCAT/AX1 (/256) | New content (/64) | New structure AX1 | Long COPY/REPEAT/CONCAT/AX1 | Very long COPY/REPEAT/CONCAT/AX1 |
+|---|---:|---|---|---:|---|---|
+|16|.083260|256/256/163/256|64/64/34/64|49|64/0/0/51|64/0/0/50|
+|20|.030253|256/256/238/256|64/64/47/64|49|64/0/0/49|64/0/0/45|
+|24|.016528|256/256/256/256|64/64/63/64|51|64/0/0/48|64/0/0/45|
+|28|.010444|256/256/256/256|64/64/64/64|54|64/0/0/48|64/0/0/45|
+|32|.007237|256/256/256/256|64/64/64/64|55|64/0/0/48|64/0/0/46|
+
+Shape control 64/64 at all listed checkpoints. Fixed-content tasks all acquired under this public diagnostic, train exact from epoch24 and new content exact from epoch28. New structure partially recovers relative to epoch16, still below original F100's 64/64. Long and very-long AX1 slightly decline compared to ep16 but remain above original F100's epoch32/48. Long REPEAT and CONCAT remain 0/64: all long REPEAT outputs are len(X)+5 and end in X, 62/64 exactly X[:5]+X (D11 57/64). All long CONCAT are len(X)+10 and end in X; 50/64 exactly X[:5]+Y[:5]+X (CONCAT here is XYX). Very-long REPEAT only 6/64 end in X (D11 57/64); 2/64 exactly X[:5]+X; output length minus len(X) distribution -5:38, -1:20, +5:6. Very-long CONCAT 31/64 end in X; 1/64 exactly X[:5]+Y[:5]+X. This indicates persistent fixed boundary behavior and degradation of some extreme-length behaviors despite improving short fit; not proof of inevitable architectural failure. No independent confirmation, no H1 result. Preserve early checkpoints, no additional training authorized.
+
+## Resource and recovery
+
+AMD EPYC 9V74, 4 CPU-equivalent quota, 4 GiB cgroup, Python 3.13.5, PyTorch 2.10.0+cpu. Sum over four segments: train 27.7565s, panel evaluation 4.6944s, wall 37.8423s, CPU 37.8294s (wall/CPU include final reload inference per segment but exclude initial restore prediction verification and process startup). Largest per-process RSS 454,556 KiB. No matched baseline hardware comparison.
+
+External archive E019-D12-FPath100-epoch32.zip (9,785,595 bytes), SHA256 b621b99174a001b7fe195787e0bffc1606d0068e13cc583c089b03fc720459c5. ZIP integrity and full SHA256SUMS passed. Contains original D11 source/data/checkpoints/history/results, D11-SHA256SUMS, new checkpoints ep20/24/28/32 with optimizer/RNG, four full segment histories/results/logs and resume_fpath.py. New script SHA256 44c0aa7abbf9b20a2d2930ecee422d02ad70537bf3977912d8ac8f7d035048c7; D12-result-32.json SHA256 a519296af2fee4c700fc779d9d4fb588b7f8337b62ad3f4c18e58ab49a8f7c1a. To reproduce extract D11 into a disposable clean directory, copy resume_fpath.py from verified D12 archive, execute OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python resume_fpath.py 16 20, then 20 24, 24 28, 28 32, respectively. Script currently constrained to epochs16–32 and must be adapted explicitly for subsequent continuation. Binary not published to git. Next proposed, not authorized: frozen boundary diagnostics and generic read-context/position feedback control rather than blindly extending training. No host repeat/concat operator.
