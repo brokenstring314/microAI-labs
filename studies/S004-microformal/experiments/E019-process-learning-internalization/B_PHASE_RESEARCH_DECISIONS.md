@@ -33,3 +33,7 @@ This note records approved direction, not a new frozen formal protocol. Actual r
 ## D6 owner decision (2026-12-06)
 
 Exploratory parameter ceiling now strictly <100,000 trainable parameters, counting all registered trainable weights including inactive modules. Historical <=50K controls preserved. A/B/C width-matched near-100K controls to epoch48; see [D6 report](B0_D6_REPORT.md). No 300K or 1M authorization implied. Keep budget-specific interpretations, retain checkpoints, no architecture elimination based on one run.
+
+## D7 resource observation (2026-12-06)
+
+Owner highlighted architecture-dependent training resources/time. Parameter ceiling alone is insufficient. H100 required roughly 9.5x G100 elapsed time in the D7 run, despite fewer parameters; timings include evaluation and contention. Record architecture-dependent compute, training and evaluation wall time, CPU time and peak memory where measurable. Distinguish equal-update from equal-compute comparisons. Preserve slow-learning architectures rather than silently rejecting them, but prioritize bounded diagnostic runs for costly and poorly fitted arms. See [D7](B0_D7_REPORT.md). No new training budget selected yet.
