@@ -54,6 +54,18 @@ New exact restoration archives (external attachments, not binary-published in gi
 
 All include original epoch32 and new epoch36/40/44/48, optimizer/RNG, code, data, histories and per-sample results, internal SHA256SUMS. ZIP integrity checked and original/final predictions reproduced. A/B/C current assets still D6. Use separate extracted working copies. resume_d8.py is fixed 32→48; adapt explicitly for future budgets. Per-arm commits D 948cbe2, E aa82e6b, F f9d9224, G 66e505f. No new model, data or proof-phase gate change. Maintain single-arm training and immediate commit/asset registry to protect against session limits, as owner requested.
 
+## Cross-session binary recovery verification (2026-12-06)
+
+The owner reported another chat requesting already-generated ZIP files. This was a recovery-workflow failure, not evidence that the ZIPs were lost. Search the account-level ChatGPT file Library by exact archive filename (include generated files; list ZIP metadata across folders and paginate if required) before asking the owner to re-upload. Then materialize the matching raw file into the execution environment, verify the repository-recorded SHA256 and archive integrity. The current chat's mounted files are not an exhaustive list of the account Library. Do not publish private Library identifiers in the repository.
+
+Verified recovery in a separate session:
+- E019-D12-FPath100-epoch32.zip: 9,785,595 bytes; SHA256 b621b99174a001b7fe195787e0bffc1606d0068e13cc583c089b03fc720459c5; ZIP integrity passed.
+- E019-D13-FPath100-boundary-diagnostic.zip: 1,156,808 bytes; SHA256 2fee409d188cc0fb2992a4f584e397e84444b31272cd54e9c54afaf6d16b5e54; ZIP integrity passed.
+
+The Library listing also contains the D9 C GradNorm64, D8 D/E/F/G, and D14 F closed-loop archives. Those additional archives were located by filename but not hash-verified in this recovery check. No model training or checkpoint loading was performed.
+
+This does not constitute binary publication to GitHub. The execution sandbox did not resolve github.com and had no GitHub credentials exposed for a native git push. The available GitHub connector supports text and base64 blob writes, but no direct transfer of these container ZIP files. Git remains the canonical research index, while the account Library currently holds the binary assets. For a genuinely self-contained long-term freeze, publish source, data specification, canonical checkpoint including optimizer/RNG, and SHA256 manifest in verified GitHub storage (normal Git for small stable assets, release assets/LFS when appropriate), then download and verify independently. Keep public-repository contents free of private or credential-bearing files. Until publication is verified, explicitly mark freeze status as external/recoverable rather than Git-complete. No new training budget or model selection implied.
+
 ## Essential reading order
 
 1. [Research decisions and owner approvals](B_PHASE_RESEARCH_DECISIONS.md).
