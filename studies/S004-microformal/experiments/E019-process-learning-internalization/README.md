@@ -1,5 +1,7 @@
 # E019 — Process learning and reasoning internalization
 
+**Current session handoff (2026-12-06):** [Read this first for continuation](B_PHASE_HANDOFF.md). [Compute audit](B0_COMPUTE_AUDIT.md); [H/I diagnostics](B0_HI_DIAGNOSTICS.md). Owner deferred H/I; active A–G only, latest expanded A/B/C epoch48 and D/E/F/G epoch32. No next training budget authorized. Exact training assets are external ZIPs; see handoff hash registry.
+
 **Latest B-phase update (2026-12-06):** [D7: E/G/H/I near-100K at epoch32](B0_D7_REPORT.md). All nine families now have <100K expanded controls; A/B/C at epoch48 and D/E/F/G/H/I at epoch32. E100 achieved 256/256 held-out content examples; H100 costly and poorly fitted, not ruled out. Compute costs explicitly tracked. Binary archives remain external; no formal H1 claim.
 
 **Previous B-phase update (2026-12-06):** [D6: A/B/C near-100K at epoch48](B0_D6_REPORT.md). Owner has raised the exploratory ceiling to strictly below 100,000 trainable parameters; earlier <=50K controls remain. All three expanded GRU-family models reached epoch48; C100 learned held-out sequence composition but not AX1. No formal H1 claim. Binary archives remain external.

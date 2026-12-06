@@ -1,0 +1,51 @@
+# E019 — session handoff (2026-12-06)
+
+Read the repository's own instructions and S004 design before acting. This is the current cross-session checkpoint, superseding stale status wording in older reports, not a new training authorization.
+
+## Essential reading order
+
+1. [Research decisions and owner approvals](B_PHASE_RESEARCH_DECISIONS.md).
+2. [D5 continuation and capacity controls](B0_D5_REPORT.md), including B0–D4 archive registry and historical summaries.
+3. [D6 A/B/C expanded epoch48](B0_D6_REPORT.md).
+4. [D7 E/G/H/I expanded epoch32](B0_D7_REPORT.md).
+5. [Matched CPU compute audit](B0_COMPUTE_AUDIT.md).
+6. [H/I diagnostics and deferral](B0_HI_DIAGNOSTICS.md).
+7. [Original design](DESIGN.md), [Phase A final handoff](PHASE_A_FINAL_REPORT.md), [evaluation contract](EVALUATION_PROTOCOL.md), [data manifest](DATA_MANIFEST.md). Native A8.7 full acceptance and independent seal remain unresolved. B0–D7 are exploratory and not formal H1 results.
+
+## Current checkpoint
+
+All nine families have expanded <100,000 registered trainable parameter controls. All use the same D3 1,024-row synthetic COPY/REPEAT/CONCAT/AX1 dataset, seed42, batch32, 32 updates/epoch. Data SHA256 0c47c94d0aa15d56dcc3f134a5d5b9fa324f8d136c2020ef06f983f0b52afb1e. Latest expanded checkpoints (not an equal-epoch ranking):
+
+| Arm | Registered params | Epoch | New content COPY/REPEAT/CONCAT/AX1 (/64) | New shape /64 | Long AX1 /64 | Status |
+|---|---:|---:|---|---:|---:|---|
+| A100 | 97546 | 48 | 63/44/23/57 | 4 | 0 | baseline |
+| B100 | 97715 | 48 | 64/64/57/64 | 4 | 0 | efficient pointer mechanism |
+| C100 | 98055 | 48 | 64/64/64/0 | 0 | 0 | sequence composition, AX1 failure |
+| D100 | 96982 | 32 | 60/51/26/27 | 0 | 0 | still learning |
+| E100 | 92078 | 32 | 64/64/64/64 | 6 | 0 | all new content pass, weak OOD structure |
+| F100 | 93497 | 32 | 64/5/2/64 | 64 | 24 | tree primitives, structural advantage, weak sequence tasks |
+| G100 | 94055 | 32 | 60/41/10/61 | 0 | 0 | graph, learning candidate |
+| H100 | 87494 | 32 | 0/0/0/0 | 0 | 0 | deferred |
+| I100 | 91113 | 32 | 32/0/0/0 | 0 | 0 | deferred |
+
+A–G are active; H/I deferred by owner after mechanism and cost diagnosis, not proven impossible. B/C/E/F are complementary mechanisms, not universal winners. No new architecture, dataset, or next training budget has been approved after H/I deferral. The next agent should inspect the records and propose a bounded next step, then execute only according to owner instructions. Possible next steps include matched epoch comparisons, capacity/optimization vs OOD diagnostics, frozen-weight mechanism studies, multi-seed and fresh-panel validation. Do not assume 64 epochs, 300K, 1M, or a return to full proofs has been authorized.
+
+## Restore exact assets, not reconstructed lookalikes
+
+The Git repository is the canonical decision/result record. Full executable code, data, checkpoints, optimizer and RNG state remain in externally attached archives, not in git. The available connector did not publish the binary ZIPs. Locate the files in existing conversation attachments/library or request the owner to provide them if unavailable; use the registered SHA256, internal SHA256SUMS, and checkpoint reload validation. Do not train a reconstructed substitute and call it exact continuation.
+
+| Needed asset | SHA256 | Purpose |
+|---|---|---|
+| E019-B0-D5-epoch32.zip | 3f797ee3834775905458c4082751c5a221938123c51b59087fa3c6fff2088735 | original D–I histories and exact continuation |
+| E019-B0-D5-capacity100K.zip | 624f884bf1077c951f58e059d93283ae364709bce9dae41ac71f4fadd0a40498 | D100/F100 epoch32, historical B100 |
+| E019-B0-D6-ABC100-epoch48.zip | 4c7cbe23e65f8c1f539b166b8b0132bcf925879466145f5a59d3b47668b8b8f6 | A/B/C100 latest exact resume |
+| E019-B0-D7-EGHI100-epoch32.zip | e0f479f9d7b1be2a83f100628bb5230b68e210dace86a2aa3e1b6f7671c87417 | E/G/H/I100 latest exact resume |
+| E019-HI-diagnostic.zip | a9cdf3bb056eb36192d192136cba4c5b2e54bf0e7507bf29d90ea21a0e0f8f7a | H/I frozen and intervention scripts/results (requires D7) |
+| compute.json | 4e554aba7399a0792106b339febdfdd731671c09b0e2d26204f863d4ad2ab5f3 | raw cost benchmark |
+| bench.py | c1146136e0a1679df998009e21da4beb51bc6eace9a14c1fef501eb6b424478e | benchmark implementation |
+
+See D5/D6/D7 reports for exact reproduction commands; some scripts have fixed starting checkpoints or absolute paths and must be adapted explicitly before continuation. Original <=50K archives are registered in D5. Do not overwrite existing checkpoints. After any new run, commit method, metrics, decisions and verified asset registry to git. Prefer uploading source/assets through a verified supported path if available; explicitly disclose missing binary publication. Never infer storage/persistence from prior chat alone.
+
+## Research guardrails
+
+Near-100K ceiling is exploratory, strict registered trainable count; report active params too. Maintain equal-update AND compute-budget perspective, wall time/CPU time, per-task metrics, memory where measured, and host operations (especially F). Recheck actual environment, historically 4 GiB/4 CPU-equivalent with variable CPU type. Single seed and repeatedly inspected public panels are not independent confirmation. Do not conflate fixed task content fit, systematic compositional generalization, autonomous rule composition, and emergence. No blanket impossibility claims. No hidden symbolic answer generation or target access. No claim of completed work without execution evidence.
