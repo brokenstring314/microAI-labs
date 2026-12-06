@@ -2,6 +2,30 @@
 
 Read the repository's own instructions and S004 design before acting. This is the current cross-session checkpoint, superseding stale status wording in older reports, not a new training authorization.
 
+## Latest D8 continuation — supersedes the earlier checkpoint table
+
+Owner requested D/E/F/G exact continuation to epoch48, one at a time, with a separate commit after each. All four completed and were verified before starting the next. Active A–G are now all at epoch48, 1536 updates each; H/I remain deferred at epoch32. No additional training authorized.
+
+| Arm | Params | New content COPY/REPEAT/CONCAT/AX1 (/64) | New shape /64 | Long AX1 /64 | Report |
+|---|---:|---|---:|---:|---|
+| A100 | 97546 | 63/44/23/57 | 4 | 0 | [D6](B0_D6_REPORT.md) |
+| B100 | 97715 | 64/64/57/64 | 4 | 0 | [D6](B0_D6_REPORT.md) |
+| C100 | 98055 | 64/64/64/0 | 0 | 0 | [D6](B0_D6_REPORT.md) |
+| D100 | 96982 | 63/53/40/48 | 1 | 0 | [D8-D](B0_D8_D100_REPORT.md) |
+| E100 | 92078 | 64/64/64/64 | 15 | 0 | [D8-E](B0_D8_E100_REPORT.md) |
+| F100 | 93497 | 64/9/1/64 | 64 | 22 | [D8-F](B0_D8_F100_REPORT.md) |
+| G100 | 94055 | 59/48/16/60 | 0 | 0 | [D8-G](B0_D8_G100_REPORT.md) |
+
+D AX1 content 27→48, E new shape 6→15, F new shape 64→64 but long AX1 24→22, G train exact 992→1023/1024 but shape stays zero. No general capability or emergence claim.
+
+New exact restoration archives (external attachments, not binary-published in git):
+- E019-B0-D8-D100-epoch48.zip — 7f6af76a6a7c3573300944298b70c972576c6ed4921dc36ceeafc4304000f4fd
+- E019-B0-D8-E100-epoch48.zip — 754421dcb8438564f2741258d030f00eee80feeef066e4d75d31a5be53f8287b
+- E019-B0-D8-F100-epoch48.zip — c6d14522a5ef91d5897460d3f86b26f449a4bf9fd7a827bb849b6e1f5e226631
+- E019-B0-D8-G100-epoch48.zip — c7ba62e5a908ad5c4614018a419ce98f84cecc4a4ab0f628e5b635a48d3ae1df
+
+All include original epoch32 and new epoch36/40/44/48, optimizer/RNG, code, data, histories and per-sample results, internal SHA256SUMS. ZIP integrity checked and original/final predictions reproduced. A/B/C current assets still D6. Use separate extracted working copies. resume_d8.py is fixed 32→48; adapt explicitly for future budgets. Per-arm commits D 948cbe2, E aa82e6b, F f9d9224, G 66e505f. No new model, data or proof-phase gate change. Maintain single-arm training and immediate commit/asset registry to protect against session limits, as owner requested.
+
 ## Essential reading order
 
 1. [Research decisions and owner approvals](B_PHASE_RESEARCH_DECISIONS.md).
