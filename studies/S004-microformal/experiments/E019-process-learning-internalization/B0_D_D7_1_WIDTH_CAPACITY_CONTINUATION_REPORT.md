@@ -1,0 +1,26 @@
+# E019 D-D7.1 — exact 1M six-arm continuation 16→32
+Owner explicitly approved continuation of six 1M D arms. This remains a scientific scale control, not a change to micro-model ceiling. All seven epoch16 archives extracted into disposable directory; outer SHA256 match prior report, ZIP extraction and 74-member SHA256SUMS and 8-member DATA-FROZEN-SHA256SUMS pass. Rechecked original files after training, unchanged. Width160, FF320, four heads, 2+2 layers, full RoPE, 1040022 trainable params; seed42, original D6 datasets and batch32/AdamW .001 wd .01 clip1. Restored model, optimizer and Torch/Python RNG; 512 new updates/arm, 1024 cumulative. No change to architecture, data or evaluation. All 2688 starting and final target-free predictions independently reproduced per arm (16128 each). Full/incremental sampled argmax agreement on210 valid tokens per arm; max final abs logp diff1.0491e-5. Deterministic CPU, one thread/process, quota4, 4GiB, two batches of three.
+## Final results (test /64 unless stated)
+|Arm|Train /1024|X1 span|X2 raw|X2 valid|Full AX1|Isolated X2 raw/EOS|Matched left X full|Loss|
+|---|---:|---:|---:|---:|---:|---|---:|---:|
+|T0|895|10|11|5|3|11/11|54|.017815533|
+|COPY|1024|61|0|0|0|0/0|64|.000178046|
+|REPEAT|996|64|27|16|16|27/16|58|.010134697|
+|CONCAT|1011|64|16|13|13|16/16|63|.025200936|
+|Y|1019|51|12|9|9|12/12|61|.008015311|
+|X|993|63|59|58|57|59/58|59|.018276897|
+X2 valid = reference-offset exact span plus valid EOS-terminated parse; not necessarily full semantic role alignment. Distinct full AX1 counts. Correct-prefix isolated X2 not autonomous. All donor training demonstration rows exact (COPY48/48, REPEAT24/24, CONCAT24/24, Y48/48, X24/24). Held-out donor full COPY64, REPEAT62, CONCAT48, Y64, X57; REPEAT donor X1/X2 spans64/62, CONCAT64/48, Y span64, X valid58. Baseline standalone COPY dropped64→40; baseline overall train1022→895. Do not interpret gain versus degraded baseline as a monotonic capability improvement.
+## History
+X2 valid/full at16/20/24/28/32: T0 9/9,1/1,5/5,11/11,5/3; COPY 1/1,0/0,0/0,0/0,0/0; REPEAT 1/1,10/10,1/1,10/8,16/16; CONCAT 24/24,32/32,28/28,17/17,13/13; Y 20/20,2/2,16/16,0/0,9/9; X 50/50,54/54,58/56,52/39,58/57. Direct X meets prior >=48/64 positive criterion. Final REPEAT +11 and CONCAT +8 valid X2 vs same-scale T0, reach prespecified descriptive +8 threshold; Y +4 does not. Paired X2 valid counts (both/only arm/only T0/neither) REPEAT3/13/2/46; CONCAT0/13/5/46; Y5/4/0/55; X4/54/1/5; COPY0/0/5/59. At final32 vs 97K32 on identical panels, transfer valid X2 0/0/0/0/0→5/0/16/13/9 for T0/COPY/REPEAT/CONCAT/Y; direct48→58. Earlier 1M16 CONCAT and Y gains weaken, REPEAT improves. Strong training/checkpoint instability: peak CONCAT full32/64 at20, Y20/64 at16, REPEAT16 at32; baseline full11 at28 then3. Do not select peaks as independent evidence. At32 old new-content totals208/249/235/241/248/234 of256, old long1/11/10/10/11/8 of256, all old very-long zero, deep X full all0/32, deep Y19/32/26/32/31/1 of32. X2 left-normalized errors5/0/0/0/0/0; many other errors remain. Width-associated transfer signal persists in some arms, not monotonic; no capacity-only causal attribution (head dimension and RoPE frequencies differ), no shared-circuit proof, universal algorithm, emergence, or independent H1. Equal updates not compute; one seed/data realization, public reused panel, source diversity differs. Recommend independent seeds, fixed learning-rate schedule controls and equal-compute before robust conclusions; no further training authorized.
+## Cost and recovery
+Added pure train seconds T0/COPY/REPEAT/CONCAT/Y/X37.260/37.081/37.583/37.748/37.515/37.245; eval20.252/19.407/20.298/18.954/19.413/21.413; segment wall69.173/68.778/69.850/66.996/67.904/70.419; CPU69.130/68.741/69.729/66.898/67.802/70.349; peak per-process RSS459372KiB. Initial replay excluded. Streaming invocation unsupported; actual local processes completed within turn. 24 new checkpoints (20/24/28/32 each) + original30 =54. New incremental archive set below, **requires seven original epoch16 ZIPs** listed in prior report. Extract all fourteen into same disposable directory; sha256sum -c SHA256SUMS; sha256sum -c DATA-FROZEN-SHA256SUMS; sha256sum -c D7-32-SHA256SUMS. Original74 and new52 hashes pass; all new seven ZIP CRC and archived bytes verified. bash driver_d7_32.sh; OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python audit_d7_32.py. Original histories/logs/results unchanged; new ones end in32. Internal D6-* filenames are 1M only here, not 97K. External archives, binary not Git-published. 
+|Archive|SHA256|
+|---|---|
+|E019-D-D7-1-1M-32-common.zip|b292d99e5d59d2a7dfdaa3963e918082b6a7af994483b5719d7e9819d6f06923|
+|E019-D-D7-1-1M-T0-20to32.zip|080e4d251b7632e4d8528b7057851a9f9bf133c78b6df44b078dc55a91ea4856|
+|E019-D-D7-1-1M-COPY-20to32.zip|2fb79a39d991f65c79cac81931f56d3066dfc6013675ba0da034c16b7b19a654|
+|E019-D-D7-1-1M-REPEAT-20to32.zip|5760c246e582a6ffc432bc170d55aeeda086160bb5137de8dadccdcd1e950880|
+|E019-D-D7-1-1M-CONCAT-20to32.zip|53525f9af707006207ba1e2c8aa489a5a76cf85974bee0a891e63efc86a3ec7d|
+|E019-D-D7-1-1M-Y-20to32.zip|2a26b05512de7c107cb1fad413d6e7840b19c3c0dcabcb0e07a0b26e0807d349|
+|E019-D-D7-1-1M-X-20to32.zip|e9b846e20337cc532c8ef76b3a0df00058a79fbefde6a6a60e6655994e8f2360|
+No main-arm selection or further training authorized.
