@@ -405,7 +405,7 @@ export function generateRound({ round, cfg, used, split = "train", splitPrefix =
     distinct_x_ids: {}, distinct_x_rows: {}, duplicate_rejects: 0, infeasible_attempts: 0,
   };
   let usedSet = used || new Set();
-  const counters = {};
+  let rowCounter = 0;
   for (const task of TASKS) {
     stats.by_task[task] = 0;
     const cellRows = plan.tasks[task].cell_rows;
@@ -414,9 +414,9 @@ export function generateRound({ round, cfg, used, split = "train", splitPrefix =
       const r = generateCellRows({
         task, cellRows: cellRows[cellId], cellId,
         split, splitPrefix, round, cfg, flags, used: usedSet,
-        baseOrdinal: (base[cellId] || 0), rowIdCounter: counters[cellId] || 0,
+        baseOrdinal: (base[cellId] || 0), rowIdCounter: rowCounter,
       });
-      counters[cellId] = r.nextRowIdCounter;
+      rowCounter = r.nextRowIdCounter;
       stats.duplicate_rejects += r.rejected.duplicates;
       stats.infeasible_attempts += r.attemptFailures;
       for (const row of r.rows) {

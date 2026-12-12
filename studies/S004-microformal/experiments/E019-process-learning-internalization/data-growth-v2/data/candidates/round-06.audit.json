@@ -123,6 +123,8 @@
     "distinct_x_content_ids": 7186,
     "reuse_ratio": 1.14,
     "duplicate_row_keys": 0,
+    "duplicate_row_ids": 0,
+    "distinct_row_ids": 8192,
     "templates": {
       "mismatches": 0
     }

@@ -44,7 +44,7 @@ that iteration.
 - I-containing operand rows: COPY 6,560; REPEAT 6,560; CONCAT 6,528.
 - 1,630 declared anchors, all present in all four tasks.
 - 41,124 alpha-normalised families (DG-1: 39,152), rows/family 1.59 (DG-1: 1.67).
-- Combined sha256 `a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b`.
+- Combined sha256 `1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3`.
 
 ## 4. Verification result
 

@@ -2,8 +2,8 @@
   "protocol": "E019-DG-2",
   "round": 3,
   "rows": 8192,
-  "candidate_sha256": "0a600ac4d8eef0b60c8952d98357a43335b30e99b76c0e78197bbda4995f5630",
-  "pool_sha256": "123a82e6fe23537d39f61448fe6af4961af8b7d2eefac78e93710e4740b85373",
+  "candidate_sha256": "bc53c2465fb650917170be5179543f92b220a43bac96ee597bbf70537587005d",
+  "pool_sha256": "69c228113ff54d4cb18bc6af368e26027d131f87c1b75b8b184979151f7e57a2",
   "verifier": {
     "file": "data\\candidates\\round-03.verification.json",
     "status": "pass",
@@ -212,11 +212,11 @@
       }
     }
   },
-  "generated_ms": 3104,
-  "config_sha256": "c383ef5a15ca5928d837839ff7e2fdc655acd0a2525976532d43dadb333e39f9",
-  "protocol_config_sha256": "cb23d5cb83747954b5fb65d41751ddb273ac785f0c0216a2163a294150113eb4",
+  "generated_ms": 2919,
+  "config_sha256": "146ad25d28cb1e6a971db717375284c647f629d01a47832cabd54b5710f5b5aa",
+  "protocol_config_sha256": "1f401be90cc9e102590d5bec302c16e976ca9394e19efe5a05805582f53c1ac8",
   "generator_version": "dg2-gen-1.0.0",
-  "generated_at_utc": "2026-12-12T18:22:30.154Z",
+  "generated_at_utc": "2026-12-12T18:41:29.454Z",
   "warnings": [],
   "stats": {
     "round": 3,
@@ -330,5 +330,5 @@
     "distinct_x_count": 6824
   },
   "candidate_file": "data\\candidates\\round-03.candidates.jsonl.gz",
-  "candidate_gz_sha256": "123a82e6fe23537d39f61448fe6af4961af8b7d2eefac78e93710e4740b85373"
+  "candidate_gz_sha256": "69c228113ff54d4cb18bc6af368e26027d131f87c1b75b8b184979151f7e57a2"
 }

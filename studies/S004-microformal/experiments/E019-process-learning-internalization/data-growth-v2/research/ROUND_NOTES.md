@@ -7,14 +7,14 @@ not by design. Per-round artifacts are in `data/candidates/`, `data/pool/`,
 
 | round | rows | candidate sha256 (12) | pool sha256 (12) | verifier | audit | AX1 structure (atom/single/left/right/balanced/mixed) |
 |---:|---:|---|---|---|---|---|
-| 1 | 8,192 | `02e0da866534` | `186265eba2cf` | pass | pass | 192 / 230 / 529 / 529 / 212 / 356 |
-| 2 | 8,192 | `c8b2a7f06013` | `770a77159363` | pass | pass | same recipe |
-| 3 | 8,192 | `0a600ac4d8ee` | `123a82e6fe23` | pass | pass | same recipe |
-| 4 | 8,192 | `a8bd40d6dbf6` | `e1e3016e9661` | pass | pass | same recipe |
-| 5 | 8,192 | `94a299886be7` | `af2c5eb61365` | pass | pass | same recipe |
-| 6 | 8,192 | `94c6992f1ff0` | `1266ac8c1e39` | pass | pass | same recipe |
-| 7 | 8,192 | `697ce441333c` | `77d2f2202c85` | pass | pass | same recipe |
-| 8 | 8,192 | `507079ee86f6` | `1dcfac2ab046` | pass | pass | same recipe |
+| 1 | 8,192 | `7ac9f1ee27f7` | `9c9cf1ebbf5b` | pass | pass | 192 / 230 / 529 / 529 / 212 / 356 |
+| 2 | 8,192 | `4bdc86c64697` | `c83b7d264be6` | pass | pass | same recipe |
+| 3 | 8,192 | `bc53c2465fb6` | `69c228113ff5` | pass | pass | same recipe |
+| 4 | 8,192 | `5bc65bbf4a84` | `2e4917ed5348` | pass | pass | same recipe |
+| 5 | 8,192 | `890bf76f810e` | `a99fb0f71f1e` | pass | pass | same recipe |
+| 6 | 8,192 | `fea943c0e93d` | `d633f5cf92a3` | pass | pass | same recipe |
+| 7 | 8,192 | `f07dbbeb1224` | `534d509bb911` | pass | pass | same recipe |
+| 8 | 8,192 | `3e95e5e9bbef` | `f1ebba154a59` | pass | pass | same recipe |
 
 Per round: 2,048 rows per task; formula rows COPY/REPEAT 820, CONCAT 816, AX1
 2,048; I-containing operand rows same (CONCAT formula X all contain `I`).

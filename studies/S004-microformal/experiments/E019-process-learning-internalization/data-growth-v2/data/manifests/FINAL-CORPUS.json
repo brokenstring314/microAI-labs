@@ -2,7 +2,7 @@
   "protocol": "E019-DG-2",
   "rows": 65536,
   "combined_file": "data\\pool\\train-65536.jsonl.gz",
-  "combined_sha256": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b",
+  "combined_sha256": "1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3",
   "plan": {
     "tasks": {
       "COPY": 16384,
@@ -15,49 +15,49 @@
     "1": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "02e0da8665347fcc5225f81cc90c26e697d04313d2b9e89aeedc6a15282e77eb",
+      "candidate_sha256": "7ac9f1ee27f7bea658285bbb1550004471de2479897e65971968453b85791803",
       "verified": 8192
     },
     "2": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "c8b2a7f06013b29f48f6ba9fa8141ce6cd477ca72255585837fc70610b0dcfb5",
+      "candidate_sha256": "4bdc86c646971c13757178200bb9dac27c0cc82a323e64045f3b370f19d1c2d3",
       "verified": 8192
     },
     "3": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "0a600ac4d8eef0b60c8952d98357a43335b30e99b76c0e78197bbda4995f5630",
+      "candidate_sha256": "bc53c2465fb650917170be5179543f92b220a43bac96ee597bbf70537587005d",
       "verified": 8192
     },
     "4": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "a8bd40d6dbf669829057ae0a602fe1896a9530985b014fb2843fa380439754a6",
+      "candidate_sha256": "5bc65bbf4a841833948921cea218c8bda8cbd43aa7c38285bc45a5b6260d1c6f",
       "verified": 8192
     },
     "5": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "94a299886be772933afa457226bec37ba5cfb24279c206d476d191db2f05a6c2",
+      "candidate_sha256": "890bf76f810e7bdd8745167aba2df6489b8fa00fd9d55dbd5e4162116b4ec0d3",
       "verified": 8192
     },
     "6": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "94c6992f1ff00e219737d4d0d24bd07d128c3d0f4cfa37744e17299778411f19",
+      "candidate_sha256": "fea943c0e93d44988bc81f77400aeb3c9da85a23f33cb4ee1b5847c745f0d2a9",
       "verified": 8192
     },
     "7": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "697ce441333c34feb170efe75f402ef8880716c5106253f02c863e1163aa7138",
+      "candidate_sha256": "f07dbbeb12245ad84860ca4dcb09e369c04c637cbe887e554f7a52ea60a6dc12",
       "verified": 8192
     },
     "8": {
       "status": "accepted",
       "rows": 8192,
-      "candidate_sha256": "507079ee86f6a0c63100fc281d51b65651963f37cbfdd6fedc5baba1044dcdbf",
+      "candidate_sha256": "3e95e5e9bbef0b3467c61bed0c892c49eff41767d86d5930432f8a32329b4dd4",
       "verified": 8192
     }
   },
@@ -67,13 +67,13 @@
     "rounds": 8,
     "regenerated_rows": 65536,
     "pool_rows": 65536,
-    "regenerated_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
-    "pool_rows_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+    "regenerated_sha256": "fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d",
+    "pool_rows_sha256": "fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d",
     "byte_identical_jsonl": true,
     "status": "match"
   },
   "dev_rows": 512,
   "diag_rows": 768,
   "final_audit_status": "pass",
-  "frozen_at_utc": "2026-12-12T18:24:15.743Z"
+  "frozen_at_utc": "2026-12-12T18:43:15.745Z"
 }

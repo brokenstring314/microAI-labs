@@ -2,17 +2,17 @@
   "protocol": "E019-DG-2",
   "rows": 65536,
   "source": "data\\pool\\train-65536.jsonl.gz",
-  "source_sha256": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b",
+  "source_sha256": "1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3",
   "inference_view": {
     "file": "data\\pool\\exports\\inference-view.jsonl.gz",
     "rows": 65536,
-    "sha256": "0fb52d6abe86d15b898472588d230a6ea9b103d11f82b97267f7c4e4d79d34b9"
+    "sha256": "033f62a809aadfd56079dc917dfde3502deec636ced86289f5d633f0e86f32f8"
   },
   "supervision_view": {
     "file": "data\\pool\\exports\\supervision-view.jsonl.gz",
     "rows": 65536,
-    "sha256": "37df17fa5ca7a7ae8bf5ffcc60a36f298cb0578f690dfd7fafaba1bd1354f34b"
+    "sha256": "646a46c212c1a3c60aac0053a06cece1d544ef16466e8a402024f1e68c4eaa9c"
   },
   "note": "The inference view contains only the observation object (task marker, template, tokens, layout). Teacher tokens and metadata are supervision-only.",
-  "created_at_utc": "2026-12-12T18:26:57.562Z"
+  "created_at_utc": "2026-12-12T18:44:32.004Z"
 }

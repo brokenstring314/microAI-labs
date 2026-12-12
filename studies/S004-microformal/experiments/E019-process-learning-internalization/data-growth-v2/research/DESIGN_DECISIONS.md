@@ -115,3 +115,17 @@ AI review/strategy-evolution chain on purpose (see DD-9).
   the annotated config with byte-identical row stream (match).
 - Classification: process note; build-time config hash remains recorded in
   `state/growth-state.json`.
+
+
+## DD-11 — Duplicate row ids: found by the independent reviewer, fixed
+
+- Decision: after the independent reviewer's spot-check found duplicate row ids
+  (per-cell id counter; 4,096 distinct ids for 65,536 rows), change the generator
+  to a corpus-global id counter, add a duplicate-id check to the audit, and
+  fully regenerate the corpus (ids and row hashes change; row content unchanged).
+- Classification: verified defect and fix (before: 61,440 duplicate-id rows,
+  max multiplicity 47; after: 65,536 distinct ids, 0 duplicates). The earlier
+  build is preserved in git history.
+- Process: the defect was caught because the review was independent of the
+  generator and the Lead's audit; the audit was missing the check, so it was
+  added.

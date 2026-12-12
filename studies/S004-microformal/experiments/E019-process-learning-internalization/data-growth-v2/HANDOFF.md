@@ -7,16 +7,16 @@ to the independent review of E019-DG-1. DG-1 and its assets are untouched.
 
 | Artifact | Path | Rows | SHA256 |
 |---|---|---:|---|
-| Combined training file | `data/pool/train-65536.jsonl.gz` | 65,536 | `a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b` |
-| Round 01 shard | `data/pool/round-01.jsonl.gz` | 8,192 | `186265eba2cf14ba93ad061d4d4965ce4ccb03f0bd64047d6ae0e3bdbfd8a040` |
-| Round 02 shard | `data/pool/round-02.jsonl.gz` | 8,192 | `770a771593638635bf360b1ae465addbf84af038796017aa4fe9a1b50bf8013f` |
-| Round 03 shard | `data/pool/round-03.jsonl.gz` | 8,192 | `123a82e6fe23537d39f61448fe6af4961af8b7d2eefac78e93710e4740b85373` |
-| Round 04 shard | `data/pool/round-04.jsonl.gz` | 8,192 | `e1e3016e9661bd0fe0eda3324ae2cd7f51a92e9e91068bfe94299a24a959e7ed` |
-| Round 05 shard | `data/pool/round-05.jsonl.gz` | 8,192 | `af2c5eb61365c0ad53a72c09715e968b0a1e0fc7383b0f2766bcd9405821dc01` |
-| Round 06 shard | `data/pool/round-06.jsonl.gz` | 8,192 | `1266ac8c1e39dfe70153c2ff3ef26d0cd05b34184ad294c7cb2e461100224793` |
-| Round 07 shard | `data/pool/round-07.jsonl.gz` | 8,192 | `77d2f2202c850e48d3cbef0915c83f35ef329c0225bf84d981aeb1874096efb2` |
-| Round 08 shard | `data/pool/round-08.jsonl.gz` | 8,192 | `1dcfac2ab04621ad7ac3b6b52d721acccdc0e48c02c25ce33061ba1721f414b6` |
-| Inference view | `data/pool/exports/inference-view.jsonl.gz` | 65,536 | `0fb52d6abe86d15b...` (see EXPORT-MANIFEST) |
+| Combined training file | `data/pool/train-65536.jsonl.gz` | 65,536 | `1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3` |
+| Round 01 shard | `data/pool/round-01.jsonl.gz` | 8,192 | `9c9cf1ebbf5bcfd1f67b29d70300ef405366e8739f83891d8baa0199cb57ef63` |
+| Round 02 shard | `data/pool/round-02.jsonl.gz` | 8,192 | `c83b7d264be6640b9216175bb68d66f4429f074299059a203e51135d23aecb29` |
+| Round 03 shard | `data/pool/round-03.jsonl.gz` | 8,192 | `69c228113ff54d4cb18bc6af368e26027d131f87c1b75b8b184979151f7e57a2` |
+| Round 04 shard | `data/pool/round-04.jsonl.gz` | 8,192 | `2e4917ed5348a6154eedbe96d5873e627934ddcc070a45f5a777ac279dc3349e` |
+| Round 05 shard | `data/pool/round-05.jsonl.gz` | 8,192 | `a99fb0f71f1e1fb9bc8414b9ed0978ac64591307f9eab90f9ff1ca8fe471ef3c` |
+| Round 06 shard | `data/pool/round-06.jsonl.gz` | 8,192 | `d633f5cf92a31d1a0cd7e336ca43d8139a0376de8119d432b06dc2a73fd1f630` |
+| Round 07 shard | `data/pool/round-07.jsonl.gz` | 8,192 | `534d509bb91149d83d86aa3bf8d1a62e1cc99e1829084a35c082c9fe539ef7ca` |
+| Round 08 shard | `data/pool/round-08.jsonl.gz` | 8,192 | `f1ebba154a59639234a605c4e58a3c6bb791746b7aaef03f1297bf7582871895` |
+| Inference view | `data/pool/exports/inference-view.jsonl.gz` | 65,536 | `033f62a809aa...` (see EXPORT-MANIFEST) |
 | DG-1 template view | `data/adapters/dg1-template-view.jsonl.gz` | 65,536 | `132db34d3dafab744c0b3a78c33eefbf0f0ba57ff8cae54d43a65939e1acf803` |
 | Dev panel | `data/dev/dev-512.jsonl.gz` | 512 | `1c02150e8a33...` |
 | Diagnostics | `data/diagnostics/*.jsonl.gz` | 256 × 3 | see per-file manifests |
@@ -25,6 +25,19 @@ to the independent review of E019-DG-1. DG-1 and its assets are untouched.
 Machine-readable freeze: `data/manifests/FINAL-CORPUS.json`,
 `data/manifests/final-audit.json`, `data/manifests/final-verification.json`,
 `data/manifests/reproduce-check.json`.
+
+## Revision note (2026-12-13): duplicate row ids caught and fixed
+
+An earlier build of this corpus had duplicate **row ids** (the generator's id
+counter was per-cell, so e.g. `dg2-r01-000001` appeared once in every cell;
+row content and `row_key` were still unique). The independent reviewer caught
+this during the spot-check (before-fix fingerprints: 4,096 distinct ids, 61,440
+duplicate-id rows, maximum multiplicity 47; 65,536/65,536 rows otherwise
+correct). The generator now uses a corpus-global counter; the corpus was fully
+regenerated (ids and `row_sha256` change), and the audit gained a duplicate-id
+check (current: 65,536 distinct ids, 0 duplicates). The earlier artifacts remain
+in git history and are superseded by this build. Reviewer evidence:
+`review/before-fix-fingerprints.json` and `review/INDEPENDENT_AUDIT.md`.
 
 ## Verification evidence
 
@@ -35,7 +48,7 @@ Machine-readable freeze: `data/manifests/FINAL-CORPUS.json`,
   0 warnings; 1 info (dev panel content overlap, expected for a public diagnostic).
 - Determinism: regeneration from config + accumulated keys produces byte-identical
   JSONL (`data/manifests/reproduce-check.json`, status `match`; SHA256
-  `686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14`).
+  `fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d`).
 - Coverage: 47/47 cells ≥ 680 rows; AX1 structure floors met; every one of the
   1,630 declared anchors appears in all four tasks.
 - Leakage: train↔dev exact row_key overlap 0; train↔diag 0. Dev shares X token

@@ -44,7 +44,7 @@ measured outcome.
 - Cross-task anchor population: 1,630 declared operand instances, all appearing
   in all four tasks.
 - 41,124 alpha-normalised families (variable-renaming) among 65,536 rows.
-- Combined sha256: `a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b`.
+- Combined sha256: `1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3`.
 
 ## Verification (do not take the AI's word for it)
 

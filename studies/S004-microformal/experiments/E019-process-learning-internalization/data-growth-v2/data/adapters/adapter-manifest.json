@@ -55,7 +55,7 @@
     "report": "data\\adapters\\dg1-template-view.verification.json"
   },
   "transformation": "marker+template restoration; operands, targets, splits and ids preserved; AX1 cell ids re-derived under the v2 structure-family rule (DG-1 used a-a/a-c/c-a/c-c shapes)",
-  "config_sha256": "c383ef5a15ca5928d837839ff7e2fdc655acd0a2525976532d43dadb333e39f9",
-  "created_at_utc": "2026-12-12T18:23:44.052Z",
+  "config_sha256": "146ad25d28cb1e6a971db717375284c647f629d01a47832cabd54b5710f5b5aa",
+  "created_at_utc": "2026-12-12T18:42:43.170Z",
   "note": "Compatibility view of the frozen DG-1 corpus under the DG-2 template convention; not a new training corpus and not merged into the DG-2 pool."
 }

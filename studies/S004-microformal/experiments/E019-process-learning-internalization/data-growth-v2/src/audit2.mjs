@@ -31,7 +31,9 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
   const iOperandRows = {};
   const xContentIds = new Map();
   const rowKeys = new Set();
+  const rowIds = new Set();
   const duplicateRowKeys = [];
+  const duplicateIds = [];
   const duplicateRows = new Set();
   const failuresByReason = {};
   const taskTargetTokens = {};
@@ -50,6 +52,8 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
 
   for (const row of rows) {
     const id = row.id;
+    if (typeof id !== "string" || id.length === 0) err("missing_id", "");
+    else if (rowIds.has(id)) { duplicateIds.push(id); err(id, "duplicate_row_id", ""); } else rowIds.add(id);
     if (row.protocol !== expectedProtocol) err(id, "protocol_mismatch", String(row.protocol));
     if (row.split !== split) err(id, "split_mismatch", row.split);
     if (!TASKS.includes(row.task)) { err(id, "unknown_task", row.task); continue; }
@@ -186,6 +190,8 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
     distinct_x_content_ids: xContentIds.size,
     reuse_ratio: rows.length > 0 ? round4(rows.length / Math.max(1, xContentIds.size)) : 0,
     duplicate_row_keys: duplicateRowKeys.length,
+    duplicate_row_ids: duplicateIds.length,
+    distinct_row_ids: rowIds.size,
     templates: { mismatches: templateMismatch },
   };
 

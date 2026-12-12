@@ -13,8 +13,8 @@ Two independent implementations back this report:
 
 Determinism: regenerating all 8 rounds from config + accumulated keys yields
 byte-identical JSONL (`data/manifests/reproduce-check.json`, status `match`;
-row-stream SHA256 `686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14`;
-combined gzip SHA256 `a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b`).
+row-stream SHA256 `fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d`;
+combined gzip SHA256 `1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3`).
 
 ## Corpus composition
 
@@ -90,6 +90,14 @@ not an independent confirmation set. No sealed test exists.
 Only AX1's unigram baseline is high, because AX1 targets contain many `I`
 tokens by construction; this is a token-frequency ceiling, not a shortcut that
 solves the task. COPY/REPEAT position-copy is structurally weak.
+
+## Revision note
+
+An earlier build had duplicate row ids (per-cell id counter); the independent
+reviewer caught it, the generator was fixed to use a corpus-global counter, and
+the corpus was fully regenerated. This report describes the corrected build:
+65,536 distinct row ids, 0 duplicates; every other metric above is unchanged.
+The pre-fix build remains in git history and is superseded.
 
 ## Checks performed by the audit
 
