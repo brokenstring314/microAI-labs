@@ -1,0 +1,56 @@
+{
+  "status": "run",
+  "rounds": [
+    {
+      "round": 1,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "bee57b07dfef8a4baeb84fbf0c5b38c3e1a4b8a5f175f9f795a9422a85a96e1d"
+    },
+    {
+      "round": 2,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "8853ab10a609913570a5baf43a48c049797228d3b831896d7dd99103c3f8f648"
+    },
+    {
+      "round": 3,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "41d2460f06dcdded01c42528ba9ce00971df348bc9550dce9f5fa0f3d04abbce"
+    },
+    {
+      "round": 4,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "30f150aa1dbf06a54b0b9cbc8ea96cd5ba4b63c4e441c3395c22e25e835b0e08"
+    },
+    {
+      "round": 5,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "563e95745af7ff823c6da747703eb4e96efcb6f531e3685683be9658c0478c30"
+    },
+    {
+      "round": 6,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "9e03b77982a11fc9b7e940450788cf6abe5cb4178927bb684d9117780c69b8cf"
+    },
+    {
+      "round": 7,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "6196c5f36f07c89ac6c977451820381c83274d270e07cd58f4212d3f23a950fd"
+    },
+    {
+      "round": 8,
+      "plan_match": true,
+      "match": true,
+      "reproduced_candidate_sha256": "4b00df5106525728878e863949816f2b688846d027d3ffcf7927557598fb4666"
+    }
+  ],
+  "all_match": true,
+  "regenerated_rows": 75368,
+  "regenerated_pool_sha256": "8553abf5582f799ae07076f9d94d4538f8eecb45c467dba20c63a81885d79bc4"
+}

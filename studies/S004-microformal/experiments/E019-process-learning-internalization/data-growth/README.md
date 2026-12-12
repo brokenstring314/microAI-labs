@@ -124,14 +124,18 @@ Rounds: 8 x 8,192 = 65,536 accepted rows; every deviation is recorded.
 - reports/ — per-round growth reports, FINAL_DATA_AUDIT.md, FINAL_RESEARCH_REPORT.md.
 - HANDOFF.md — handoff to the research lead (review guide, remaining risks).
 
-## Status snapshot (2026-12-12)
+## Status snapshot (2026-12-12) — first batch complete
 
 - Engine complete: deterministic generator + content registry (src/gen, src/content),
   independent Python verifier (src/verify), audit suite (src/audit), eval facility
-  (src/eval: zero-parameter baselines, dev/diag panels, blanking variants), growth
-  pipeline (src/pipeline) and reproducible tools (src/tools).
-- Round 1 (target 8,192 rows): plan 42/42 cells, 9,421 candidates, independent
-  verifier 9,421/9,421 pass, audit pass, bounded AI review packet generated.
-- Accepted pool: see data/pool/ + state/growth-state.json (grows per adjudicated round).
-- Push is deferred by the research owner; work is committed locally on
-  research/e019-data-growth only.
+  (src/eval: six zero-parameter baselines, dev/diag panels, blanking variants),
+  growth pipeline (src/pipeline) and reproducible tools (src/tools).
+- **65,536 verified rows accepted** in 8 documented rounds:
+  data/pool/train-65536.jsonl.gz
+  sha256 504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c.
+- Independent verifier: 65,536/65,536 pass. Final audit: pass (0 errors,
+  0 warnings, 6 informational). Determinism: 8/8 rounds byte-identical.
+- Dev 512 + 1,500 public diagnostic rows; inference-only and supervision export
+  views in data/pool/exports/.
+- No model training was performed. Push to GitHub is deferred by the owner;
+  all commits are local on research/e019-data-growth. See HANDOFF.md.

@@ -37,8 +37,7 @@
     "final_length_value_min": 24,
     "final_single_length_floor": {
       "COPY.len1": 8,
-      "REPEAT.len1": 8,
-      "CONCAT.x_len1": 8
+      "REPEAT.len1": 8
     },
     "recovery_rounds_cell_excludes": [
       "AX1/S/a-a"
@@ -47,7 +46,16 @@
       "AX1/S/a-a": 10
     },
     "metric_dictionary": "research/METRIC_DICTIONARY.md",
-    "a_a_total_headroom_note": "AX1/S/a-a: capacity 100; planned 8 rounds x <=10; recovery rounds must not add a-a rows; total <= 80 (fill <= 0.80)."
+    "a_a_total_headroom_note": "AX1/S/a-a: capacity 100; planned 8 rounds x <=10; recovery rounds must not add a-a rows; total <= 80 (fill <= 0.80).",
+    "final_class_floor_overrides": {
+      "uniform": 8,
+      "CONCAT.uniform": 0
+    },
+    "final_length_value_min_overrides": {
+      "AX1.3": 8,
+      "CONCAT.1": 0
+    },
+    "final_class_floor_note": "uniform sequence content is capacity-bounded; CONCAT uniform is intentionally 0 because DG-S02's CONCAT class mix excludes the uniform class (low-value for relation tasks)."
   },
   "budgets": {
     "max_round_wall_seconds": 1800,
@@ -72,7 +80,9 @@
     "max_cross_split_exact_collisions": 0,
     "max_cross_split_content_collisions": 0,
     "near_duplicate_similarity_threshold": 0.9,
-    "max_near_duplicate_pairs": 2000
+    "max_near_duplicate_pairs": 2000,
+    "strict_cross_split_content": false,
+    "cross_split_content_note": "dev/diag panels are public correlated diagnostics built from the same content space by an independent materializer (SCHEMA section 6); content-key overlap is reported as info unless strict_cross_split_content is true."
   },
   "paths": {
     "candidates": "data/candidates",

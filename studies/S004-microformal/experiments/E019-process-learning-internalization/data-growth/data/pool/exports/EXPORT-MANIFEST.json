@@ -1,0 +1,26 @@
+{
+  "protocol": "E019-DG-1",
+  "rows": 65536,
+  "files": {
+    "inference": {
+      "path": "data\\pool\\exports\\inference-view.jsonl.gz",
+      "sha256": "65d7c007099dd82ff43526c657af2c038d0a8f5677a8e535caf9fd577f90ab99",
+      "note": "id + observation only; no target/metadata"
+    },
+    "supervision": {
+      "path": "data\\pool\\exports\\supervision-view.jsonl.gz",
+      "sha256": "1290b6a0f5a38533e52c9062f2553482e51840f77855a336c92c6e0f0179a59d",
+      "note": "observation + teacher + features; model input must strip teacher/features"
+    },
+    "full": {
+      "path": "data\\pool\\train-65536.jsonl.gz",
+      "sha256": "504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c",
+      "note": "full accepted records including provenance/hashes (canonical frozen pool shard; not duplicated in exports/)"
+    }
+  },
+  "created_utc": "2026-12-12T13:37:37.464Z",
+  "non_claims": [
+    "No sealed evaluation set exists.",
+    "Exports are for future training experiments; this round trains nothing."
+  ]
+}

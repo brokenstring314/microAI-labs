@@ -1,0 +1,124 @@
+{
+  "round": 2,
+  "adjudicated_by": "Lead-adjudicator (AI data researcher)",
+  "rationale": "Accept round 2 (9421/9421 verified, plan-conformant, XL 41.2%->28.5%, CONCAT disjoint 11.6%->17.2%, periodic 34.4%). Apply DP-5 as an implementable relation-diversity CONCAT core (the contrast-pair design was dropped because the generator has no pair mode) and pull DG-S07 AX1 share down so atomic share returns to ~35%. Record the pre-generation capacity repair for AX1 node2 formulas (node2 has only 100 distinct formulas corpus-wide) that was necessary to make library v2 generable; it is documented in library history and must carry into the final audit.",
+  "accepted_proposals": [
+    "DP-5"
+  ],
+  "rejected_proposals": [],
+  "evolution_summary": "Round-2 adjudication: new DG-S09 relation-diversity CONCAT core (equal 0.3, contained/overlap/disjoint 1.2 per band); DG-S07 AX1 share 0.9->0.75; DG-S05 unchanged (expectation met, no-change decision). Capacity repair recorded: AX1 band-S compound formulas restricted to node3 (token length 5), S-band c-a/c-c reduced, DG-S04 excludes them; AX1 token length 3 absent from corpus as a disclosed capacity exception.",
+  "evidence_note": "research/round-02/packet.json sha256 70db2283..., review R2-F1..R2-F8, verifier 9421/9421, audit round-2.",
+  "strategy_updates": [
+    {
+      "strategy_id": "DG-S07",
+      "set": {
+        "version": 3,
+        "task_shares": {
+          "AX1": 0.75
+        }
+      },
+      "append_note": "Round-2 review: atomic share 40.3% overshoots 32-38%; share 0.9 -> 0.75."
+    }
+  ],
+  "new_strategies": [
+    {
+      "strategy_id": "DG-S09",
+      "version": 1,
+      "name": "Relation-diversity CONCAT core",
+      "status": "active",
+      "proposed_by": "AI-reviewer",
+      "introduced_round": 3,
+      "retired_round": null,
+      "design_motivation": "After round 2, equal + contained + prefix/suffix classes still give first_match a 0.359 CONCAT exact score, and equal alone is 13%. The original contrast-pair idea (same X content under two relation classes) was dropped because the generator has no contrast-pair mode; this implementable version rebalances the CONCAT cell mix away from equal and toward contained/overlap/disjoint so relation-conditioned copying is required on most rows.",
+      "target_capability": "relation-conditioned copying (compare X and Y before emitting)",
+      "targeted_failure_modes": [
+        "first-match copy shortcut",
+        "relation-blind repetition"
+      ],
+      "design_hypotheses": [
+        "Matched same-content relation contrasts make a relation-blind policy wrong on a known fraction of rows; a model that learns relation comparison should separate classes it cannot separate by content identity."
+      ],
+      "task_shares": {
+        "CONCAT": 1
+      },
+      "cell_weights": {
+        "CONCAT/S/equal": 0.3,
+        "CONCAT/S/contained_xy": 1.2,
+        "CONCAT/S/contained_yx": 1.2,
+        "CONCAT/S/overlap_prefix": 1.2,
+        "CONCAT/S/overlap_suffix": 1.2,
+        "CONCAT/S/disjoint": 1.2,
+        "CONCAT/M/equal": 0.3,
+        "CONCAT/M/contained_xy": 1.2,
+        "CONCAT/M/contained_yx": 1.2,
+        "CONCAT/M/overlap_prefix": 1.2,
+        "CONCAT/M/overlap_suffix": 1.2,
+        "CONCAT/M/disjoint": 1.2,
+        "CONCAT/L/equal": 0.3,
+        "CONCAT/L/contained_xy": 1.2,
+        "CONCAT/L/contained_yx": 1.2,
+        "CONCAT/L/overlap_prefix": 1.2,
+        "CONCAT/L/overlap_suffix": 1.2,
+        "CONCAT/L/disjoint": 1.2,
+        "CONCAT/XL/equal": 0.3,
+        "CONCAT/XL/contained_xy": 1.2,
+        "CONCAT/XL/contained_yx": 1.2,
+        "CONCAT/XL/overlap_prefix": 1.2,
+        "CONCAT/XL/overlap_suffix": 1.2,
+        "CONCAT/XL/disjoint": 1.2
+      },
+      "cell_excludes": [],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.6,
+            "repeated": 0.3,
+            "periodic": 0.1,
+            "uniform": 0
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        },
+        "concat_pair": {
+          "y_band_mix": {
+            "S": 0.25,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.25
+          }
+        }
+      },
+      "potential_limitations": "Without a contrast-pair generator mode this is a reweighting, not a matched-pair control; contained/prefix/suffix rows are still copy-friendly for a policy that copies the first plausible window, so first_match CONCAT may remain high. The audit must report per-relation first_match to distinguish a real reduction from a mix shift.",
+      "verifiable_expectations": [
+        {
+          "metric": "shortcut_baselines.first_match.CONCAT.exact",
+          "expected": "<= 0.35"
+        },
+        {
+          "metric": "pool.relation_share.equal",
+          "expected": "between 0.08 and 0.14"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    }
+  ],
+  "retire_strategies": [],
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Round 3 plan re-derived from library v3. Verify XL 0.25-0.35, disjoint >=0.15, AX1 atomic 0.32-0.38, a-a <=10/round, AX1/S c-* still feasible (node3 only).",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value; only training experiments can test that."
+  ]
+}

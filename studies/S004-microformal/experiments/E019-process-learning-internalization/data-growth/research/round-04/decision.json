@@ -1,0 +1,26 @@
+{
+  "decision_version": 1,
+  "round": 4,
+  "decided_by": "Lead-adjudicator (AI data researcher)",
+  "review_sha256": "955905d24a82b3cfb15619484574e113e8e84b29d89ac3ab5e5fc9cb779fcab5",
+  "proposals_sha256": null,
+  "reduced_review_reason": null,
+  "accepted_proposals": [],
+  "rejected_proposals": [],
+  "library_version_before": 3,
+  "library_version_after": 3,
+  "config_changes": [],
+  "config_diff_sha256": "635a31c398370288def0de860e4daf62ed8a6fb8eb114097aefe3f51da131fcb",
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Rounds 5-8 keep library v3; each round must satisfy plan fidelity, 0 duplicates, a-a <=10 and 42/42 cells.",
+  "rationale": "Accept round 4 with no library change so rounds 4-8 fill the corpus at the frozen design point (library v3). Composition, uniqueness and verification are stable; retained shortcut residuals are protocol properties, not round defects.",
+  "patch_sha256": "f1355f6e84cc18cb3e70a0dd241d965b38953e5e62db5f05a65e99e5f0a71a3d",
+  "created_utc": "2026-12-12T13:03:10.745Z",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value."
+  ]
+}

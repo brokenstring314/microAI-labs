@@ -82,6 +82,28 @@ export async function finalize(opts) {
     panels = { status: "skipped_by_flag" };
   }
 
+  // 3b. Determinism first (auditPool consumes the round-level hash checks).
+  let determinism = { status: "skipped" };
+  let regeneratedRowsForAudit = null;
+  if (!opts.skipDeterminism) {
+    const reproduceRound = await loadOptional("../tools/reproduce.mjs", "reproduceRound");
+    if (reproduceRound) {
+      determinism = { status: "run", rounds: [] };
+      const regeneratedRows = [];
+      for (let r = 1; r <= config.rounds.total; r++) {
+        const res = await reproduceRound(r, { returnRows: true });
+        determinism.rounds.push({ round: res.round, plan_match: res.plan_match, match: res.match, reproduced_candidate_sha256: res.reproduced_candidate_sha256 });
+        if (res.rows) regeneratedRows.push(...res.rows);
+      }
+      determinism.all_match = determinism.rounds.every((x) => x.match === true);
+      determinism.regenerated_rows = regeneratedRows.length;
+      determinism.regenerated_pool_sha256 = rowsSha256(regeneratedRows);
+      regeneratedRowsForAudit = regeneratedRows;
+    } else {
+      determinism = { status: "unavailable", reason: "reproduce tool missing" };
+    }
+  }
+
   // 4. Final audit (pool + splits + baselines), if audit module provides auditPool.
   const auditPool = await loadOptional("../audit/index.mjs", "auditPool");
   const evaluateBaselines = await loadOptional("../eval/baselines.mjs", "evaluateBaselines");
@@ -90,32 +112,27 @@ export async function finalize(opts) {
     const devRows = readSplitRows(paths().dev);
     const diagRows = readSplitRows(paths().diagnostics);
     const baselines = evaluateBaselines ? evaluateBaselines(poolRows) : { available: false };
-    finalAudit = auditPool({ poolRows, devRows, diagRows, config, baselines, planChain: chain, panels });
+    const regenerationChecks = determinism.status === "run"
+      ? determinism.rounds.map((x) => ({ round: x.round, hash_match: Boolean(x.match) }))
+      : null;
+    finalAudit = auditPool({ poolRows, devRows, diagRows, config, baselines, planChain: chain, panels, regenerationChecks, regeneratedRows: regeneratedRowsForAudit, verification });
   } else {
     finalAudit = { status: "audit module unavailable", rows: poolRows.length, warnings: ["auditIndexet missing"] };
   }
   const finalAuditPath = path.join(paths().manifests, "final-audit.json");
   writeJson(finalAuditPath, finalAudit);
 
-  // 5. Determinism regeneration of every round from snapshots.
-  let determinism = { status: "skipped" };
-  if (!opts.skipDeterminism) {
-    const reproduceRound = await loadOptional("../tools/reproduce.mjs", "reproduceRound");
-    if (reproduceRound) {
-      determinism = { status: "run", rounds: [] };
-      for (let r = 1; r <= config.rounds.total; r++) determinism.rounds.push(await reproduceRound(r));
-      determinism.all_match = determinism.rounds.every((x) => x.match === true);
-    } else {
-      determinism = { status: "unavailable", reason: "reproduce tool missing" };
-    }
-  }
+  // 5. Determinism record.
   const determinismPath = path.join(paths().manifests, "final-determinism.json");
   writeJson(determinismPath, determinism);
 
   // 6. Export views.
   const exportViews = await loadOptional("../tools/export.mjs", "exportViews");
   let exports = null;
-  if (exportViews) exports = exportViews();
+  if (exportViews) {
+    const full = exportViews();
+    exports = { rows: full.rows, files: full.files, created_utc: full.created_utc, non_claims: full.non_claims };
+  }
 
   // 7. Pack candidates for repository storage (gzip; keep content hash for reproduction).
   const packedCandidates = [];

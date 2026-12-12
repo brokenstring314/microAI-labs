@@ -1,0 +1,75 @@
+{
+  "review_version": 1,
+  "round": 4,
+  "actor": {
+    "role": "AI-reviewer",
+    "implementation": "deepseek-harness-agent",
+    "context": "lead-integrated (round 4)",
+    "reviewed_packet_sha256": "386a6c90dfced9c4a844ef7edcf39a445859060a7e6aaae09f8adbf2c76e2132"
+  },
+  "verdict": "accept",
+  "findings": [
+    {
+      "id": "R4-F1",
+      "kind": "verified_metric",
+      "metric": "verification/fidelity",
+      "observed": "9421/9421 pass, 8192 projected, identity bd92fa0b..., fidelity deviations 0, duplicates 0",
+      "interpretation": "Round-4 plan materialised exactly.",
+      "confidence": 0.99
+    },
+    {
+      "id": "R4-F2",
+      "kind": "verified_metric",
+      "metric": "strategy composition stability",
+      "observed": "R3 and R4 strategy rows identical (DG-S01 954, S02 723, S03 672, S04 2025, S05 1354, S06 607, S07 504, S08 952, S09 401); band share identical; edge 0.482",
+      "interpretation": "The plan is deterministic and the composition is stable across rounds, so rounds 2-4 can be pooled without a design-variable shift.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R4-F3",
+      "kind": "verified_metric",
+      "metric": "first_match CONCAT",
+      "observed": "0.3428 (R3 0.3458)",
+      "interpretation": "The residual is stable at ~0.34 and remains above the 0.10 genesis expectation; it is a property of contained/prefix CONCAT rows, not a defect introduced by the round.",
+      "confidence": 0.85
+    },
+    {
+      "id": "R4-F4",
+      "kind": "hypothesis",
+      "metric": "learning value of the frozen design point",
+      "observed": "six rounds remain; composition stable",
+      "interpretation": "Further reweighting without a training readout would turn the corpus into an uninterpretable moving target; the remaining rounds should keep the frozen design point and let the final audit/report identify what needs a training experiment.",
+      "confidence": 0.6
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R4-D1",
+      "action": "accept",
+      "target": {
+        "round": 4
+      },
+      "change": {
+        "acceptance": "accept all 8192 verified rows as planned"
+      },
+      "reason": "No defects; composition stable; freeze the design point for rounds 4-8.",
+      "evidence_refs": [
+        "R4-F1",
+        "R4-F2",
+        "R4-F3"
+      ],
+      "expected_effect": "pool 32,768 rows at frozen composition",
+      "confidence": 0.85
+    }
+  ],
+  "proposals": [],
+  "unresolved": [
+    {
+      "question": "Does the frozen corpus composition actually help any model?",
+      "why_not_settled": "training readout required; not a data-review question."
+    }
+  ],
+  "non_claims": [
+    "No learning-value claim; metrics are materialisation checks."
+  ]
+}

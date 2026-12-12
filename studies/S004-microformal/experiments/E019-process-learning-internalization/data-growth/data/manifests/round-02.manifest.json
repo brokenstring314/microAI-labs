@@ -1,0 +1,338 @@
+{
+  "round": 2,
+  "status": "accepted",
+  "rows": 8192,
+  "pool_after": 16384,
+  "sha256": "88dea934a9af1382ad20895ff11c5672981a3e7a7225e88eca9b8e2e7cc55eba",
+  "rows_sha256": "617b2fcebb2344d74b95213ecd4944ce328f7ee91a6da9754b757959d0a97176",
+  "candidate_sha256": "8853ab10a609913570a5baf43a48c049797228d3b831896d7dd99103c3f8f648",
+  "verification_sha256": "0d92e3f0965e97f5f0fb8d72eb81cc1f29501fc0621a050624ccf27b58528aa2",
+  "audit_sha256": "efb770c9746af25db9298ebd036e195ae91bdf334211695b5923c765c017a4aa",
+  "packet_sha256": "70db2283e90b8cec431a36c1d4f570fa348034e4208f5afc996b96e91d4b4618",
+  "review_sha256": "47c2e8aca5f0ed7d0f749739226ad7b05280edebed4563cdcdb0acb776750057",
+  "proposals_sha256": "e77468c3fcc7164d093d3668bff853bafa7e453356020ae33041839436761f54",
+  "decision_sha256": "d45990263a02323c9217801386ca483d3d6819b250c7f1fa7d95232673f1f730",
+  "plan_sha256": "ec30b2742ad1cdc728a931a4877bba51e6eef796568adda40f37423a3ce4785e",
+  "plan_identity_sha256": "2de737bd493140fcf0f36b49ebc11ab020aa2cb5fb23da2adf7723c12b48f4cd",
+  "strategy_library_version": 3,
+  "strategy_library_sha256": "504de2693dc6bb0f8d89575dd81189bfdbb3e7f8a1794c98b7501faf8a31a5a1",
+  "generation_library_version": 2,
+  "generation_library_snapshot_sha256": "11a29c97d1342853088b5dd3c56939e84e383f337b47ef5bfadb97b063b2a286",
+  "generation_config_snapshot_sha256": "e169975f8200d1fd7b4f557b0bb906cd781c16e85851813bb730c0d22f7a84d9",
+  "config_sha256": "e169975f8200d1fd7b4f557b0bb906cd781c16e85851813bb730c0d22f7a84d9",
+  "generator_version": "dg-gen-1.0.0",
+  "verifier_version": "verify-1.0.0",
+  "verification": {
+    "checked": 9421,
+    "passed": 9421,
+    "failed": 0,
+    "rejected_by_selfcheck": 0,
+    "duplicate_against_pool": 6
+  },
+  "acceptance": {
+    "target": 8192,
+    "eligible_after_filters": 9415,
+    "rejected_by_filters": 0,
+    "task_fill": {
+      "COPY": {
+        "planned": 2048,
+        "accepted": 2048,
+        "shortfall": 0
+      },
+      "REPEAT": {
+        "planned": 2048,
+        "accepted": 2048,
+        "shortfall": 0
+      },
+      "CONCAT": {
+        "planned": 2048,
+        "accepted": 2048,
+        "shortfall": 0
+      },
+      "AX1": {
+        "planned": 2048,
+        "accepted": 2048,
+        "shortfall": 0
+      }
+    },
+    "filters": {
+      "reject_cells": [],
+      "reject_strategy_ids": [],
+      "reject_ids": []
+    },
+    "selfcheck_rejections": []
+  },
+  "generation_strategy_cell_rows": {
+    "COPY": {
+      "DG-S01": {
+        "COPY/S": 120,
+        "COPY/M": 119,
+        "COPY/L": 119,
+        "COPY/XL": 119
+      },
+      "DG-S04": {
+        "COPY/S": 119,
+        "COPY/M": 119,
+        "COPY/L": 119,
+        "COPY/XL": 119
+      },
+      "DG-S05": {
+        "COPY/S": 119,
+        "COPY/M": 119,
+        "COPY/L": 119,
+        "COPY/XL": 119
+      },
+      "DG-S06": {
+        "COPY/XL": 143
+      },
+      "DG-S08": {
+        "COPY/S": 119,
+        "COPY/M": 119,
+        "COPY/L": 119,
+        "COPY/XL": 119
+      }
+    },
+    "REPEAT": {
+      "DG-S01": {
+        "REPEAT/S": 120,
+        "REPEAT/M": 119,
+        "REPEAT/L": 119,
+        "REPEAT/XL": 119
+      },
+      "DG-S04": {
+        "REPEAT/S": 119,
+        "REPEAT/M": 119,
+        "REPEAT/L": 119,
+        "REPEAT/XL": 119
+      },
+      "DG-S05": {
+        "REPEAT/S": 119,
+        "REPEAT/M": 119,
+        "REPEAT/L": 119,
+        "REPEAT/XL": 119
+      },
+      "DG-S06": {
+        "REPEAT/XL": 143
+      },
+      "DG-S08": {
+        "REPEAT/S": 119,
+        "REPEAT/M": 119,
+        "REPEAT/L": 119,
+        "REPEAT/XL": 119
+      }
+    },
+    "CONCAT": {
+      "DG-S02": {
+        "CONCAT/S/equal": 14,
+        "CONCAT/S/contained_xy": 42,
+        "CONCAT/S/contained_yx": 42,
+        "CONCAT/S/overlap_prefix": 33,
+        "CONCAT/S/overlap_suffix": 33,
+        "CONCAT/S/disjoint": 61,
+        "CONCAT/M/equal": 14,
+        "CONCAT/M/contained_xy": 42,
+        "CONCAT/M/contained_yx": 42,
+        "CONCAT/M/overlap_prefix": 33,
+        "CONCAT/M/overlap_suffix": 33,
+        "CONCAT/M/disjoint": 61,
+        "CONCAT/L/equal": 14,
+        "CONCAT/L/contained_xy": 42,
+        "CONCAT/L/contained_yx": 42,
+        "CONCAT/L/overlap_prefix": 33,
+        "CONCAT/L/overlap_suffix": 33,
+        "CONCAT/L/disjoint": 61,
+        "CONCAT/XL/equal": 14,
+        "CONCAT/XL/contained_xy": 42,
+        "CONCAT/XL/contained_yx": 41,
+        "CONCAT/XL/overlap_prefix": 33,
+        "CONCAT/XL/overlap_suffix": 33,
+        "CONCAT/XL/disjoint": 61
+      },
+      "DG-S04": {
+        "CONCAT/S/equal": 21,
+        "CONCAT/S/contained_xy": 21,
+        "CONCAT/S/contained_yx": 21,
+        "CONCAT/S/overlap_prefix": 21,
+        "CONCAT/S/overlap_suffix": 21,
+        "CONCAT/S/disjoint": 21,
+        "CONCAT/M/equal": 21,
+        "CONCAT/M/contained_xy": 21,
+        "CONCAT/M/contained_yx": 21,
+        "CONCAT/M/overlap_prefix": 21,
+        "CONCAT/M/overlap_suffix": 21,
+        "CONCAT/M/disjoint": 21,
+        "CONCAT/L/equal": 21,
+        "CONCAT/L/contained_xy": 21,
+        "CONCAT/L/contained_yx": 21,
+        "CONCAT/L/overlap_prefix": 21,
+        "CONCAT/L/overlap_suffix": 21,
+        "CONCAT/L/disjoint": 21,
+        "CONCAT/XL/equal": 21,
+        "CONCAT/XL/contained_xy": 21,
+        "CONCAT/XL/contained_yx": 20,
+        "CONCAT/XL/overlap_prefix": 20,
+        "CONCAT/XL/overlap_suffix": 20,
+        "CONCAT/XL/disjoint": 20
+      },
+      "DG-S05": {
+        "CONCAT/S/equal": 25,
+        "CONCAT/S/contained_xy": 25,
+        "CONCAT/S/contained_yx": 25,
+        "CONCAT/S/overlap_prefix": 25,
+        "CONCAT/S/overlap_suffix": 25,
+        "CONCAT/M/equal": 25,
+        "CONCAT/M/contained_xy": 25,
+        "CONCAT/M/contained_yx": 25,
+        "CONCAT/M/overlap_prefix": 25,
+        "CONCAT/M/overlap_suffix": 25,
+        "CONCAT/L/equal": 25,
+        "CONCAT/L/contained_xy": 25,
+        "CONCAT/L/contained_yx": 25,
+        "CONCAT/L/overlap_prefix": 25,
+        "CONCAT/L/overlap_suffix": 25,
+        "CONCAT/XL/equal": 25,
+        "CONCAT/XL/contained_xy": 25,
+        "CONCAT/XL/contained_yx": 25,
+        "CONCAT/XL/overlap_prefix": 25,
+        "CONCAT/XL/overlap_suffix": 24
+      },
+      "DG-S06": {
+        "CONCAT/XL/equal": 25,
+        "CONCAT/XL/contained_xy": 25,
+        "CONCAT/XL/contained_yx": 25,
+        "CONCAT/XL/overlap_prefix": 25,
+        "CONCAT/XL/overlap_suffix": 25,
+        "CONCAT/XL/disjoint": 25
+      }
+    },
+    "AX1": {
+      "DG-S03": {
+        "AX1/S/a-a": 0,
+        "AX1/S/a-c": 158,
+        "AX1/S/c-a": 16,
+        "AX1/S/c-c": 16,
+        "AX1/M/c-a": 95,
+        "AX1/M/c-c": 95,
+        "AX1/L/c-a": 79,
+        "AX1/L/c-c": 79,
+        "AX1/XL/c-a": 51,
+        "AX1/XL/c-c": 51
+      },
+      "DG-S04": {
+        "AX1/S/a-c": 92,
+        "AX1/M/c-a": 92,
+        "AX1/M/c-c": 92,
+        "AX1/L/c-a": 91,
+        "AX1/L/c-c": 91,
+        "AX1/XL/c-a": 91,
+        "AX1/XL/c-c": 91
+      },
+      "DG-S06": {
+        "AX1/XL/c-a": 96,
+        "AX1/XL/c-c": 96
+      },
+      "DG-S07": {
+        "AX1/S/a-a": 10,
+        "AX1/S/a-c": 566
+      }
+    }
+  },
+  "task_counts": {
+    "COPY": 2048,
+    "REPEAT": 2048,
+    "CONCAT": 2048,
+    "AX1": 2048
+  },
+  "cell_counts": {
+    "COPY/L": 476,
+    "COPY/M": 476,
+    "COPY/S": 477,
+    "COPY/XL": 619,
+    "REPEAT/L": 476,
+    "REPEAT/M": 476,
+    "REPEAT/S": 477,
+    "REPEAT/XL": 619,
+    "CONCAT/L/contained_xy": 88,
+    "CONCAT/L/contained_yx": 88,
+    "CONCAT/L/disjoint": 82,
+    "CONCAT/L/equal": 60,
+    "CONCAT/L/overlap_prefix": 79,
+    "CONCAT/L/overlap_suffix": 79,
+    "CONCAT/M/contained_xy": 88,
+    "CONCAT/M/contained_yx": 88,
+    "CONCAT/M/disjoint": 82,
+    "CONCAT/M/equal": 60,
+    "CONCAT/M/overlap_prefix": 79,
+    "CONCAT/M/overlap_suffix": 79,
+    "CONCAT/S/contained_xy": 88,
+    "CONCAT/S/contained_yx": 88,
+    "CONCAT/S/disjoint": 82,
+    "CONCAT/S/equal": 60,
+    "CONCAT/S/overlap_prefix": 79,
+    "CONCAT/S/overlap_suffix": 79,
+    "CONCAT/XL/contained_xy": 113,
+    "CONCAT/XL/contained_yx": 111,
+    "CONCAT/XL/disjoint": 106,
+    "CONCAT/XL/equal": 85,
+    "CONCAT/XL/overlap_prefix": 103,
+    "CONCAT/XL/overlap_suffix": 102,
+    "AX1/L/c-a": 170,
+    "AX1/L/c-c": 170,
+    "AX1/M/c-a": 187,
+    "AX1/M/c-c": 187,
+    "AX1/S/a-a": 10,
+    "AX1/S/a-c": 816,
+    "AX1/S/c-a": 16,
+    "AX1/S/c-c": 16,
+    "AX1/XL/c-a": 238,
+    "AX1/XL/c-c": 238
+  },
+  "class_counts": {
+    "COPY.periodic": 700,
+    "COPY.repeated": 892,
+    "COPY.primitive": 454,
+    "COPY.uniform": 2,
+    "REPEAT.periodic": 702,
+    "REPEAT.repeated": 890,
+    "REPEAT.primitive": 454,
+    "REPEAT.uniform": 2,
+    "CONCAT.periodic": 385,
+    "CONCAT.repeated": 1106,
+    "CONCAT.primitive": 557,
+    "AX1.chain_left": 452,
+    "AX1.chain_right": 440,
+    "AX1.mixed": 240,
+    "AX1.balanced": 90,
+    "AX1.atom": 826
+  },
+  "band_counts": {
+    "L": 1768,
+    "M": 1802,
+    "S": 2288,
+    "XL": 2334
+  },
+  "strategy_rows": {
+    "DG-S01": 954,
+    "DG-S04": 2092,
+    "DG-S05": 1451,
+    "DG-S08": 952,
+    "DG-S06": 628,
+    "DG-S02": 899,
+    "DG-S03": 640,
+    "DG-S07": 576
+  },
+  "relation_counts": {
+    "contained_xy": 377,
+    "contained_yx": 375,
+    "disjoint": 352,
+    "equal": 265,
+    "overlap_prefix": 340,
+    "overlap_suffix": 339
+  },
+  "distinct_content": {
+    "distinct": 8192,
+    "max_reuse": 1,
+    "max_reuse_key": "COPY|bdbaabdbaab|"
+  },
+  "created_utc": "2026-12-12T12:58:13.413Z"
+}

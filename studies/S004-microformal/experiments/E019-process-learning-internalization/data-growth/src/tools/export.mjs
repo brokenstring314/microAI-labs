@@ -6,7 +6,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { paths, loadState, readJsonlGzip, roundPaths } from "../pipeline/lib.mjs";
+import { ROOT, paths, loadState, readJsonlGzip, roundPaths } from "../pipeline/lib.mjs";
 import { writeJsonlGzip, ensureDir, sha256Hex, canonicalJson } from "../util.mjs";
 import { isMainModule } from "../pipeline/lib.mjs";
 
@@ -32,17 +32,16 @@ export function exportViews() {
   }));
   const inferencePath = path.join(exportDir, "inference-view.jsonl.gz");
   const supervisionPath = path.join(exportDir, "supervision-view.jsonl.gz");
-  const fullPath = path.join(exportDir, "pool-65536.jsonl.gz");
   writeJsonlGzip(inferencePath, inference);
   writeJsonlGzip(supervisionPath, supervision);
-  writeJsonlGzip(fullPath, rows);
+  const poolPath = path.join(paths().pool, "train-" + rows.length + ".jsonl.gz");
   const manifest = {
     protocol: "E019-DG-1",
-    rows,
+    rows: rows.length,
     files: {
-      inference: { path: inferencePath, sha256: sha256Hex(fs.readFileSync(inferencePath)), note: "id + observation only; no target/metadata" },
-      supervision: { path: supervisionPath, sha256: sha256Hex(fs.readFileSync(supervisionPath)), note: "observation + teacher + features; model input must strip teacher/features" },
-      full: { path: fullPath, sha256: sha256Hex(fs.readFileSync(fullPath)), note: "full accepted records including provenance/hashes" },
+      inference: { path: path.relative(ROOT, inferencePath), sha256: sha256Hex(fs.readFileSync(inferencePath)), note: "id + observation only; no target/metadata" },
+      supervision: { path: path.relative(ROOT, supervisionPath), sha256: sha256Hex(fs.readFileSync(supervisionPath)), note: "observation + teacher + features; model input must strip teacher/features" },
+      full: { path: path.relative(ROOT, poolPath), sha256: sha256Hex(fs.readFileSync(poolPath)), note: "full accepted records including provenance/hashes (canonical frozen pool shard; not duplicated in exports/)" },
     },
     created_utc: new Date().toISOString(),
     non_claims: [

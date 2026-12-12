@@ -1,0 +1,26 @@
+{
+  "decision_version": 1,
+  "round": 3,
+  "decided_by": "Lead-adjudicator (AI data researcher)",
+  "review_sha256": "aafd8be4daf4e962d0604e7a80dbb684efa3c3cdab8e4359a5df9a9aaab97765",
+  "proposals_sha256": null,
+  "reduced_review_reason": null,
+  "accepted_proposals": [],
+  "rejected_proposals": [],
+  "library_version_before": 3,
+  "library_version_after": 3,
+  "config_changes": [],
+  "config_diff_sha256": "635a31c398370288def0de860e4daf62ed8a6fb8eb114097aefe3f51da131fcb",
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Round 4 re-derives the same library-v3 plan; expect near-identical band/edge/strategy composition. Verify a-a <=10/round and all 42 cells.",
+  "rationale": "Accept round 3 with no library change: plan fidelity, uniqueness, band/edge composition and atomic share are stable; the only unmet shortcut expectation (first_match CONCAT 0.346) is a protocol-property residual, not a defect, and further reweighting before any training readout would confound rounds 4-8. Library stays version 3 for round 4.",
+  "patch_sha256": "2828095a10807ba2d4c8420461d81d99547d599bae070d1e26d0095ee6a68440",
+  "created_utc": "2026-12-12T13:00:10.844Z",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value; only training experiments can test that."
+  ]
+}

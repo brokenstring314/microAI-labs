@@ -1,0 +1,84 @@
+{
+  "review_version": 1,
+  "round": 5,
+  "actor": {
+    "role": "AI-reviewer",
+    "implementation": "deepseek-harness-agent",
+    "context": "lead-integrated (round 5, frozen design point)",
+    "reviewed_packet_sha256": "6e379824ac621d1a88d463c03da0c930cce1523fd8bb631bb50e2c2f326bd518"
+  },
+  "verdict": "accept",
+  "findings": [
+    {
+      "id": "R5-F1",
+      "kind": "verified_metric",
+      "metric": "verification + plan fidelity",
+      "observed": "9421 candidates, independent verifier pass 100%, 8192 projected accepted, duplicates 0, plan-fidelity deviations 0",
+      "interpretation": "Round materialised the frozen library-v3 plan exactly.",
+      "confidence": 0.99
+    },
+    {
+      "id": "R5-F2",
+      "kind": "verified_metric",
+      "metric": "band share / edge share",
+      "observed": "S 0.27356, M 0.222778, L 0.21875, XL 0.284912; edge 0.481934",
+      "interpretation": "Composition matches the frozen design point (XL 0.25-0.35, edge ~0.45-0.52); no plan drift.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R5-F3",
+      "kind": "verified_metric",
+      "metric": "relation mix / AX1 atomic / a-a capacity",
+      "observed": "relations {\"contained_xy\":379,\"contained_yx\":376,\"disjoint\":359,\"equal\":232,\"overlap_prefix\":351,\"overlap_suffix\":351}; AX1 atomic share 0.374023; AX1/S/a-a 8 rows; mixed_overlap 0",
+      "interpretation": "Relation factorial and atomic/audit expectations hold; a-a stays within the <=10/round guard; no forbidden mixed_overlap rows.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R5-F4",
+      "kind": "verified_metric",
+      "metric": "shortcut baselines / uniqueness",
+      "observed": "unigram {\"COPY\":0.010182,\"REPEAT\":0.010182,\"CONCAT\":0,\"AX1\":0}; copy_shift {\"COPY\":1,\"REPEAT\":0,\"CONCAT\":0,\"AX1\":0}; first_match {\"COPY\":1,\"REPEAT\":1,\"CONCAT\":0.344081,\"AX1\":0.111489}; content reuse max 1",
+      "interpretation": "Content-blind baselines stay ~0 on content tasks; the retained first_match residuals are the known protocol property (contained/prefix CONCAT; COPY/REPEAT inherent aligned copy), not a round defect.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R5-F5",
+      "kind": "hypothesis",
+      "metric": "learning value at the frozen design point",
+      "observed": "round 5 of a frozen 8-round plan",
+      "interpretation": "Filling the corpus at a stable design point is better for later attribution than continuing to tune without a training readout; any claim about learning value needs a training experiment.",
+      "confidence": 0.6
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R5-D1",
+      "action": "accept",
+      "target": {
+        "round": 5
+      },
+      "change": {
+        "acceptance": "accept all planned verified rows"
+      },
+      "reason": "No defects; composition stable at the frozen design point (library v3); reweighting without a training readout would confound later attribution.",
+      "evidence_refs": [
+        "R5-F1",
+        "R5-F2",
+        "R5-F3",
+        "R5-F4"
+      ],
+      "expected_effect": "pool grows by the planned 8192 rows at stable composition",
+      "confidence": 0.85
+    }
+  ],
+  "proposals": [],
+  "unresolved": [
+    {
+      "question": "Does the frozen corpus help a matched tiny model?",
+      "why_not_settled": "training readout required; this review only certifies materialisation and audits."
+    }
+  ],
+  "non_claims": [
+    "No learning-value claim; met/unmet expectations are materialisation measurements."
+  ]
+}

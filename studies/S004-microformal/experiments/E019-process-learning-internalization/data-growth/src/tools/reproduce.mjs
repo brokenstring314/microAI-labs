@@ -20,7 +20,7 @@ function planSha(plan) {
   return sha256Hex(canonicalJson(plan));
 }
 
-export async function reproduceRound(round) {
+export async function reproduceRound(round, options = {}) {
   const rp = roundPaths(round);
   const snapshotDir = path.join(paths().manifests, "snapshots", rp.tag);
   if (!fs.existsSync(snapshotDir)) throw new Error("missing snapshot for " + rp.tag);
@@ -39,6 +39,7 @@ export async function reproduceRound(round) {
   writeAtomicJsonl(tmpPath, generated.rows);
   const reproducedSha = sha256File(tmpPath);
   fs.unlinkSync(tmpPath);
+  const returnRows = Boolean(options && options.returnRows);
   const expected = readJson(path.join(paths().state)).rounds[String(round)] || {};
   const expectedSha = expected.candidate_sha256 || expected.generated_sha256 || expected.sha256;
   const planMatch = planSha(rePlan) === planSha(plan);
@@ -49,6 +50,7 @@ export async function reproduceRound(round) {
     expected_candidate_sha256: expectedSha || null,
     match: expectedSha ? reproducedSha === expectedSha && planMatch : null,
     reproduced_rows: generated.rows.length,
+    rows: returnRows ? generated.rows : null,
   };
 }
 

@@ -1,0 +1,3941 @@
+{
+  "config": {
+    "config_id": "BLANK-CONCAT-EQUAL",
+    "protocol": "E019-DG-1",
+    "description": "Hold out CONCAT equal-relation exposure (X=Y, the most copy-friendly relation); substitute overlap/disjoint relations matched on X band. Tests whether repeated-operand CONCAT rows create a copy shortcut that crowds out content comparison.",
+    "held_out_tags": [],
+    "task_scope": [
+      "CONCAT"
+    ],
+    "match_on": [
+      "task",
+      "band_x"
+    ],
+    "substitute_cells": [
+      "CONCAT/*/contained_xy",
+      "CONCAT/*/contained_yx",
+      "CONCAT/*/overlap_prefix",
+      "CONCAT/*/overlap_suffix",
+      "CONCAT/*/disjoint"
+    ],
+    "substitute_tags_forbidden": [],
+    "size": 8192,
+    "tolerance": {
+      "task_count_max_abs_deviation": 0,
+      "band_count_max_abs_deviation": 0
+    },
+    "status": "registered_not_generated",
+    "held_out_features": {
+      "task": [
+        "CONCAT"
+      ],
+      "relation_class": [
+        "equal"
+      ]
+    }
+  },
+  "result": {
+    "config_id": "BLANK-CONCAT-EQUAL",
+    "description": "Hold out CONCAT equal-relation exposure (X=Y, the most copy-friendly relation); substitute overlap/disjoint relations matched on X band. Tests whether repeated-operand CONCAT rows create a copy shortcut that crowds out content comparison.",
+    "protocol": "E019-DG-1",
+    "partition": "data/blanking/blank-concat-equal",
+    "never_mixed_into": "core-pool",
+    "size": 8192,
+    "requested_size": 8192,
+    "source_rows": 8192,
+    "source_pool_rows": 65536,
+    "removed": [
+      {
+        "id": "dg-r01-004943",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004944",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004945",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004946",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004948",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004949",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004950",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004951",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004953",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004954",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004955",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004957",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004958",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004959",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004960",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004961",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004962",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004963",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004964",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004965",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004966",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004968",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004969",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004970",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004971",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004973",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004974",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004975",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004976",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004977",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004978",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004979",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004980",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004981",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004982",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004984",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004985",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004986",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004987",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004988",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004989",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004990",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004991",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004993",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004994",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004995",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004996",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004997",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-004999",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005000",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005001",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005002",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005004",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005005",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005006",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005007",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005009",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005010",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005011",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005012",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005013",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005014",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005015",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005016",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005384",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005385",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005386",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005387",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005389",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005390",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005391",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005392",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005394",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005395",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005396",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005398",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005399",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005400",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005401",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005402",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005403",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005404",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005405",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005406",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005407",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005409",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005410",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005411",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005412",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005413",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005414",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005415",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005416",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005417",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005418",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005419",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005420",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005421",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005422",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005423",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005424",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005426",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005427",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005429",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005430",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005431",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005432",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005433",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005434",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005436",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005437",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005438",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005439",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005440",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005442",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005443",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005444",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005445",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005446",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005448",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005449",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005450",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005451",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005452",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005454",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005455",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005456",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005457",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005458",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005830",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005831",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005832",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005833",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005834",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005836",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005837",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005838",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005839",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005840",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005841",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005842",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005844",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005845",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005846",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005847",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005848",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005850",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005851",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005852",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005853",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005854",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005855",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005856",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005857",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005859",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005860",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005861",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005862",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005863",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005864",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005865",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005866",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005868",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005869",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005870",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005871",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005872",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005873",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005875",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005876",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005877",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005878",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005879",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005880",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005881",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005882",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005883",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005884",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005885",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005886",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005887",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005888",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005889",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005892",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005893",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005894",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005895",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005896",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005897",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005898",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005899",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005900",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005901",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-005902",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006568",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006569",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006570",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006572",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006573",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006575",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006576",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006578",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006579",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006580",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006581",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006582",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006583",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006584",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006585",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006586",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006587",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006588",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006589",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006590",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006591",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006592",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006594",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006595",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006596",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006597",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006599",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006600",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006601",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006602",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006603",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006604",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006605",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006606",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006608",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006609",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006610",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006611",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006612",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006613",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006614",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006615",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006617",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006618",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006619",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006621",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006622",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006623",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006625",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006626",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006627",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006629",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006630",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006631",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006632",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006633",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006634",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006635",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006636",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006637",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006638",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006639",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006640",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006641",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006642",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006643",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006644",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006645",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006646",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006647",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006648",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006649",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006650",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006651",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006652",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006653",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006656",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006657",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006658",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006659",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006660",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006661",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006662",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006663",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006664",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006665",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006666",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006667",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006668",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006671",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006672",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006673",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006674",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006675",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006676",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006677",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006678",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006679",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006680",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006681",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006682",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006685",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006686",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006687",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006688",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006689",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006690",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006691",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006692",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006693",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006694",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006696",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006697",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006698",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006699",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006700",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006701",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006702",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006703",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006704",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006705",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006707",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006708",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006709",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006710",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006711",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006712",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006713",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006714",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006715",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006716",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006718",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006719",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006720",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006721",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006722",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006723",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006724",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006725",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006726",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006729",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006730",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006731",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006732",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006733",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006734",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006735",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006736",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      },
+      {
+        "id": "dg-r01-006737",
+        "tags": [
+          "feature:task",
+          "feature:relation_class"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "id": "bk-blank-concat-equal-000001",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000002",
+        "cell": "CONCAT/L/disjoint"
+      },
+      {
+        "id": "bk-blank-concat-equal-000003",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000004",
+        "cell": "CONCAT/L/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000005",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000006",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000007",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000008",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000009",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000010",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000011",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000012",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000013",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000014",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000015",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000016",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000017",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000018",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000019",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000020",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000021",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000022",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000023",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000024",
+        "cell": "CONCAT/L/disjoint"
+      },
+      {
+        "id": "bk-blank-concat-equal-000025",
+        "cell": "CONCAT/L/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000026",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000027",
+        "cell": "CONCAT/L/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000028",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000029",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000030",
+        "cell": "CONCAT/L/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000031",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000032",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000033",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000034",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000035",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000036",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000037",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000038",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000039",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000040",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000041",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000042",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000043",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000044",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000045",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000046",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000047",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000048",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000049",
+        "cell": "CONCAT/L/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000050",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000051",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000052",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000053",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000054",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000055",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000056",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000057",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000058",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000059",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000060",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000061",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000062",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000063",
+        "cell": "CONCAT/L/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000064",
+        "cell": "CONCAT/L/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000065",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000066",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000067",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000068",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000069",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000070",
+        "cell": "CONCAT/M/overlap_suffix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000071",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000072",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000073",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000074",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000075",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000076",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000077",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000078",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000079",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000080",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000081",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000082",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000083",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000084",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000085",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000086",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000087",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000088",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000089",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000090",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000091",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000092",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000093",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000094",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000095",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000096",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000097",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000098",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000099",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000100",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000101",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000102",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000103",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000104",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000105",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000106",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000107",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000108",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000109",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000110",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000111",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000112",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000113",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000114",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000115",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000116",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000117",
+        "cell": "CONCAT/M/overlap_suffix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000118",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000119",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000120",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000121",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000122",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000123",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000124",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000125",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000126",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000127",
+        "cell": "CONCAT/M/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000128",
+        "cell": "CONCAT/M/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000129",
+        "cell": "CONCAT/M/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000130",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000131",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000132",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000133",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000134",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000135",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000136",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000137",
+        "cell": "CONCAT/S/overlap_suffix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000138",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000139",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000140",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000141",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000142",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000143",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000144",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000145",
+        "cell": "CONCAT/S/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000146",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000147",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000148",
+        "cell": "CONCAT/S/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000149",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000150",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000151",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000152",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000153",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000154",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000155",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000156",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000157",
+        "cell": "CONCAT/S/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000158",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000159",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000160",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000161",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000162",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000163",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000164",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000165",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000166",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000167",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000168",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000169",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000170",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000171",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000172",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000173",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000174",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000175",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000176",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000177",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000178",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000179",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000180",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000181",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000182",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000183",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000184",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000185",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000186",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000187",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000188",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000189",
+        "cell": "CONCAT/S/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000190",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000191",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000192",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000193",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000194",
+        "cell": "CONCAT/S/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000195",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000196",
+        "cell": "CONCAT/XL/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000197",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000198",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000199",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000200",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000201",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000202",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000203",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000204",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000205",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000206",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000207",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000208",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000209",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000210",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000211",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000212",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000213",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000214",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000215",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000216",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000217",
+        "cell": "CONCAT/XL/overlap_suffix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000218",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000219",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000220",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000221",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000222",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000223",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000224",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000225",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000226",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000227",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000228",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000229",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000230",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000231",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000232",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000233",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000234",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000235",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000236",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000237",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000238",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000239",
+        "cell": "CONCAT/XL/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000240",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000241",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000242",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000243",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000244",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000245",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000246",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000247",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000248",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000249",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000250",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000251",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000252",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000253",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000254",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000255",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000256",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000257",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000258",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000259",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000260",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000261",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000262",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000263",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000264",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000265",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000266",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000267",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000268",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000269",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000270",
+        "cell": "CONCAT/XL/contained_yx"
+      },
+      {
+        "id": "bk-blank-concat-equal-000271",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000272",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000273",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000274",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000275",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000276",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000277",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000278",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000279",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000280",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000281",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000282",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000283",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000284",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000285",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000286",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000287",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000288",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000289",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000290",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000291",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000292",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000293",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000294",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000295",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000296",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000297",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000298",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000299",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000300",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000301",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000302",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000303",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000304",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000305",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000306",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000307",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000308",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000309",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000310",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000311",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000312",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000313",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000314",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000315",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000316",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000317",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000318",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000319",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000320",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000321",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000322",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000323",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000324",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000325",
+        "cell": "CONCAT/XL/overlap_suffix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000326",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000327",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000328",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000329",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000330",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000331",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000332",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000333",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000334",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000335",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000336",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000337",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000338",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000339",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000340",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000341",
+        "cell": "CONCAT/XL/overlap_prefix"
+      },
+      {
+        "id": "bk-blank-concat-equal-000342",
+        "cell": "CONCAT/XL/contained_xy"
+      },
+      {
+        "id": "bk-blank-concat-equal-000343",
+        "cell": "CONCAT/XL/overlap_prefix"
+      }
+    ],
+    "held_out_tag_residual": 0,
+    "task_count": {
+      "COPY": 2048,
+      "REPEAT": 2047,
+      "CONCAT": 2049,
+      "AX1": 2048
+    },
+    "band_count": {
+      "S": 2224,
+      "M": 1767,
+      "L": 1736,
+      "XL": 2465
+    },
+    "tolerance_ok": true,
+    "tolerance": {
+      "task_count_max_abs_deviation": 0,
+      "band_count_max_abs_deviation": 0
+    },
+    "task_deviation": {
+      "COPY": {
+        "baseline": 2048,
+        "variant": 2048,
+        "abs_deviation": 0
+      },
+      "REPEAT": {
+        "baseline": 2047,
+        "variant": 2047,
+        "abs_deviation": 0
+      },
+      "CONCAT": {
+        "baseline": 2049,
+        "variant": 2049,
+        "abs_deviation": 0
+      },
+      "AX1": {
+        "baseline": 2048,
+        "variant": 2048,
+        "abs_deviation": 0
+      }
+    },
+    "band_deviation": {
+      "S": {
+        "baseline": 2224,
+        "variant": 2224,
+        "abs_deviation": 0
+      },
+      "M": {
+        "baseline": 1767,
+        "variant": 1767,
+        "abs_deviation": 0
+      },
+      "L": {
+        "baseline": 1736,
+        "variant": 1736,
+        "abs_deviation": 0
+      },
+      "XL": {
+        "baseline": 2465,
+        "variant": 2465,
+        "abs_deviation": 0
+      }
+    },
+    "expected_band_shift": {},
+    "removed_count": 343,
+    "added_count": 343,
+    "unmatched_slots": [],
+    "substitute_cells": [
+      "CONCAT/*/contained_xy",
+      "CONCAT/*/contained_yx",
+      "CONCAT/*/overlap_prefix",
+      "CONCAT/*/overlap_suffix",
+      "CONCAT/*/disjoint"
+    ],
+    "match_on": [
+      "task",
+      "band_x"
+    ],
+    "held_out_tags": [],
+    "held_out_features": {
+      "task": [
+        "CONCAT"
+      ],
+      "relation_class": [
+        "equal"
+      ]
+    },
+    "task_scope": [
+      "CONCAT"
+    ],
+    "strategy_id": "BLANK-BLANK-CONCAT-EQUAL",
+    "materialized_by": "deterministic-eval-materializer",
+    "warnings": [],
+    "manifest_sha256": "b7e294ba893b88c53608774bec7893b34042fec21a75cb1ea7c40bce0591b3a9"
+  },
+  "audit": {
+    "config_id": "BLANK-CONCAT-EQUAL",
+    "size": 8192,
+    "removed_count": 343,
+    "added_count": 343,
+    "held_out_tag_residual": 0,
+    "task_count": {
+      "COPY": 2048,
+      "REPEAT": 2047,
+      "CONCAT": 2049,
+      "AX1": 2048
+    },
+    "band_count": {
+      "S": 2224,
+      "M": 1767,
+      "L": 1736,
+      "XL": 2465
+    },
+    "tolerance_ok": true,
+    "partition": "data/blanking/blank-concat-equal",
+    "never_mixed_into": "core-pool",
+    "manifest_sha256": "b7e294ba893b88c53608774bec7893b34042fec21a75cb1ea7c40bce0591b3a9"
+  }
+}

@@ -70,6 +70,9 @@ export async function adjudicate(round, patchPath, { dryRun }) {
     throw new Error("accepted proposals but proposals.json missing");
   }
 
+  const noLibraryChange = Boolean(patch.no_library_change) && !(patch.strategy_updates || []).length
+    && !(patch.new_strategies || []).length && !(patch.retire_strategies || []).length
+    && !(patch.library_set || []).length && !patch.round_override;
   const before = JSON.parse(JSON.stringify(library));
   const strategyIndex = new Map(library.strategies.map((s, i) => [s.strategy_id, i]));
 
@@ -116,10 +119,10 @@ export async function adjudicate(round, patchPath, { dryRun }) {
     }
   }
 
-  library.library_version = library.library_version + 1;
+  if (!noLibraryChange) library.library_version = library.library_version + 1;
   library.updated_utc = utcNow();
   library.history = library.history || [];
-  library.history.push({
+  if (!noLibraryChange) library.history.push({
     library_version: library.library_version,
     round,
     change: patch.evolution_summary || ("Adjudicated round " + round + " changes"),
@@ -156,10 +159,11 @@ export async function adjudicate(round, patchPath, { dryRun }) {
     return { dry_run: true, library_version_before: before.library_version, library_version_after: library.library_version, decision, diff: libraryDiff };
   }
 
-  writeAtomicJson(path.join(ROOT, "strategies", "library.json"), library);
+  if (!noLibraryChange) writeAtomicJson(path.join(ROOT, "strategies", "library.json"), library);
   writeAtomicJson(rp.decisionJson, decision);
 
   // Append the strategy-evolution entry (human-readable record, Lead-owned file).
+  if (!noLibraryChange) {
   const evoPath = path.join(ROOT, "STRATEGY_EVOLUTION.md");
   const entry = [
     "",
@@ -176,6 +180,7 @@ export async function adjudicate(round, patchPath, { dryRun }) {
     "",
   ].join("\n");
   fs.appendFileSync(evoPath, entry, "utf8");
+  }
 
   // Preview the next round's plan with the updated library (may import the generator module).
   let planPreview = null;

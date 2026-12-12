@@ -149,5 +149,6 @@
     "This review is not evidence of improved learning; it records materialisation measurements only.",
     "Unmet expectations (CONCAT first_match, AX1 first_match) are tracked, not hidden.",
     "The AX1 length-3 absence is a disclosed capacity exception, not a silent drop."
-  ]
+  ],
+  "adjudication_note": "DP-5 first proposed as matched contrast pairs; the generator has no contrast-pair mode, so the Lead accepted it as the implementable DG-S09 relation-diversity CONCAT core. The contrast-pair hypothesis is recorded as unresolved, not claimed."
 }

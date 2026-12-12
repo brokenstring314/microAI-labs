@@ -1,0 +1,26 @@
+{
+  "decision_version": 1,
+  "round": 8,
+  "decided_by": "Lead-adjudicator (AI data researcher)",
+  "review_sha256": "0216c43d8dcc527ae90099f411403f1d902dad0767350c4ca60a67b3b5637d17",
+  "proposals_sha256": "ff2b2560cc1c733d67e8ea9681f16d298f5e9e329e90ee2d4ca89da95f74d2b0",
+  "reduced_review_reason": null,
+  "accepted_proposals": [],
+  "rejected_proposals": [],
+  "library_version_before": 3,
+  "library_version_after": 3,
+  "config_changes": [],
+  "config_diff_sha256": "635a31c398370288def0de860e4daf62ed8a6fb8eb114097aefe3f51da131fcb",
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Final round; run finalize and final audits.",
+  "rationale": "Accept round 8 with no library change: verified 100%, plan-faithful, uniqueness clean, composition at the frozen design point. Library stays version 3.",
+  "patch_sha256": "1502158435cc0fbabcf4ec29a0f1895411e4910501e9953505155b7712f04f20",
+  "created_utc": "2026-12-12T13:11:50.304Z",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value."
+  ]
+}

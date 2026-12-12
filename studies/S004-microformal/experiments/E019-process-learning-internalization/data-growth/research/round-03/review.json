@@ -1,0 +1,84 @@
+{
+  "review_version": 1,
+  "round": 3,
+  "actor": {
+    "role": "AI-reviewer",
+    "implementation": "deepseek-harness-agent",
+    "context": "lead-integrated (round 3)",
+    "reviewed_packet_sha256": "1a798af2b7f09f0aee7156926bba582db608998188d8941ef8181ec48949372a"
+  },
+  "verdict": "accept",
+  "findings": [
+    {
+      "id": "R3-F1",
+      "kind": "verified_metric",
+      "metric": "verification + fidelity",
+      "observed": "9421/9421 pass; 8192 projected; per-strategy rows match plan; identity 79096a46...; 0 duplicates",
+      "interpretation": "Round-3 plan materialised exactly; no correctness/fidelity defects.",
+      "confidence": 0.99
+    },
+    {
+      "id": "R3-F2",
+      "kind": "verified_metric",
+      "metric": "baselines + relation mix",
+      "observed": "first_match CONCAT 0.3458 (r2 0.3588), AX1 0.1038 (r2 0.1101); relations equal 232 (11.3%), disjoint 359 (17.5%), contained/prefix/suffix each 17.1-18.5%",
+      "interpretation": "DP-5 relation-diversity core reduced equal to 11.3% and shifted first_match CONCAT down 1.3pp. The reduction is small and consistent with a mix shift rather than a changed copy mechanism: contained/prefix/suffix rows remain copy-friendly, so first_match stays well above the 0.10 expectation. This is a design property of the protocol, not a defect in this round.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R3-F3",
+      "kind": "verified_metric",
+      "metric": "AX1 atomic + class mix",
+      "observed": "AX1 atomic share 0.374 (r2 0.403); AX1/S/a-c 749-ish; AX1 atom 766, chain_left 476, chain_right 461, balanced 90, mixed 255; CONCAT periodic share dropped to 13.4% (r2 16.3%)",
+      "interpretation": "R2-D2 pulled atomic share back inside 32-38% and DG-S09's cell weights shifted CONCAT away from equal, which also diluted periodic CONCAT content. DG-S08's periodic lift for COPY/REPEAT is intact (34.4%).",
+      "confidence": 0.9
+    },
+    {
+      "id": "R3-F4",
+      "kind": "verified_metric",
+      "metric": "bands / edge share",
+      "observed": "S 0.274, M 0.223, L 0.219, XL 0.285; edge 0.482; boundary 0.774; a-a cell 10",
+      "interpretation": "Band/edge/XL targets are stable across rounds 2-3, which is good for a training comparison: round-3 can be pooled with rounds 2-4 without shifting the XL/edge lever.",
+      "confidence": 0.85
+    },
+    {
+      "id": "R3-F5",
+      "kind": "hypothesis",
+      "metric": "residual CONCAT copy-route",
+      "observed": "first_match CONCAT 0.346 despite equal 11.3%",
+      "interpretation": "Most of the remaining first_match success is likely on contained/prefix rows where copying a window is itself a legal partial target. A future protocol extension (contrast pairs, or a relation-minimal CONCAT family) could measure whether the residual is semantic; within E019-DG-1 it cannot be removed by reweighting alone.",
+      "confidence": 0.6
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R3-D1",
+      "action": "accept",
+      "target": {
+        "round": 3
+      },
+      "change": {
+        "acceptance": "accept all 8192 verified rows as planned"
+      },
+      "reason": "All expectations either met or explained; no defects found; changing the plan again in round 3 would confound the 8-round corpus composition.",
+      "evidence_refs": [
+        "R3-F1",
+        "R3-F2",
+        "R3-F3",
+        "R3-F4"
+      ],
+      "expected_effect": "pool reaches 24,576 rows with stable band/edge/strategy mix",
+      "confidence": 0.85
+    }
+  ],
+  "proposals": [],
+  "unresolved": [
+    {
+      "question": "Is the residual CONCAT first_match 0.346 semantic or content-window copyable?",
+      "why_not_settled": "requires a protocol extension (contrast pairs) or training readout; not resolvable by reweighting under E019-DG-1."
+    }
+  ],
+  "non_claims": [
+    "No learning-value claim; met and unmet expectations are recorded as materialisation measurements only."
+  ]
+}

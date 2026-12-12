@@ -1,0 +1,28 @@
+{
+  "decision_version": 1,
+  "round": 2,
+  "decided_by": "Lead-adjudicator (AI data researcher)",
+  "review_sha256": "47c2e8aca5f0ed7d0f749739226ad7b05280edebed4563cdcdb0acb776750057",
+  "proposals_sha256": "e77468c3fcc7164d093d3668bff853bafa7e453356020ae33041839436761f54",
+  "reduced_review_reason": null,
+  "accepted_proposals": [
+    "DP-5"
+  ],
+  "rejected_proposals": [],
+  "library_version_before": 2,
+  "library_version_after": 3,
+  "config_changes": [],
+  "config_diff_sha256": "3c0f135139e27043c7d7e3bca4cdf663436645baed93709d56dda6b69cfa2a55",
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Round 3 plan re-derived from library v3. Verify XL 0.25-0.35, disjoint >=0.15, AX1 atomic 0.32-0.38, a-a <=10/round, AX1/S c-* still feasible (node3 only).",
+  "rationale": "Accept round 2 (9421/9421 verified, plan-conformant, XL 41.2%->28.5%, CONCAT disjoint 11.6%->17.2%, periodic 34.4%). Apply DP-5 as an implementable relation-diversity CONCAT core (the contrast-pair design was dropped because the generator has no pair mode) and pull DG-S07 AX1 share down so atomic share returns to ~35%. Record the pre-generation capacity repair for AX1 node2 formulas (node2 has only 100 distinct formulas corpus-wide) that was necessary to make library v2 generable; it is documented in library history and must carry into the final audit.",
+  "patch_sha256": "a9990f8db09a797583a4dafe21ddccf4a6e99ed999b8f3f4946fec30ac23f8a9",
+  "created_utc": "2026-12-12T12:57:54.706Z",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value; only training experiments can test that."
+  ]
+}

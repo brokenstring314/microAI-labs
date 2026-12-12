@@ -1,0 +1,26 @@
+{
+  "round": 7,
+  "status": "candidates_ready",
+  "candidates": 9421,
+  "verified": 9421,
+  "rejected_by_verifier": 0,
+  "rejected_by_selfcheck": 0,
+  "projected_accept": 8192,
+  "pool_before": 49152,
+  "plan_sha256": "bfac936928fe221271b1825445a9cd7f61d7952cf67bb3e85c78007e7fd13d71",
+  "plan_identity_sha256": "0d388a85a0dec44d57c1dcebbb3fc5d328b69441fa86e9b6d68b77b95a8321e2",
+  "library_version_used": 3,
+  "library_snapshot_sha256": "10ec37a3917f133dc62557fc9d6d7b8ea49518deee265554068cb5cd3ab56ed8",
+  "candidate_sha256": "6196c5f36f07c89ac6c977451820381c83274d270e07cd58f4212d3f23a950fd",
+  "verification_sha256": "c333f01d05c45359086fdff4aec4f5f1b9750be05542c45f3813266cf64d1c98",
+  "audit_sha256": "8a6a064e6623bd748ca91fade3d6cb33a5be961f58993e6c79972f755641413e",
+  "packet_sha256": "69c1ba132b8aab89eb59b6e884a9d7a54956762eaf6164c17f109217b305a108",
+  "timings": {
+    "plan_ms": 30,
+    "generate_ms": 13644,
+    "verify_ms": 1747,
+    "audit_ms": 3058,
+    "total_ms": 20166
+  },
+  "completed_utc": "2026-12-12T13:11:19.485Z"
+}

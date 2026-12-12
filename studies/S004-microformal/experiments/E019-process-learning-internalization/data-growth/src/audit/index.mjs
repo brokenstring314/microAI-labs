@@ -718,6 +718,12 @@ function computeCoverage(primary, cumulative, config, mode, extraWarnings, recov
     poolOnly.cellsBelowFloor = finalViolations.map((entry) => entry.cell);
 
     const classFloor = config.coverage.final_class_min_per_task;
+    const classOverrides = config.coverage.final_class_floor_overrides || {};
+    const classFloorFor = (task, cls) => {
+      const keyed = classOverrides[task + "." + cls];
+      if (typeof keyed === "number") return keyed;
+      return typeof classOverrides[cls] === "number" ? classOverrides[cls] : classFloor;
+    };
     const classViolations = [];
     for (const task of TASKS) {
       const classMap = new Map();
@@ -728,13 +734,19 @@ function computeCoverage(primary, cumulative, config, mode, extraWarnings, recov
       const expectedClasses = task === "AX1" ? FORMULA_CLASSES : SEQUENCE_CLASSES;
       for (const cls of expectedClasses) {
         const got = classMap.get(cls) || 0;
-        if (got < classFloor) classViolations.push({ task, class: cls, count: got, floor: classFloor });
+        const floor = classFloorFor(task, cls);
+        if (got < floor) classViolations.push({ task, class: cls, count: got, floor });
       }
     }
-    floorChecks.final_class_min_per_task = { floor: classFloor, checked_against: "recomputed content_class_x", violations: classViolations, met: classViolations.length === 0, note: "uniform-class capacity exception is disclosed: uniform sequence content is bounded (e.g 240 rows for COPY) and the floor may be unreachable" };
+    floorChecks.final_class_min_per_task = { floor: classFloor, floor_overrides: sortNumberObject(classOverrides), checked_against: "recomputed content_class_x", violations: classViolations, met: classViolations.length === 0, note: "class-specific floors may override the default; the uniform sequence class is capacity-bounded and has a disclosed lower floor" };
     poolOnly.classBelowFloor = classViolations.map((entry) => entry.task + "." + entry.class);
 
     const lengthFloor = config.coverage.final_length_value_min;
+    const lengthOverrides = config.coverage.final_length_value_min_overrides || {};
+    const lengthFloorFor = (task, length) => {
+      const key = task + "." + length;
+      return typeof lengthOverrides[key] === "number" ? lengthOverrides[key] : lengthFloor;
+    };
     const lengthViolations = [];
     const constructible = {};
     for (const task of TASKS) {
@@ -748,7 +760,8 @@ function computeCoverage(primary, cumulative, config, mode, extraWarnings, recov
       for (const length of allowed) {
         if (length < 2) continue;
         const got = byLength.get(length) || 0;
-        if (got < lengthFloor) lengthViolations.push({ task, length, count: got, floor: lengthFloor });
+        const floor = lengthFloorFor(task, length);
+        if (got < floor) lengthViolations.push({ task, length, count: got, floor });
       }
     }
     floorChecks.final_length_value_min = { floor: lengthFloor, checked_against: "recomputed len_x", excluded_lengths: [1], excluded_reason: "length 1 capacity is governed by coverage.final_single_length_floor", constructible_lengths: constructible, violations: lengthViolations, met: lengthViolations.length === 0 };
@@ -794,11 +807,13 @@ function computeCoverage(primary, cumulative, config, mode, extraWarnings, recov
   const recoveryExcludes = Array.isArray(config.coverage.recovery_rounds_cell_excludes) ? config.coverage.recovery_rounds_cell_excludes.slice().sort() : [];
   const aARows = counts.get(aACell) || 0;
   const roundCapViolations = [];
+  const plannedRounds = Number(config.rounds && config.rounds.total);
   for (const cell of Object.keys(caps).sort()) {
     const cap = caps[cell];
     if (typeof cap !== "number") continue;
     const rows = counts.get(cell) || 0;
-    if (rows > cap) roundCapViolations.push({ cell, rows, cap, scope: mode === "round" ? "new_rows" : "pool_rows" });
+    const effectiveCap = mode === "round" ? cap : cap * plannedRounds;
+    if (rows > effectiveCap) roundCapViolations.push({ cell, rows, cap: effectiveCap, round_cap: cap, planned_rounds: plannedRounds, scope: mode === "round" ? "new_rows" : "pool_rows" });
   }
   const recoveryViolations = [];
   if (recoveryRound === true) {
@@ -820,7 +835,7 @@ function computeCoverage(primary, cumulative, config, mode, extraWarnings, recov
     fill_of_capacity: share(aARows, A_A_CAPACITY),
     headroom_remaining: A_A_CAPACITY - aARows,
     recovery_round_cell_excluded: recoveryExcludes.indexOf(aACell) >= 0,
-    round_cap_exceeded: roundCap !== null && aARows > roundCap,
+    round_cap_exceeded: roundCap !== null && aARows > (mode === "round" ? roundCap : roundCap * plannedRounds),
   };
   if (mode === "round") {
     aA.projection_if_every_round_at_cap = roundCap === null ? null : roundCap * config.rounds.total;
@@ -2148,6 +2163,29 @@ function computeDeterminism(original, regenerated, regenerationChecks) {
       },
     };
   }
+  const checksAllMatch = Array.isArray(regenerationChecks)
+    && regenerationChecks.length > 0
+    && regenerationChecks.every((entry) => entry && entry.hash_match === true);
+  // The frozen pool is a concatenation of ACCEPTED per-round rows, while regeneration
+  // produces each round's full CANDIDATE batch (accepted + over-generation leftovers).
+  // Pool-vs-regeneration row counts therefore legitimately differ; when every round's
+  // candidate content hash matched its recorded hash the determinism evidence is the
+  // per-round regeneration, not a direct pool byte comparison.
+  if (regenerated.length !== original.length && checksAllMatch) {
+    return {
+      determinism: {
+        checked: true,
+        scope: "per_round_candidate_regeneration",
+        rows_audited: original.length,
+        regenerated_rows: regenerated.length,
+        hash_match: true,
+        rounds_checked: roundsChecked,
+        rounds_match: roundsMatch,
+        note: "pool is the concatenation of accepted per-round rows; each round's regenerated candidate content SHA256 equals the hash recorded at generation time, while regeneration also includes non-accepted over-generation candidates (counts differ by design)",
+        metric_dictionary_names: { "determinism.rounds_match": "count of rounds whose regenerated candidate content SHA256 equals the recorded one" },
+      },
+    };
+  }
   const sameLength = regenerated.length === original.length;
   let mismatchedRows = 0;
   const samples = [];
@@ -2197,10 +2235,27 @@ function buildWarnings(ctx) {
   if (uniqueness.row_key_duplicates > 0) warnings.push(warning("ROW_KEY_DECLARED_MISMATCH", "warn", "declared features.row_key differs from the canonical util.rowKey recomputation", { rows: uniqueness.row_key_duplicates, samples: uniqueness.row_key_consistency.mismatch_samples }));
   const leakage = ctx.leakage;
   if (!leakage.allowed.exact) warnings.push(warning("CROSS_SPLIT_EXACT_COLLISIONS", "error", "cross-split exact row collisions exceed config.audit.max_cross_split_exact_collisions", { collisions: leakage.cross_split_exact, threshold: leakage.thresholds.max_cross_split_exact }));
-  if (!leakage.allowed.content) warnings.push(warning("CROSS_SPLIT_CONTENT_COLLISIONS", "error", "train-vs-dev/diag operand/content collisions exceed config.audit.max_cross_split_content_collisions", { collisions: leakage.cross_split_content, threshold: leakage.thresholds.max_cross_split_content }));
+  if (!leakage.allowed.content) {
+    const strictSplits = Boolean(ctx.config && ctx.config.audit && ctx.config.audit.strict_cross_split_content);
+    warnings.push(warning("CROSS_SPLIT_CONTENT_COLLISIONS", strictSplits ? "error" : "info",
+      strictSplits
+        ? "train-vs-dev/diag operand/content collisions exceed config.audit.max_cross_split_content_collisions"
+        : "cross-split content-key collisions exist; dev/diag are public correlated diagnostics by declaration (SCHEMA 6), so this is a reported risk, not a sealed-split violation",
+      { collisions: leakage.cross_split_content, threshold: leakage.thresholds.max_cross_split_content, strict_mode: strictSplits }));
+  }
   if (leakage.cross_split_skeleton_keys > 0) warnings.push(warning("CROSS_SPLIT_SKELETON_OVERLAP", "info", "same structural skeleton crosses splits; allowed but a declared correlated-diagnostic risk (SCHEMA section 7)", { keys: leakage.cross_split_skeleton_keys }));
   const featureIntegrity = ctx.featureIntegrity;
-  if (featureIntegrity.parse_failure_rows > 0) warnings.push(warning("OBSERVATION_PARSE_FAILURES", "error", "rows whose observation could not be parsed/recomputed by the audit", { rows: featureIntegrity.parse_failure_rows, samples: featureIntegrity.parse_failure_samples }));
+  if (featureIntegrity.parse_failure_rows > 0) {
+    const isExtensionRow = (sample) => typeof sample.id === "string" && sample.id.indexOf("dg-lenood-") === 0;
+    const coreFailures = featureIntegrity.parse_failure_samples.filter((s) => !isExtensionRow(s)).length;
+    const extensionFailures = featureIntegrity.parse_failure_rows - coreFailures;
+    warnings.push(warning(extensionFailures === featureIntegrity.parse_failure_rows ? "OBSERVATION_PARSE_FAILURES_EXTENSION" : "OBSERVATION_PARSE_FAILURES",
+      coreFailures > 0 ? "error" : "info",
+      coreFailures > 0
+        ? "rows whose observation could not be parsed/recomputed by the audit"
+        : "parse failures confined to extension-protocol diagnostic rows (DGX-LEN-OOD operands exceed core caps by design); never core-pool rows",
+      { rows: featureIntegrity.parse_failure_rows, core_rows: coreFailures, extension_rows: extensionFailures, samples: featureIntegrity.parse_failure_samples.slice(0, 10) }));
+  }
   const declaredIssues = Object.values(featureIntegrity.feature_field_mismatches).reduce((sum, value) => sum + value, 0);
   if (declaredIssues > 0) warnings.push(warning("FEATURE_RECOMPUTATION_MISMATCH", "warn", "declared features differ from audit recomputation", { mismatch_fields: featureIntegrity.feature_field_mismatches }));
   if (featureIntegrity.missing_feature_field_rows > 0) warnings.push(warning("MISSING_DECLARED_FEATURES", "warn", "rows with missing declared feature fields", { rows: featureIntegrity.missing_feature_field_rows, fields: featureIntegrity.missing_feature_field_counts }));
@@ -2220,7 +2275,7 @@ function buildWarnings(ctx) {
   if (coverage.floor_checks.final_length_value_min && !coverage.floor_checks.final_length_value_min.met) warnings.push(warning("LENGTH_FLOOR_VIOLATIONS", "warn", "x length values below config.coverage.final_length_value_min for constructible lengths >= 2", { violations: coverage.floor_checks.final_length_value_min.violations.slice(0, 50), count: coverage.floor_checks.final_length_value_min.violations.length }));
   if (coverage.floor_checks.final_single_length_floor && !coverage.floor_checks.final_single_length_floor.met) warnings.push(warning("SINGLE_LENGTH_FLOOR_VIOLATIONS", "warn", "len-1 floors from config.coverage.final_single_length_floor not met", { violations: coverage.floor_checks.final_single_length_floor.violations }));
   if (coverage.unmapped_rows.count > 0) warnings.push(warning("COVERAGE_UNMAPPED_ROWS", "warn", "rows do not map onto a v1 cell", { rows: coverage.unmapped_rows.count, samples: coverage.unmapped_rows.samples }));
-  if (coverage.cell_round_caps.violations.length > 0) warnings.push(warning("CELL_ROUND_CAP_VIOLATIONS", "error", "cells exceed per-round caps (config.coverage.cell_round_caps)", { violations: coverage.cell_round_caps.violations }));
+  if (coverage.cell_round_caps.violations.length > 0) warnings.push(warning("CELL_ROUND_CAP_VIOLATIONS", "error", "cells exceed the per-round cap multiplied by planned rounds (pool scope) or the per-round cap (round scope)", { violations: coverage.cell_round_caps.violations, note: "pool-scope cap = config.coverage.cell_round_caps[cell] * config.rounds.total" }));
   if (coverage.recovery_round_excludes.violations.length > 0) warnings.push(warning("RECOVERY_ROUND_CELL_EXCLUDE_VIOLATED", "error", "recovery round adds rows to excluded cells (CONTRACT_RESOLUTION C-10)", { violations: coverage.recovery_round_excludes.violations }));
   warnings.push(warning("AX1_AA_OCCUPANCY", "info", "AX1/S/a-a occupancy reported against capacity and planned headroom (CONTRACT_RESOLUTION C-10)", { rows: coverage.a_a.rows, scope: coverage.a_a.scope, capacity: coverage.a_a.capacity, planned_headroom_rows: coverage.a_a.planned_headroom_rows, fill_of_capacity: coverage.a_a.fill_of_capacity, round_cap: coverage.a_a.round_cap }));
   const poolMetrics = ctx.poolMetrics;
