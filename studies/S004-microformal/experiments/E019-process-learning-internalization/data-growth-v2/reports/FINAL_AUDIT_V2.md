@@ -52,12 +52,12 @@ AX1 bands: S 6,144 (37.5%) / M 3,392 (20.7%) / L 3,392 (20.7%) / XL 3,456 (21.1%
 
 ### Operand kinds and cross-task material
 
-| task | formula-operand rows | I-containing operand rows |
+| task | formula-operand rows | rows with `I` in any operand |
 |---|---:|---:|
 | COPY | 6,560 | 6,560 |
 | REPEAT | 6,560 | 6,560 |
 | CONCAT | 6,528 | 6,528 |
-| AX1 | 16,384 | 14,848 |
+| AX1 | 16,384 | 16,284 (14,848 have `I` in X itself; the other 1,436 atomic-X rows have a compound Y containing `I`; 100 atomic-atomic witness rows have no `I`) |
 
 Kinds: formula 36,032 / sequence 29,504. Distinct X content ids: 43,330
 (rows per distinct id 1.5125 — operand reuse is deliberate; see DESIGN).

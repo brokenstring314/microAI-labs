@@ -1,0 +1,3381 @@
+{
+ "protocol": "E019-DG-2",
+ "reviewer": {
+  "implementation": "python",
+  "checker": "review/checker.py",
+  "spec": [
+   "PROTOCOL-V2.md",
+   "SCHEMA-V2.md"
+  ],
+  "independence": "re-implemented from the contract only; data-growth-v2/src was never read or executed"
+ },
+ "generated_utc": "2026-12-12T18:51:20Z",
+ "data_root": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data",
+ "row_verification": {
+  "core": {
+   "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\pool\\train-65536.jsonl.gz",
+   "checked": 65536,
+   "passed": 65536,
+   "failed": 0,
+   "failures_by_reason": {},
+   "failure_samples": [],
+   "duplicate_id_rows": 0,
+   "distinct_ids": 65536,
+   "max_id_multiplicity": 1,
+   "duplicate_row_key_rows": 0,
+   "exact_duplicate_rows": 0,
+   "aggregates": {
+    "rows": 65536,
+    "task_rows": {
+     "COPY": 16384,
+     "REPEAT": 16384,
+     "CONCAT": 16384,
+     "AX1": 16384
+    },
+    "cell_rows": {
+     "AX1/L/balanced": 848,
+     "AX1/L/left": 848,
+     "AX1/L/mixed": 848,
+     "AX1/L/right": 848,
+     "AX1/M/balanced": 848,
+     "AX1/M/left": 848,
+     "AX1/M/mixed": 848,
+     "AX1/M/right": 848,
+     "AX1/S/atom": 1536,
+     "AX1/S/left": 1384,
+     "AX1/S/right": 1384,
+     "AX1/S/single": 1840,
+     "AX1/XL/left": 1152,
+     "AX1/XL/mixed": 1152,
+     "AX1/XL/right": 1152,
+     "CONCAT/L/contained_xy": 680,
+     "CONCAT/L/contained_yx": 680,
+     "CONCAT/L/disjoint": 680,
+     "CONCAT/L/equal": 680,
+     "CONCAT/L/overlap_prefix": 680,
+     "CONCAT/L/overlap_suffix": 680,
+     "CONCAT/M/contained_xy": 688,
+     "CONCAT/M/contained_yx": 680,
+     "CONCAT/M/disjoint": 680,
+     "CONCAT/M/equal": 688,
+     "CONCAT/M/overlap_prefix": 680,
+     "CONCAT/M/overlap_suffix": 680,
+     "CONCAT/S/contained_xy": 688,
+     "CONCAT/S/contained_yx": 688,
+     "CONCAT/S/disjoint": 688,
+     "CONCAT/S/equal": 688,
+     "CONCAT/S/overlap_prefix": 688,
+     "CONCAT/S/overlap_suffix": 688,
+     "CONCAT/XL/contained_xy": 680,
+     "CONCAT/XL/contained_yx": 680,
+     "CONCAT/XL/disjoint": 680,
+     "CONCAT/XL/equal": 680,
+     "CONCAT/XL/overlap_prefix": 680,
+     "CONCAT/XL/overlap_suffix": 680,
+     "COPY/L": 4096,
+     "COPY/M": 4096,
+     "COPY/S": 4096,
+     "COPY/XL": 4096,
+     "REPEAT/L": 4096,
+     "REPEAT/M": 4096,
+     "REPEAT/S": 4096,
+     "REPEAT/XL": 4096
+    },
+    "cells": 47,
+    "min_cell_rows": 680,
+    "band_rows": {
+     "AX1.L": 3392,
+     "AX1.M": 3392,
+     "AX1.S": 6144,
+     "AX1.XL": 3456,
+     "CONCAT.L": 4080,
+     "CONCAT.M": 4096,
+     "CONCAT.S": 4128,
+     "CONCAT.XL": 4080,
+     "COPY.L": 4096,
+     "COPY.M": 4096,
+     "COPY.S": 4096,
+     "COPY.XL": 4096,
+     "REPEAT.L": 4096,
+     "REPEAT.M": 4096,
+     "REPEAT.S": 4096,
+     "REPEAT.XL": 4096
+    },
+    "ax1_structure_rows": {
+     "atom": 1536,
+     "balanced": 1696,
+     "left": 4232,
+     "mixed": 2848,
+     "right": 4232,
+     "single": 1840
+    },
+    "ax1_band_structure_rows": {
+     "L/balanced": 848,
+     "L/left": 848,
+     "L/mixed": 848,
+     "L/right": 848,
+     "M/balanced": 848,
+     "M/left": 848,
+     "M/mixed": 848,
+     "M/right": 848,
+     "S/atom": 1536,
+     "S/left": 1384,
+     "S/right": 1384,
+     "S/single": 1840,
+     "XL/left": 1152,
+     "XL/mixed": 1152,
+     "XL/right": 1152
+    },
+    "ax1_len_x_hist": {
+     "1": 1536,
+     "3": 1840,
+     "5": 2768,
+     "7": 2121,
+     "9": 1271,
+     "11": 854,
+     "13": 886,
+     "15": 1652,
+     "17": 921,
+     "19": 907,
+     "21": 857,
+     "23": 771
+    },
+    "ax1_len_y_hist": {
+     "1": 1248,
+     "3": 1490,
+     "5": 2279,
+     "7": 2512,
+     "9": 1509,
+     "11": 798,
+     "13": 819,
+     "15": 1609,
+     "17": 1029,
+     "19": 1015,
+     "21": 1072,
+     "23": 1004
+    },
+    "concat_relation_rows": {
+     "contained_xy": 2736,
+     "contained_yx": 2728,
+     "disjoint": 2728,
+     "equal": 2736,
+     "overlap_prefix": 2728,
+     "overlap_suffix": 2728
+    },
+    "kind_rows": {
+     "x:formula": 36032,
+     "x:sequence": 29504,
+     "y:formula": 18017,
+     "y:sequence": 14751
+    },
+    "x_formula_rows": {
+     "AX1": 16384,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "formula_operand_rows": {
+     "AX1": 16384,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_operand_rows": {
+     "AX1": 16284,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_x_rows": {
+     "AX1": 14848,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_y_rows": {
+     "AX1": 15136,
+     "CONCAT": 4756
+    },
+    "anchor_rows": {
+     "AX1": 9880,
+     "CONCAT": 4048,
+     "COPY": 1620,
+     "REPEAT": 1620
+    },
+    "distinct_x_content_ids": 43330,
+    "distinct_y_content_ids": 27068,
+    "distinct_x_token_strings": 43320,
+    "distinct_x_token_strings_by_task": {
+     "AX1": 7703,
+     "CONCAT": 12339,
+     "COPY": 16384,
+     "REPEAT": 16384
+    },
+    "distinct_alpha_families_multiset_reading": 32439,
+    "distinct_alpha_families_alt_alpha_first_sequence": 41042,
+    "distinct_alpha_families_declared_recipe": 41124,
+    "distinct_alpha_families_by_task": {
+     "AX1": 12664,
+     "CONCAT": 10728,
+     "COPY": 4561,
+     "REPEAT": 4486
+    }
+   }
+  },
+  "dev": {
+   "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\dev\\dev-512.jsonl.gz",
+   "checked": 512,
+   "passed": 512,
+   "failed": 0,
+   "failures_by_reason": {},
+   "failure_samples": [],
+   "duplicate_id_rows": 0,
+   "distinct_ids": 512,
+   "max_id_multiplicity": 1,
+   "duplicate_row_key_rows": 0,
+   "exact_duplicate_rows": 0,
+   "aggregates": {
+    "rows": 512,
+    "task_rows": {
+     "COPY": 128,
+     "REPEAT": 128,
+     "CONCAT": 128,
+     "AX1": 128
+    },
+    "cell_rows": {
+     "AX1/L/balanced": 16,
+     "AX1/M/left": 16,
+     "AX1/M/right": 16,
+     "AX1/S/atom": 16,
+     "AX1/S/left": 16,
+     "AX1/S/right": 16,
+     "AX1/S/single": 16,
+     "AX1/XL/mixed": 16,
+     "CONCAT/L/contained_xy": 5,
+     "CONCAT/L/contained_yx": 5,
+     "CONCAT/L/disjoint": 5,
+     "CONCAT/L/equal": 5,
+     "CONCAT/L/overlap_prefix": 5,
+     "CONCAT/L/overlap_suffix": 5,
+     "CONCAT/M/contained_xy": 6,
+     "CONCAT/M/contained_yx": 5,
+     "CONCAT/M/disjoint": 5,
+     "CONCAT/M/equal": 6,
+     "CONCAT/M/overlap_prefix": 5,
+     "CONCAT/M/overlap_suffix": 5,
+     "CONCAT/S/contained_xy": 6,
+     "CONCAT/S/contained_yx": 6,
+     "CONCAT/S/disjoint": 6,
+     "CONCAT/S/equal": 6,
+     "CONCAT/S/overlap_prefix": 6,
+     "CONCAT/S/overlap_suffix": 6,
+     "CONCAT/XL/contained_xy": 5,
+     "CONCAT/XL/contained_yx": 5,
+     "CONCAT/XL/disjoint": 5,
+     "CONCAT/XL/equal": 5,
+     "CONCAT/XL/overlap_prefix": 5,
+     "CONCAT/XL/overlap_suffix": 5,
+     "COPY/L": 32,
+     "COPY/M": 32,
+     "COPY/S": 32,
+     "COPY/XL": 32,
+     "REPEAT/L": 32,
+     "REPEAT/M": 32,
+     "REPEAT/S": 32,
+     "REPEAT/XL": 32
+    },
+    "cells": 40,
+    "min_cell_rows": 5,
+    "band_rows": {
+     "AX1.L": 16,
+     "AX1.M": 32,
+     "AX1.S": 64,
+     "AX1.XL": 16,
+     "CONCAT.L": 30,
+     "CONCAT.M": 32,
+     "CONCAT.S": 36,
+     "CONCAT.XL": 30,
+     "COPY.L": 32,
+     "COPY.M": 32,
+     "COPY.S": 32,
+     "COPY.XL": 32,
+     "REPEAT.L": 32,
+     "REPEAT.M": 32,
+     "REPEAT.S": 32,
+     "REPEAT.XL": 32
+    },
+    "ax1_structure_rows": {
+     "atom": 16,
+     "balanced": 16,
+     "left": 32,
+     "mixed": 16,
+     "right": 32,
+     "single": 16
+    },
+    "ax1_band_structure_rows": {
+     "L/balanced": 16,
+     "M/left": 16,
+     "M/right": 16,
+     "S/atom": 16,
+     "S/left": 16,
+     "S/right": 16,
+     "S/single": 16,
+     "XL/mixed": 16
+    },
+    "ax1_len_x_hist": {
+     "1": 16,
+     "3": 16,
+     "5": 32,
+     "7": 14,
+     "9": 18,
+     "15": 16,
+     "17": 6,
+     "19": 6,
+     "21": 2,
+     "23": 2
+    },
+    "ax1_len_y_hist": {
+     "1": 7,
+     "3": 15,
+     "5": 15,
+     "7": 27,
+     "9": 10,
+     "11": 6,
+     "13": 4,
+     "15": 12,
+     "17": 10,
+     "19": 5,
+     "21": 6,
+     "23": 11
+    },
+    "concat_relation_rows": {
+     "contained_xy": 22,
+     "contained_yx": 21,
+     "disjoint": 21,
+     "equal": 22,
+     "overlap_prefix": 21,
+     "overlap_suffix": 21
+    },
+    "kind_rows": {
+     "x:formula": 448,
+     "x:sequence": 64,
+     "y:formula": 159,
+     "y:sequence": 97
+    },
+    "x_formula_rows": {
+     "AX1": 128,
+     "CONCAT": 128,
+     "COPY": 96,
+     "REPEAT": 96
+    },
+    "formula_operand_rows": {
+     "AX1": 128,
+     "CONCAT": 128,
+     "COPY": 96,
+     "REPEAT": 96
+    },
+    "i_operand_rows": {
+     "AX1": 128,
+     "CONCAT": 128,
+     "COPY": 96,
+     "REPEAT": 96
+    },
+    "i_x_rows": {
+     "AX1": 112,
+     "CONCAT": 128,
+     "COPY": 96,
+     "REPEAT": 96
+    },
+    "i_y_rows": {
+     "AX1": 121,
+     "CONCAT": 81
+    },
+    "anchor_rows": {},
+    "distinct_x_content_ids": 496,
+    "distinct_y_content_ids": 244,
+    "distinct_x_token_strings": 496,
+    "distinct_x_token_strings_by_task": {
+     "AX1": 119,
+     "CONCAT": 125,
+     "COPY": 128,
+     "REPEAT": 128
+    },
+    "distinct_alpha_families_multiset_reading": 404,
+    "distinct_alpha_families_alt_alpha_first_sequence": 423,
+    "distinct_alpha_families_declared_recipe": 424,
+    "distinct_alpha_families_by_task": {
+     "AX1": 120,
+     "CONCAT": 109,
+     "COPY": 92,
+     "REPEAT": 83
+    }
+   }
+  },
+  "diag": [
+   {
+    "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\diagnostics\\ax1-right-nested-heldout.jsonl.gz",
+    "checked": 256,
+    "passed": 256,
+    "failed": 0,
+    "failures_by_reason": {},
+    "failure_samples": [],
+    "duplicate_id_rows": 0,
+    "distinct_ids": 256,
+    "max_id_multiplicity": 1,
+    "duplicate_row_key_rows": 0,
+    "exact_duplicate_rows": 0,
+    "aggregates": {
+     "rows": 256,
+     "task_rows": {
+      "AX1": 256
+     },
+     "cell_rows": {
+      "AX1/L/right": 110,
+      "AX1/M/right": 108,
+      "AX1/XL/right": 38
+     },
+     "cells": 3,
+     "min_cell_rows": 38,
+     "band_rows": {
+      "AX1.L": 110,
+      "AX1.M": 108,
+      "AX1.XL": 38
+     },
+     "ax1_structure_rows": {
+      "right": 256
+     },
+     "ax1_band_structure_rows": {
+      "L/right": 110,
+      "M/right": 108,
+      "XL/right": 38
+     },
+     "ax1_len_x_hist": {
+      "7": 49,
+      "9": 59,
+      "11": 32,
+      "13": 34,
+      "15": 44,
+      "17": 9,
+      "19": 12,
+      "21": 9,
+      "23": 8
+     },
+     "ax1_len_y_hist": {
+      "1": 18,
+      "3": 22,
+      "5": 29,
+      "7": 39,
+      "9": 26,
+      "11": 19,
+      "13": 10,
+      "15": 28,
+      "17": 15,
+      "19": 15,
+      "21": 15,
+      "23": 20
+     },
+     "concat_relation_rows": {},
+     "kind_rows": {
+      "x:formula": 256,
+      "y:formula": 256
+     },
+     "x_formula_rows": {
+      "AX1": 256
+     },
+     "formula_operand_rows": {
+      "AX1": 256
+     },
+     "i_operand_rows": {
+      "AX1": 256
+     },
+     "i_x_rows": {
+      "AX1": 256
+     },
+     "i_y_rows": {
+      "AX1": 238
+     },
+     "anchor_rows": {},
+     "distinct_x_content_ids": 256,
+     "distinct_y_content_ids": 245,
+     "distinct_x_token_strings": 256,
+     "distinct_x_token_strings_by_task": {
+      "AX1": 256
+     },
+     "distinct_alpha_families_multiset_reading": 250,
+     "distinct_alpha_families_alt_alpha_first_sequence": 250,
+     "distinct_alpha_families_declared_recipe": 250,
+     "distinct_alpha_families_by_task": {
+      "AX1": 250
+     }
+    }
+   },
+   {
+    "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\diagnostics\\ax1-balanced-heldout.jsonl.gz",
+    "checked": 256,
+    "passed": 256,
+    "failed": 0,
+    "failures_by_reason": {},
+    "failure_samples": [],
+    "duplicate_id_rows": 0,
+    "distinct_ids": 256,
+    "max_id_multiplicity": 1,
+    "duplicate_row_key_rows": 0,
+    "exact_duplicate_rows": 0,
+    "aggregates": {
+     "rows": 256,
+     "task_rows": {
+      "AX1": 256
+     },
+     "cell_rows": {
+      "AX1/L/balanced": 112,
+      "AX1/M/balanced": 144
+     },
+     "cells": 2,
+     "min_cell_rows": 112,
+     "band_rows": {
+      "AX1.L": 112,
+      "AX1.M": 144
+     },
+     "ax1_structure_rows": {
+      "balanced": 256
+     },
+     "ax1_band_structure_rows": {
+      "L/balanced": 112,
+      "M/balanced": 144
+     },
+     "ax1_len_x_hist": {
+      "7": 144,
+      "15": 112
+     },
+     "ax1_len_y_hist": {
+      "1": 14,
+      "3": 21,
+      "5": 28,
+      "7": 51,
+      "9": 22,
+      "11": 13,
+      "13": 12,
+      "15": 27,
+      "17": 20,
+      "19": 12,
+      "21": 14,
+      "23": 22
+     },
+     "concat_relation_rows": {},
+     "kind_rows": {
+      "x:formula": 256,
+      "y:formula": 256
+     },
+     "x_formula_rows": {
+      "AX1": 256
+     },
+     "formula_operand_rows": {
+      "AX1": 256
+     },
+     "i_operand_rows": {
+      "AX1": 256
+     },
+     "i_x_rows": {
+      "AX1": 256
+     },
+     "i_y_rows": {
+      "AX1": 242
+     },
+     "anchor_rows": {},
+     "distinct_x_content_ids": 254,
+     "distinct_y_content_ids": 248,
+     "distinct_x_token_strings": 254,
+     "distinct_x_token_strings_by_task": {
+      "AX1": 254
+     },
+     "distinct_alpha_families_multiset_reading": 242,
+     "distinct_alpha_families_alt_alpha_first_sequence": 242,
+     "distinct_alpha_families_declared_recipe": 242,
+     "distinct_alpha_families_by_task": {
+      "AX1": 242
+     }
+    }
+   },
+   {
+    "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\diagnostics\\ax1-deep-left-heldout.jsonl.gz",
+    "checked": 256,
+    "passed": 256,
+    "failed": 0,
+    "failures_by_reason": {},
+    "failure_samples": [],
+    "duplicate_id_rows": 0,
+    "distinct_ids": 256,
+    "max_id_multiplicity": 1,
+    "duplicate_row_key_rows": 0,
+    "exact_duplicate_rows": 0,
+    "aggregates": {
+     "rows": 256,
+     "task_rows": {
+      "AX1": 256
+     },
+     "cell_rows": {
+      "AX1/XL/left": 152,
+      "AX1/XL/mixed": 104
+     },
+     "cells": 2,
+     "min_cell_rows": 104,
+     "band_rows": {
+      "AX1.XL": 256
+     },
+     "ax1_structure_rows": {
+      "left": 152,
+      "mixed": 104
+     },
+     "ax1_band_structure_rows": {
+      "XL/left": 152,
+      "XL/mixed": 104
+     },
+     "ax1_len_x_hist": {
+      "17": 67,
+      "19": 68,
+      "21": 57,
+      "23": 64
+     },
+     "ax1_len_y_hist": {
+      "1": 15,
+      "3": 19,
+      "5": 33,
+      "7": 35,
+      "9": 23,
+      "11": 9,
+      "13": 17,
+      "15": 32,
+      "17": 14,
+      "19": 15,
+      "21": 21,
+      "23": 23
+     },
+     "concat_relation_rows": {},
+     "kind_rows": {
+      "x:formula": 256,
+      "y:formula": 256
+     },
+     "x_formula_rows": {
+      "AX1": 256
+     },
+     "formula_operand_rows": {
+      "AX1": 256
+     },
+     "i_operand_rows": {
+      "AX1": 256
+     },
+     "i_x_rows": {
+      "AX1": 256
+     },
+     "i_y_rows": {
+      "AX1": 241
+     },
+     "anchor_rows": {},
+     "distinct_x_content_ids": 256,
+     "distinct_y_content_ids": 249,
+     "distinct_x_token_strings": 256,
+     "distinct_x_token_strings_by_task": {
+      "AX1": 256
+     },
+     "distinct_alpha_families_multiset_reading": 256,
+     "distinct_alpha_families_alt_alpha_first_sequence": 256,
+     "distinct_alpha_families_declared_recipe": 256,
+     "distinct_alpha_families_by_task": {
+      "AX1": 256
+     }
+    }
+   }
+  ]
+ },
+ "uniqueness": {
+  "core_rows": 65536,
+  "core_distinct_row_keys": 65536,
+  "core_duplicate_row_key_rows": 0,
+  "core_exact_duplicate_rows": 0,
+  "core_distinct_ids": 65536,
+  "core_duplicate_id_rows": 0,
+  "core_max_id_multiplicity": 1,
+  "per_round_distinct_ids": {
+   "1": 8192,
+   "2": 8192,
+   "3": 8192,
+   "4": 8192,
+   "5": 8192,
+   "6": 8192,
+   "7": 8192,
+   "8": 8192
+  },
+  "duplicate_id_examples": [
+   {
+    "id": "dg2-r01-000001",
+    "rows": 1
+   },
+   {
+    "id": "dg2-r01-000002",
+    "rows": 1
+   },
+   {
+    "id": "dg2-r01-000003",
+    "rows": 1
+   },
+   {
+    "id": "dg2-r01-000004",
+    "rows": 1
+   },
+   {
+    "id": "dg2-r01-000005",
+    "rows": 1
+   }
+  ]
+ },
+ "shards": {
+  "shards": [
+   {
+    "round": 1,
+    "path": "round-01.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "1": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "9c9cf1ebbf5bcfd1f67b29d70300ef405366e8739f83891d8baa0199cb57ef63"
+   },
+   {
+    "round": 2,
+    "path": "round-02.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "2": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "c83b7d264be6640b9216175bb68d66f4429f074299059a203e51135d23aecb29"
+   },
+   {
+    "round": 3,
+    "path": "round-03.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "3": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "69c228113ff54d4cb18bc6af368e26027d131f87c1b75b8b184979151f7e57a2"
+   },
+   {
+    "round": 4,
+    "path": "round-04.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "4": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "2e4917ed5348a6154eedbe96d5873e627934ddcc070a45f5a777ac279dc3349e"
+   },
+   {
+    "round": 5,
+    "path": "round-05.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "5": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "a99fb0f71f1e1fb9bc8414b9ed0978ac64591307f9eab90f9ff1ca8fe471ef3c"
+   },
+   {
+    "round": 6,
+    "path": "round-06.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "6": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "d633f5cf92a31d1a0cd7e336ca43d8139a0376de8119d432b06dc2a73fd1f630"
+   },
+   {
+    "round": 7,
+    "path": "round-07.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "7": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "534d509bb91149d83d86aa3bf8d1a62e1cc99e1829084a35c082c9fe539ef7ca"
+   },
+   {
+    "round": 8,
+    "path": "round-08.jsonl.gz",
+    "rows": 8192,
+    "rounds": {
+     "8": 8192
+    },
+    "distinct_ids": 8192,
+    "duplicate_id_rows": 0,
+    "gz_sha256": "f1ebba154a59639234a605c4e58a3c6bb791746b7aaef03f1297bf7582871895"
+   }
+  ],
+  "concat_content_sha256": "fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d",
+  "combined_content_sha256": "fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d",
+  "combined_gz_sha256": "1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3",
+  "byte_identical": true,
+  "concat_bytes": 119547024,
+  "combined_bytes": 119547024
+ },
+ "distributions": {
+  "core": {
+   "rows": 65536,
+   "task_rows": {
+    "COPY": 16384,
+    "REPEAT": 16384,
+    "CONCAT": 16384,
+    "AX1": 16384
+   },
+   "cell_rows": {
+    "AX1/L/balanced": 848,
+    "AX1/L/left": 848,
+    "AX1/L/mixed": 848,
+    "AX1/L/right": 848,
+    "AX1/M/balanced": 848,
+    "AX1/M/left": 848,
+    "AX1/M/mixed": 848,
+    "AX1/M/right": 848,
+    "AX1/S/atom": 1536,
+    "AX1/S/left": 1384,
+    "AX1/S/right": 1384,
+    "AX1/S/single": 1840,
+    "AX1/XL/left": 1152,
+    "AX1/XL/mixed": 1152,
+    "AX1/XL/right": 1152,
+    "CONCAT/L/contained_xy": 680,
+    "CONCAT/L/contained_yx": 680,
+    "CONCAT/L/disjoint": 680,
+    "CONCAT/L/equal": 680,
+    "CONCAT/L/overlap_prefix": 680,
+    "CONCAT/L/overlap_suffix": 680,
+    "CONCAT/M/contained_xy": 688,
+    "CONCAT/M/contained_yx": 680,
+    "CONCAT/M/disjoint": 680,
+    "CONCAT/M/equal": 688,
+    "CONCAT/M/overlap_prefix": 680,
+    "CONCAT/M/overlap_suffix": 680,
+    "CONCAT/S/contained_xy": 688,
+    "CONCAT/S/contained_yx": 688,
+    "CONCAT/S/disjoint": 688,
+    "CONCAT/S/equal": 688,
+    "CONCAT/S/overlap_prefix": 688,
+    "CONCAT/S/overlap_suffix": 688,
+    "CONCAT/XL/contained_xy": 680,
+    "CONCAT/XL/contained_yx": 680,
+    "CONCAT/XL/disjoint": 680,
+    "CONCAT/XL/equal": 680,
+    "CONCAT/XL/overlap_prefix": 680,
+    "CONCAT/XL/overlap_suffix": 680,
+    "COPY/L": 4096,
+    "COPY/M": 4096,
+    "COPY/S": 4096,
+    "COPY/XL": 4096,
+    "REPEAT/L": 4096,
+    "REPEAT/M": 4096,
+    "REPEAT/S": 4096,
+    "REPEAT/XL": 4096
+   },
+   "cells": 47,
+   "min_cell_rows": 680,
+   "band_rows": {
+    "AX1.L": 3392,
+    "AX1.M": 3392,
+    "AX1.S": 6144,
+    "AX1.XL": 3456,
+    "CONCAT.L": 4080,
+    "CONCAT.M": 4096,
+    "CONCAT.S": 4128,
+    "CONCAT.XL": 4080,
+    "COPY.L": 4096,
+    "COPY.M": 4096,
+    "COPY.S": 4096,
+    "COPY.XL": 4096,
+    "REPEAT.L": 4096,
+    "REPEAT.M": 4096,
+    "REPEAT.S": 4096,
+    "REPEAT.XL": 4096
+   },
+   "ax1_structure_rows": {
+    "atom": 1536,
+    "balanced": 1696,
+    "left": 4232,
+    "mixed": 2848,
+    "right": 4232,
+    "single": 1840
+   },
+   "ax1_band_structure_rows": {
+    "L/balanced": 848,
+    "L/left": 848,
+    "L/mixed": 848,
+    "L/right": 848,
+    "M/balanced": 848,
+    "M/left": 848,
+    "M/mixed": 848,
+    "M/right": 848,
+    "S/atom": 1536,
+    "S/left": 1384,
+    "S/right": 1384,
+    "S/single": 1840,
+    "XL/left": 1152,
+    "XL/mixed": 1152,
+    "XL/right": 1152
+   },
+   "ax1_len_x_hist": {
+    "1": 1536,
+    "3": 1840,
+    "5": 2768,
+    "7": 2121,
+    "9": 1271,
+    "11": 854,
+    "13": 886,
+    "15": 1652,
+    "17": 921,
+    "19": 907,
+    "21": 857,
+    "23": 771
+   },
+   "ax1_len_y_hist": {
+    "1": 1248,
+    "3": 1490,
+    "5": 2279,
+    "7": 2512,
+    "9": 1509,
+    "11": 798,
+    "13": 819,
+    "15": 1609,
+    "17": 1029,
+    "19": 1015,
+    "21": 1072,
+    "23": 1004
+   },
+   "concat_relation_rows": {
+    "contained_xy": 2736,
+    "contained_yx": 2728,
+    "disjoint": 2728,
+    "equal": 2736,
+    "overlap_prefix": 2728,
+    "overlap_suffix": 2728
+   },
+   "kind_rows": {
+    "x:formula": 36032,
+    "x:sequence": 29504,
+    "y:formula": 18017,
+    "y:sequence": 14751
+   },
+   "x_formula_rows": {
+    "AX1": 16384,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "formula_operand_rows": {
+    "AX1": 16384,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "i_operand_rows": {
+    "AX1": 16284,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "i_x_rows": {
+    "AX1": 14848,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "i_y_rows": {
+    "AX1": 15136,
+    "CONCAT": 4756
+   },
+   "anchor_rows": {
+    "AX1": 9880,
+    "CONCAT": 4048,
+    "COPY": 1620,
+    "REPEAT": 1620
+   },
+   "distinct_x_content_ids": 43330,
+   "distinct_y_content_ids": 27068,
+   "distinct_x_token_strings": 43320,
+   "distinct_x_token_strings_by_task": {
+    "AX1": 7703,
+    "CONCAT": 12339,
+    "COPY": 16384,
+    "REPEAT": 16384
+   },
+   "distinct_alpha_families_multiset_reading": 32439,
+   "distinct_alpha_families_alt_alpha_first_sequence": 41042,
+   "distinct_alpha_families_declared_recipe": 41124,
+   "distinct_alpha_families_by_task": {
+    "AX1": 12664,
+    "CONCAT": 10728,
+    "COPY": 4561,
+    "REPEAT": 4486
+   },
+   "i_any_operand_rows": {
+    "AX1": 16284,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   }
+  },
+  "cells": 47,
+  "min_cell_rows": 680,
+  "ax1_structure_share": {
+   "atom": 0.0938,
+   "balanced": 0.1035,
+   "left": 0.2583,
+   "mixed": 0.1738,
+   "right": 0.2583,
+   "single": 0.1123
+  },
+  "ax1_band_share": {
+   "L": 0.207,
+   "M": 0.207,
+   "S": 0.375,
+   "XL": 0.2109
+  },
+  "anchor_share_by_task": {
+   "COPY": {
+    "x_formula_rows": 6560,
+    "anchor_rows": 1620,
+    "anchor_share_of_x_formula_rows": 0.247
+   },
+   "REPEAT": {
+    "x_formula_rows": 6560,
+    "anchor_rows": 1620,
+    "anchor_share_of_x_formula_rows": 0.247
+   },
+   "CONCAT": {
+    "x_formula_rows": 6528,
+    "anchor_rows": 4048,
+    "anchor_share_of_x_formula_rows": 0.6201
+   },
+   "AX1": {
+    "x_formula_rows": 16384,
+    "anchor_rows": 9880,
+    "anchor_share_of_x_formula_rows": 0.603
+   }
+  }
+ },
+ "anchor_sharing": {
+  "declared_pools_from_config": {
+   "basic": {
+    "atom": 10,
+    "single": 100,
+    "left_s": 100,
+    "right_s": 100
+   },
+   "deep_per_band_family": 120,
+   "total_expected": 1630
+  },
+  "distinct_anchor_instances_observed": 1630,
+  "distinct_anchor_fml_content_ids": 1630,
+  "anchor_pool_cardinality_by_group": {
+   "('L', 'balanced')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('L', 'left')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('L', 'mixed')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('L', 'right')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('M', 'balanced')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('M', 'left')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('M', 'mixed')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('M', 'right')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('S', 'atom')": {
+    "expected": 10,
+    "actual": 10
+   },
+   "('S', 'left')": {
+    "expected": 100,
+    "actual": 100
+   },
+   "('S', 'right')": {
+    "expected": 100,
+    "actual": 100
+   },
+   "('S', 'single')": {
+    "expected": 100,
+    "actual": 100
+   },
+   "('XL', 'left')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('XL', 'mixed')": {
+    "expected": 120,
+    "actual": 120
+   },
+   "('XL', 'right')": {
+    "expected": 120,
+    "actual": 120
+   }
+  },
+  "anchor_pool_cardinality_ok": true,
+  "anchor_instance_task_coverage_histogram_token_identity": {
+   "4": 1630
+  },
+  "anchor_fml_content_id_task_coverage_histogram": {
+   "1": 10,
+   "4": 1620
+  },
+  "instances_with_mixed_anchor_flags": 20,
+  "all_x_instances_task_coverage_histogram": {
+   "1": 38767,
+   "2": 1410,
+   "3": 1349,
+   "4": 1794
+  },
+  "deep_x_instances_task_coverage_histogram": {
+   "1": 14404,
+   "2": 613,
+   "3": 701,
+   "4": 1684
+  },
+  "distinct_x_instances": 43320,
+  "distinct_deep_x_instances": 17402,
+  "mean_tasks_per_x_instance": 1.219,
+  "anchors_in_all_4_tasks_token_identity": 1630,
+  "anchors_in_fml_4_tasks": 1620
+ },
+ "leakage": {
+  "dev": {
+   "file": "dev-512.jsonl.gz",
+   "split": "dev",
+   "rows": 512,
+   "exact_row_key_overlap": 0,
+   "exact_duplicate_rows_across_splits": 0,
+   "content_id_overlap_distinct": 150,
+   "x_content_id_overlap_distinct": 77,
+   "rows_with_shared_content_id": 93,
+   "x_token_string_overlap_rows_any_task": 93,
+   "x_token_string_overlap_rows_same_task": 86
+  },
+  "diag": [
+   {
+    "file": "ax1-right-nested-heldout.jsonl.gz",
+    "split": "diag",
+    "rows": 256,
+    "exact_row_key_overlap": 0,
+    "exact_duplicate_rows_across_splits": 0,
+    "content_id_overlap_distinct": 68,
+    "x_content_id_overlap_distinct": 0,
+    "rows_with_shared_content_id": 0,
+    "x_token_string_overlap_rows_any_task": 0,
+    "x_token_string_overlap_rows_same_task": 0
+   },
+   {
+    "file": "ax1-balanced-heldout.jsonl.gz",
+    "split": "diag",
+    "rows": 256,
+    "exact_row_key_overlap": 0,
+    "exact_duplicate_rows_across_splits": 0,
+    "content_id_overlap_distinct": 76,
+    "x_content_id_overlap_distinct": 0,
+    "rows_with_shared_content_id": 0,
+    "x_token_string_overlap_rows_any_task": 0,
+    "x_token_string_overlap_rows_same_task": 0
+   },
+   {
+    "file": "ax1-deep-left-heldout.jsonl.gz",
+    "split": "diag",
+    "rows": 256,
+    "exact_row_key_overlap": 0,
+    "exact_duplicate_rows_across_splits": 0,
+    "content_id_overlap_distinct": 63,
+    "x_content_id_overlap_distinct": 0,
+    "rows_with_shared_content_id": 0,
+    "x_token_string_overlap_rows_any_task": 0,
+    "x_token_string_overlap_rows_same_task": 0
+   }
+  ],
+  "exact_duplicates_forbidden_across_splits": true
+ },
+ "variants": {
+  "no-cross-task-formula": {
+   "rows": 16384,
+   "passed": 16384,
+   "failed": 0,
+   "condition_from_config": {
+    "formula_share_non_ax1": 0
+   },
+   "condition_checks": {
+    "non_ax1_i_operand_rows": 0,
+    "non_ax1_x_kind_formula_rows": 0,
+    "non_ax1_y_kind_formula_rows": 0,
+    "ax1_x_kind_formula_rows": 4096
+   },
+   "aggregates": {
+    "task_rows": {
+     "COPY": 4096,
+     "REPEAT": 4096,
+     "CONCAT": 4096,
+     "AX1": 4096
+    },
+    "cells": 47,
+    "ax1_structure_rows": {
+     "atom": 384,
+     "balanced": 424,
+     "left": 1058,
+     "mixed": 712,
+     "right": 1058,
+     "single": 460
+    },
+    "x_formula_rows": {
+     "AX1": 4096
+    },
+    "i_operand_rows": {
+     "AX1": 3996
+    },
+    "ax1_band_rows": {
+     "L": 848,
+     "M": 848,
+     "S": 1536,
+     "XL": 864
+    },
+    "concat_relation_rows": {
+     "contained_xy": 683,
+     "contained_yx": 683,
+     "disjoint": 682,
+     "equal": 683,
+     "overlap_prefix": 683,
+     "overlap_suffix": 682
+    }
+   },
+   "manifest_sha256_match": true,
+   "manifest_rows_claim": 16384,
+   "failures_by_reason": {},
+   "failure_samples": []
+  },
+  "ax1-no-right-nesting": {
+   "rows": 16384,
+   "passed": 16384,
+   "failed": 0,
+   "condition_from_config": {
+    "ax1_exclude_families": [
+     "right"
+    ]
+   },
+   "condition_checks": {
+    "ax1_x_structure_right": 0,
+    "non_ax1_rows_with_x_structure_right": 1470,
+    "ax1_rows_with_y_structure_right": 1053
+   },
+   "aggregates": {
+    "task_rows": {
+     "COPY": 4096,
+     "REPEAT": 4096,
+     "CONCAT": 4096,
+     "AX1": 4096
+    },
+    "cells": 43,
+    "ax1_structure_rows": {
+     "atom": 518,
+     "balanced": 572,
+     "left": 1426,
+     "mixed": 960,
+     "single": 620
+    },
+    "x_formula_rows": {
+     "AX1": 4096,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "i_operand_rows": {
+     "AX1": 3996,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "ax1_band_rows": {
+     "L": 858,
+     "M": 858,
+     "S": 1604,
+     "XL": 776
+    },
+    "concat_relation_rows": {
+     "contained_xy": 683,
+     "contained_yx": 683,
+     "disjoint": 682,
+     "equal": 683,
+     "overlap_prefix": 683,
+     "overlap_suffix": 682
+    }
+   },
+   "manifest_sha256_match": true,
+   "manifest_rows_claim": 16384,
+   "failures_by_reason": {},
+   "failure_samples": [],
+   "interpretation": "exclusion applies to the AX1 X-operand family (PROTOCOL-V2 section 9); AX1 Y operands may still use the excluded family (count reported)"
+  },
+  "ax1-withhold-single": {
+   "rows": 16384,
+   "passed": 16384,
+   "failed": 0,
+   "condition_from_config": {
+    "ax1_exclude_families": [
+     "single"
+    ]
+   },
+   "condition_checks": {
+    "ax1_x_structure_single": 0,
+    "non_ax1_rows_with_x_structure_right": 1470,
+    "ax1_rows_with_y_structure_right": 1072,
+    "non_ax1_single_rows": 344
+   },
+   "aggregates": {
+    "task_rows": {
+     "COPY": 4096,
+     "REPEAT": 4096,
+     "CONCAT": 4096,
+     "AX1": 4096
+    },
+    "cells": 46,
+    "ax1_structure_rows": {
+     "atom": 432,
+     "balanced": 478,
+     "left": 1192,
+     "mixed": 802,
+     "right": 1192
+    },
+    "x_formula_rows": {
+     "AX1": 4096,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "i_operand_rows": {
+     "AX1": 3996,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "ax1_band_rows": {
+     "L": 956,
+     "M": 956,
+     "S": 1212,
+     "XL": 972
+    },
+    "concat_relation_rows": {
+     "contained_xy": 683,
+     "contained_yx": 683,
+     "disjoint": 682,
+     "equal": 683,
+     "overlap_prefix": 683,
+     "overlap_suffix": 682
+    }
+   },
+   "manifest_sha256_match": true,
+   "manifest_rows_claim": 16384,
+   "failures_by_reason": {},
+   "failure_samples": [],
+   "interpretation": "exclusion applies to the AX1 X-operand family (PROTOCOL-V2 section 9); AX1 Y operands may still use the excluded family (count reported)"
+  },
+  "no-cross-task-sharing": {
+   "rows": 16384,
+   "passed": 16384,
+   "failed": 0,
+   "condition_from_config": {
+    "anchors": false
+   },
+   "condition_checks": {
+    "x_instance_task_coverage_histogram": {
+     "1": 13001,
+     "2": 499,
+     "3": 281,
+     "4": 104
+    },
+    "distinct_x_instances": 13885,
+    "instances_in_all_4_tasks": 104,
+    "mean_tasks_per_x_instance": 1.099,
+    "core_mean_tasks_per_x_instance": 1.219,
+    "core_instances_in_all_4_tasks": 1794
+   },
+   "aggregates": {
+    "task_rows": {
+     "COPY": 4096,
+     "REPEAT": 4096,
+     "CONCAT": 4096,
+     "AX1": 4096
+    },
+    "cells": 47,
+    "ax1_structure_rows": {
+     "atom": 384,
+     "balanced": 424,
+     "left": 1058,
+     "mixed": 712,
+     "right": 1058,
+     "single": 460
+    },
+    "x_formula_rows": {
+     "AX1": 4096,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "i_operand_rows": {
+     "AX1": 3996,
+     "CONCAT": 1632,
+     "COPY": 1640,
+     "REPEAT": 1640
+    },
+    "ax1_band_rows": {
+     "L": 848,
+     "M": 848,
+     "S": 1536,
+     "XL": 864
+    },
+    "concat_relation_rows": {
+     "contained_xy": 683,
+     "contained_yx": 683,
+     "disjoint": 682,
+     "equal": 683,
+     "overlap_prefix": 683,
+     "overlap_suffix": 682
+    }
+   },
+   "manifest_sha256_match": true,
+   "manifest_rows_claim": 16384,
+   "failures_by_reason": {},
+   "failure_samples": []
+  }
+ },
+ "adapter": {
+  "checked": 65536,
+  "passed": 65536,
+  "failed": 0,
+  "failures_by_reason": {},
+  "failure_samples": [],
+  "comparison": {
+   "rows_compared": 65536,
+   "missing_source_rows": 0,
+   "duplicate_source_ids": 0,
+   "operand_x_mismatch": 0,
+   "operand_y_mismatch": 0,
+   "target_mismatch": 0,
+   "observation_transform_mismatch": 0,
+   "source_row_sha_mismatch": 0,
+   "source_observation_sha_mismatch": 0,
+   "id_mismatch": 0,
+   "task_mismatch": 0,
+   "cell_mismatch": 0,
+   "samples": []
+  },
+  "agg": {
+   "rows": 65536,
+   "task_rows": {
+    "COPY": 16384,
+    "REPEAT": 16384,
+    "CONCAT": 16384,
+    "AX1": 16384
+   },
+   "cell_rows": {
+    "AX1/L/balanced": 260,
+    "AX1/L/left": 982,
+    "AX1/L/mixed": 524,
+    "AX1/L/right": 940,
+    "AX1/M/balanced": 426,
+    "AX1/M/left": 1000,
+    "AX1/M/mixed": 538,
+    "AX1/M/right": 988,
+    "AX1/S/atom": 6094,
+    "AX1/S/left": 250,
+    "AX1/S/right": 203,
+    "AX1/S/single": 11,
+    "AX1/XL/left": 1621,
+    "AX1/XL/mixed": 943,
+    "AX1/XL/right": 1604,
+    "CONCAT/L/contained_xy": 695,
+    "CONCAT/L/contained_yx": 694,
+    "CONCAT/L/disjoint": 630,
+    "CONCAT/L/equal": 442,
+    "CONCAT/L/overlap_prefix": 644,
+    "CONCAT/L/overlap_suffix": 644,
+    "CONCAT/M/contained_xy": 702,
+    "CONCAT/M/contained_yx": 695,
+    "CONCAT/M/disjoint": 630,
+    "CONCAT/M/equal": 443,
+    "CONCAT/M/overlap_prefix": 645,
+    "CONCAT/M/overlap_suffix": 645,
+    "CONCAT/S/contained_xy": 714,
+    "CONCAT/S/contained_yx": 702,
+    "CONCAT/S/disjoint": 631,
+    "CONCAT/S/equal": 449,
+    "CONCAT/S/overlap_prefix": 646,
+    "CONCAT/S/overlap_suffix": 646,
+    "CONCAT/XL/contained_xy": 919,
+    "CONCAT/XL/contained_yx": 916,
+    "CONCAT/XL/disjoint": 853,
+    "CONCAT/XL/equal": 666,
+    "CONCAT/XL/overlap_prefix": 867,
+    "CONCAT/XL/overlap_suffix": 866,
+    "COPY/L": 3716,
+    "COPY/M": 3716,
+    "COPY/S": 3723,
+    "COPY/XL": 5229,
+    "REPEAT/L": 3716,
+    "REPEAT/M": 3716,
+    "REPEAT/S": 3723,
+    "REPEAT/XL": 5229
+   },
+   "cells": 47,
+   "min_cell_rows": 11,
+   "band_rows": {
+    "AX1.L": 2706,
+    "AX1.M": 2952,
+    "AX1.S": 6558,
+    "AX1.XL": 4168,
+    "CONCAT.L": 3749,
+    "CONCAT.M": 3760,
+    "CONCAT.S": 3788,
+    "CONCAT.XL": 5087,
+    "COPY.L": 3716,
+    "COPY.M": 3716,
+    "COPY.S": 3723,
+    "COPY.XL": 5229,
+    "REPEAT.L": 3716,
+    "REPEAT.M": 3716,
+    "REPEAT.S": 3723,
+    "REPEAT.XL": 5229
+   },
+   "ax1_structure_rows": {
+    "atom": 6094,
+    "balanced": 686,
+    "left": 3853,
+    "mixed": 2005,
+    "right": 3735,
+    "single": 11
+   },
+   "ax1_band_structure_rows": {
+    "L/balanced": 260,
+    "L/left": 982,
+    "L/mixed": 524,
+    "L/right": 940,
+    "M/balanced": 426,
+    "M/left": 1000,
+    "M/mixed": 538,
+    "M/right": 988,
+    "S/atom": 6094,
+    "S/left": 250,
+    "S/right": 203,
+    "S/single": 11,
+    "XL/left": 1621,
+    "XL/mixed": 943,
+    "XL/right": 1604
+   },
+   "ax1_len_x_hist": {
+    "1": 6094,
+    "3": 11,
+    "5": 453,
+    "7": 1488,
+    "9": 1464,
+    "11": 948,
+    "13": 868,
+    "15": 890,
+    "17": 959,
+    "19": 1158,
+    "21": 1074,
+    "23": 977
+   },
+   "ax1_len_y_hist": {
+    "1": 5219,
+    "3": 111,
+    "5": 2636,
+    "7": 1433,
+    "9": 1499,
+    "11": 985,
+    "13": 927,
+    "15": 471,
+    "17": 375,
+    "19": 942,
+    "21": 896,
+    "23": 890
+   },
+   "concat_relation_rows": {
+    "contained_xy": 3030,
+    "contained_yx": 3007,
+    "disjoint": 2744,
+    "equal": 2000,
+    "overlap_prefix": 2802,
+    "overlap_suffix": 2801
+   },
+   "kind_rows": {
+    "x:formula": 16384,
+    "x:sequence": 49152,
+    "y:formula": 16384,
+    "y:sequence": 16384
+   },
+   "x_formula_rows": {
+    "AX1": 16384
+   },
+   "formula_operand_rows": {
+    "AX1": 16384
+   },
+   "i_operand_rows": {
+    "AX1": 16317
+   },
+   "i_x_rows": {
+    "AX1": 10290
+   },
+   "i_y_rows": {
+    "AX1": 11165
+   },
+   "anchor_rows": {},
+   "distinct_x_content_ids": 49658,
+   "distinct_y_content_ids": 20780,
+   "distinct_x_token_strings": 49650,
+   "distinct_x_token_strings_by_task": {
+    "AX1": 10300,
+    "CONCAT": 16348,
+    "COPY": 16384,
+    "REPEAT": 16384
+   },
+   "distinct_alpha_families_multiset_reading": 20438,
+   "distinct_alpha_families_alt_alpha_first_sequence": 37316,
+   "distinct_alpha_families_declared_recipe": 37316,
+   "distinct_alpha_families_by_task": {
+    "AX1": 10830,
+    "CONCAT": 6009,
+    "COPY": 1803,
+    "REPEAT": 1796
+   }
+  },
+  "distinct_ids": 65536,
+  "duplicate_id_rows": 0,
+  "dg1_rows": 65536,
+  "source_rows_covered": 65536,
+  "all_sources_covered": true,
+  "manifest_rows_claim": 65536,
+  "manifest_sha256_match": true,
+  "manifest_source_shards_match": true
+ },
+ "dg1_integrity": {
+  "shards": [
+   {
+    "round": 1,
+    "rows": 8192,
+    "sha256": "67454e7ba6761ab599ddb019cc4708fe4153da86e5507f9f41b2a2a1696b2159",
+    "claim": "67454e7ba6761ab599ddb019cc4708fe4153da86e5507f9f41b2a2a1696b2159",
+    "match": true
+   },
+   {
+    "round": 2,
+    "rows": 8192,
+    "sha256": "88dea934a9af1382ad20895ff11c5672981a3e7a7225e88eca9b8e2e7cc55eba",
+    "claim": "88dea934a9af1382ad20895ff11c5672981a3e7a7225e88eca9b8e2e7cc55eba",
+    "match": true
+   },
+   {
+    "round": 3,
+    "rows": 8192,
+    "sha256": "205111b5c9e96eebf55c6a5f22d3e7e470f0cd536029d98889521ff35497b14d",
+    "claim": "205111b5c9e96eebf55c6a5f22d3e7e470f0cd536029d98889521ff35497b14d",
+    "match": true
+   },
+   {
+    "round": 4,
+    "rows": 8192,
+    "sha256": "faafcbe2a7e8de2ddbf21f84b08c81d2dd172545998248746d67c583ac1f02d0",
+    "claim": "faafcbe2a7e8de2ddbf21f84b08c81d2dd172545998248746d67c583ac1f02d0",
+    "match": true
+   },
+   {
+    "round": 5,
+    "rows": 8192,
+    "sha256": "13cc857993283979d35469dbaed14e17b60d77cd3312b23fc3ecda9a277b8dd0",
+    "claim": "13cc857993283979d35469dbaed14e17b60d77cd3312b23fc3ecda9a277b8dd0",
+    "match": true
+   },
+   {
+    "round": 6,
+    "rows": 8192,
+    "sha256": "1b70d81d4b27e6a142830fc0a2f6cf54ad9cfa2c2cd1c08a5a6af6a6d287a9ff",
+    "claim": "1b70d81d4b27e6a142830fc0a2f6cf54ad9cfa2c2cd1c08a5a6af6a6d287a9ff",
+    "match": true
+   },
+   {
+    "round": 7,
+    "rows": 8192,
+    "sha256": "224a4120dd81885b1af4f6ad11b18427cbca835adf51e36841e45dccf2011651",
+    "claim": "224a4120dd81885b1af4f6ad11b18427cbca835adf51e36841e45dccf2011651",
+    "match": true
+   },
+   {
+    "round": 8,
+    "rows": 8192,
+    "sha256": "3dc6a792bc0ce5297a873fdfde34c1742644df6c381bc2b01f376936a12d4c3b",
+    "claim": "3dc6a792bc0ce5297a873fdfde34c1742644df6c381bc2b01f376936a12d4c3b",
+    "match": true
+   }
+  ],
+  "combined_gz_sha256": "504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c",
+  "combined_claim": "504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c",
+  "all_shard_sha_match": true,
+  "combined_match": true,
+  "rows_indexed": 65536,
+  "dg1_shards_unchanged": true
+ },
+ "artifact_claims": {
+  "core_combined_sha256_claim": "1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3",
+  "core_combined_sha256_match": true,
+  "diag_heldout": [
+   {
+    "file": "ax1-right-nested-heldout.jsonl.gz",
+    "heldout_rule": "X token string absent from all training pool rows"
+   },
+   {
+    "file": "ax1-balanced-heldout.jsonl.gz",
+    "heldout_rule": "X token string absent from all training pool rows"
+   },
+   {
+    "file": "ax1-deep-left-heldout.jsonl.gz",
+    "heldout_rule": "X token string absent from all training pool rows"
+   }
+  ],
+  "dev_manifest_rows": 512,
+  "dev_manifest_sha256": "1c02150e8a33def36fc93b1bc801575a4b209d104e297ff2ff943aadf6867fb1",
+  "dev_sha256_match": true,
+  "final_audit_cross_check": {
+   "tasks": {
+    "claim": {
+     "COPY": 16384,
+     "REPEAT": 16384,
+     "CONCAT": 16384,
+     "AX1": 16384
+    },
+    "mine": {
+     "COPY": 16384,
+     "REPEAT": 16384,
+     "CONCAT": 16384,
+     "AX1": 16384
+    },
+    "match": true
+   },
+   "cells": {
+    "claim": {
+     "COPY/L": 4096,
+     "COPY/M": 4096,
+     "COPY/S": 4096,
+     "COPY/XL": 4096,
+     "REPEAT/L": 4096,
+     "REPEAT/M": 4096,
+     "REPEAT/S": 4096,
+     "REPEAT/XL": 4096,
+     "CONCAT/L/contained_xy": 680,
+     "CONCAT/L/contained_yx": 680,
+     "CONCAT/L/disjoint": 680,
+     "CONCAT/L/equal": 680,
+     "CONCAT/L/overlap_prefix": 680,
+     "CONCAT/L/overlap_suffix": 680,
+     "CONCAT/M/contained_xy": 688,
+     "CONCAT/M/contained_yx": 680,
+     "CONCAT/M/disjoint": 680,
+     "CONCAT/M/equal": 688,
+     "CONCAT/M/overlap_prefix": 680,
+     "CONCAT/M/overlap_suffix": 680,
+     "CONCAT/S/contained_xy": 688,
+     "CONCAT/S/contained_yx": 688,
+     "CONCAT/S/disjoint": 688,
+     "CONCAT/S/equal": 688,
+     "CONCAT/S/overlap_prefix": 688,
+     "CONCAT/S/overlap_suffix": 688,
+     "CONCAT/XL/contained_xy": 680,
+     "CONCAT/XL/contained_yx": 680,
+     "CONCAT/XL/disjoint": 680,
+     "CONCAT/XL/equal": 680,
+     "CONCAT/XL/overlap_prefix": 680,
+     "CONCAT/XL/overlap_suffix": 680,
+     "AX1/L/balanced": 848,
+     "AX1/L/left": 848,
+     "AX1/L/mixed": 848,
+     "AX1/L/right": 848,
+     "AX1/M/balanced": 848,
+     "AX1/M/left": 848,
+     "AX1/M/mixed": 848,
+     "AX1/M/right": 848,
+     "AX1/S/atom": 1536,
+     "AX1/S/left": 1384,
+     "AX1/S/right": 1384,
+     "AX1/S/single": 1840,
+     "AX1/XL/left": 1152,
+     "AX1/XL/mixed": 1152,
+     "AX1/XL/right": 1152
+    },
+    "mine": {
+     "AX1/L/balanced": 848,
+     "AX1/L/left": 848,
+     "AX1/L/mixed": 848,
+     "AX1/L/right": 848,
+     "AX1/M/balanced": 848,
+     "AX1/M/left": 848,
+     "AX1/M/mixed": 848,
+     "AX1/M/right": 848,
+     "AX1/S/atom": 1536,
+     "AX1/S/left": 1384,
+     "AX1/S/right": 1384,
+     "AX1/S/single": 1840,
+     "AX1/XL/left": 1152,
+     "AX1/XL/mixed": 1152,
+     "AX1/XL/right": 1152,
+     "CONCAT/L/contained_xy": 680,
+     "CONCAT/L/contained_yx": 680,
+     "CONCAT/L/disjoint": 680,
+     "CONCAT/L/equal": 680,
+     "CONCAT/L/overlap_prefix": 680,
+     "CONCAT/L/overlap_suffix": 680,
+     "CONCAT/M/contained_xy": 688,
+     "CONCAT/M/contained_yx": 680,
+     "CONCAT/M/disjoint": 680,
+     "CONCAT/M/equal": 688,
+     "CONCAT/M/overlap_prefix": 680,
+     "CONCAT/M/overlap_suffix": 680,
+     "CONCAT/S/contained_xy": 688,
+     "CONCAT/S/contained_yx": 688,
+     "CONCAT/S/disjoint": 688,
+     "CONCAT/S/equal": 688,
+     "CONCAT/S/overlap_prefix": 688,
+     "CONCAT/S/overlap_suffix": 688,
+     "CONCAT/XL/contained_xy": 680,
+     "CONCAT/XL/contained_yx": 680,
+     "CONCAT/XL/disjoint": 680,
+     "CONCAT/XL/equal": 680,
+     "CONCAT/XL/overlap_prefix": 680,
+     "CONCAT/XL/overlap_suffix": 680,
+     "COPY/L": 4096,
+     "COPY/M": 4096,
+     "COPY/S": 4096,
+     "COPY/XL": 4096,
+     "REPEAT/L": 4096,
+     "REPEAT/M": 4096,
+     "REPEAT/S": 4096,
+     "REPEAT/XL": 4096
+    },
+    "match": true
+   },
+   "by_cell_min": {
+    "claim": 680,
+    "mine": 680,
+    "match": true
+   },
+   "by_band": {
+    "claim": {
+     "COPY.L": 4096,
+     "COPY.M": 4096,
+     "COPY.S": 4096,
+     "COPY.XL": 4096,
+     "REPEAT.L": 4096,
+     "REPEAT.M": 4096,
+     "REPEAT.S": 4096,
+     "REPEAT.XL": 4096,
+     "CONCAT.L": 4080,
+     "CONCAT.M": 4096,
+     "CONCAT.S": 4128,
+     "CONCAT.XL": 4080,
+     "AX1.L": 3392,
+     "AX1.M": 3392,
+     "AX1.S": 6144,
+     "AX1.XL": 3456
+    },
+    "mine": {
+     "AX1.L": 3392,
+     "AX1.M": 3392,
+     "AX1.S": 6144,
+     "AX1.XL": 3456,
+     "CONCAT.L": 4080,
+     "CONCAT.M": 4096,
+     "CONCAT.S": 4128,
+     "CONCAT.XL": 4080,
+     "COPY.L": 4096,
+     "COPY.M": 4096,
+     "COPY.S": 4096,
+     "COPY.XL": 4096,
+     "REPEAT.L": 4096,
+     "REPEAT.M": 4096,
+     "REPEAT.S": 4096,
+     "REPEAT.XL": 4096
+    },
+    "match": true
+   },
+   "structure": {
+    "claim": {
+     "balanced": 1696,
+     "left": 4232,
+     "mixed": 2848,
+     "right": 4232,
+     "atom": 1536,
+     "single": 1840
+    },
+    "mine": {
+     "atom": 1536,
+     "balanced": 1696,
+     "left": 4232,
+     "mixed": 2848,
+     "right": 4232,
+     "single": 1840
+    },
+    "match": true
+   },
+   "relations": {
+    "claim": {
+     "contained_xy": 2736,
+     "contained_yx": 2728,
+     "disjoint": 2728,
+     "equal": 2736,
+     "overlap_prefix": 2728,
+     "overlap_suffix": 2728
+    },
+    "mine": {
+     "contained_xy": 2736,
+     "contained_yx": 2728,
+     "disjoint": 2728,
+     "equal": 2736,
+     "overlap_prefix": 2728,
+     "overlap_suffix": 2728
+    },
+    "match": true
+   },
+   "kinds": {
+    "claim": {
+     "formula": 36032,
+     "sequence": 29504
+    },
+    "mine": {
+     "formula": 36032,
+     "sequence": 29504
+    },
+    "match": true
+   },
+   "formula_rows": {
+    "claim": {
+     "COPY": 6560,
+     "REPEAT": 6560,
+     "CONCAT": 6528,
+     "AX1": 16384
+    },
+    "mine": {
+     "AX1": 16384,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "match": true
+   },
+   "i_operand_rows": {
+    "claim": {
+     "COPY": 6560,
+     "REPEAT": 6560,
+     "CONCAT": 6528,
+     "AX1": 14848
+    },
+    "mine": {
+     "AX1": 14848,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "match": true
+   },
+   "anchor_rows": {
+    "claim": {
+     "COPY": 1620,
+     "REPEAT": 1620,
+     "CONCAT": 4048,
+     "AX1": 9880
+    },
+    "mine": {
+     "AX1": 9880,
+     "CONCAT": 4048,
+     "COPY": 1620,
+     "REPEAT": 1620
+    },
+    "match": true
+   },
+   "distinct_x_content_ids": {
+    "claim": 43330,
+    "mine": 43330,
+    "match": true
+   },
+   "duplicate_row_keys": {
+    "claim": 0,
+    "mine": 0,
+    "match": true
+   },
+   "reuse_ratio": {
+    "claim": 1.5125,
+    "mine": 1.5125,
+    "match": true
+   }
+  },
+  "design_alpha_family_claim": 41124,
+  "alpha_families_declared_recipe": 41124,
+  "alpha_families_match_declared_recipe": true,
+  "alpha_families_alternative_multiset_reading": 32439,
+  "alpha_families_alternative_alpha_first_sequence": 41042,
+  "final_audit_status": "pass",
+  "final_audit_warnings": [],
+  "final_audit_info": [
+   {
+    "reason": "cross_split_content_overlap",
+    "detail": "dev 93/512 rows share an X token string with train (public correlated diagnostic)"
+   }
+  ]
+ },
+ "samples": [
+  {
+   "label": "formula",
+   "id": "dg2-r01-000001",
+   "task": "COPY",
+   "round": 1,
+   "cell": "COPY/L",
+   "observation_tokens": [
+    "COPY",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 15,
+    "len_y": 0,
+    "len_out": 15,
+    "band_x": "L",
+    "band_y": null,
+    "x_kind": "formula",
+    "y_kind": null,
+    "x_structure": "left",
+    "y_structure": null,
+    "content_class_x": "chain_left",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "x"
+   }
+  },
+  {
+   "label": "seq_s",
+   "id": "dg2-r01-001230",
+   "task": "COPY",
+   "round": 1,
+   "cell": "COPY/S",
+   "observation_tokens": [
+    "COPY",
+    "x",
+    "SEP",
+    "x",
+    "e",
+    "e",
+    "b"
+   ],
+   "target_tokens": [
+    "e",
+    "e",
+    "b",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "e",
+    "e",
+    "b"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 3,
+    "len_y": 0,
+    "len_out": 3,
+    "band_x": "S",
+    "band_y": null,
+    "x_kind": "sequence",
+    "y_kind": null,
+    "x_structure": null,
+    "y_structure": null,
+    "content_class_x": "repeated",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "x"
+   }
+  },
+  {
+   "label": "seq_xl",
+   "id": "dg2-r01-001742",
+   "task": "COPY",
+   "round": 1,
+   "cell": "COPY/XL",
+   "observation_tokens": [
+    "COPY",
+    "x",
+    "SEP",
+    "x",
+    "j",
+    "e",
+    "c",
+    "j",
+    "b",
+    "j",
+    "i",
+    "b",
+    "i",
+    "a",
+    "e",
+    "j",
+    "f",
+    "i",
+    "c",
+    "d",
+    "g",
+    "a",
+    "j",
+    "h",
+    "j",
+    "a",
+    "b"
+   ],
+   "target_tokens": [
+    "j",
+    "e",
+    "c",
+    "j",
+    "b",
+    "j",
+    "i",
+    "b",
+    "i",
+    "a",
+    "e",
+    "j",
+    "f",
+    "i",
+    "c",
+    "d",
+    "g",
+    "a",
+    "j",
+    "h",
+    "j",
+    "a",
+    "b",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "j",
+    "e",
+    "c",
+    "j",
+    "b",
+    "j",
+    "i",
+    "b",
+    "i",
+    "a",
+    "e",
+    "j",
+    "f",
+    "i",
+    "c",
+    "d",
+    "g",
+    "a",
+    "j",
+    "h",
+    "j",
+    "a",
+    "b"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 23,
+    "len_y": 0,
+    "len_out": 23,
+    "band_x": "XL",
+    "band_y": null,
+    "x_kind": "sequence",
+    "y_kind": null,
+    "x_structure": null,
+    "y_structure": null,
+    "content_class_x": "repeated",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "x"
+   }
+  },
+  {
+   "label": "formula",
+   "id": "dg2-r01-002049",
+   "task": "REPEAT",
+   "round": 1,
+   "cell": "REPEAT/L",
+   "observation_tokens": [
+    "REPEAT",
+    "x",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 15,
+    "len_y": 0,
+    "len_out": 30,
+    "band_x": "L",
+    "band_y": null,
+    "x_kind": "formula",
+    "y_kind": null,
+    "x_structure": "left",
+    "y_structure": null,
+    "content_class_x": "chain_left",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "xx"
+   }
+  },
+  {
+   "label": "seq_s",
+   "id": "dg2-r01-003278",
+   "task": "REPEAT",
+   "round": 1,
+   "cell": "REPEAT/S",
+   "observation_tokens": [
+    "REPEAT",
+    "x",
+    "x",
+    "SEP",
+    "x",
+    "f",
+    "b"
+   ],
+   "target_tokens": [
+    "f",
+    "b",
+    "f",
+    "b",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "f",
+    "b"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 2,
+    "len_y": 0,
+    "len_out": 4,
+    "band_x": "S",
+    "band_y": null,
+    "x_kind": "sequence",
+    "y_kind": null,
+    "x_structure": null,
+    "y_structure": null,
+    "content_class_x": "primitive",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "xx"
+   }
+  },
+  {
+   "label": "seq_xl",
+   "id": "dg2-r01-003790",
+   "task": "REPEAT",
+   "round": 1,
+   "cell": "REPEAT/XL",
+   "observation_tokens": [
+    "REPEAT",
+    "x",
+    "x",
+    "SEP",
+    "x",
+    "a",
+    "h",
+    "g",
+    "h",
+    "g",
+    "d",
+    "b",
+    "a",
+    "c",
+    "c",
+    "d",
+    "b",
+    "e",
+    "h",
+    "b",
+    "c",
+    "g",
+    "d",
+    "h"
+   ],
+   "target_tokens": [
+    "a",
+    "h",
+    "g",
+    "h",
+    "g",
+    "d",
+    "b",
+    "a",
+    "c",
+    "c",
+    "d",
+    "b",
+    "e",
+    "h",
+    "b",
+    "c",
+    "g",
+    "d",
+    "h",
+    "a",
+    "h",
+    "g",
+    "h",
+    "g",
+    "d",
+    "b",
+    "a",
+    "c",
+    "c",
+    "d",
+    "b",
+    "e",
+    "h",
+    "b",
+    "c",
+    "g",
+    "d",
+    "h",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "a",
+    "h",
+    "g",
+    "h",
+    "g",
+    "d",
+    "b",
+    "a",
+    "c",
+    "c",
+    "d",
+    "b",
+    "e",
+    "h",
+    "b",
+    "c",
+    "g",
+    "d",
+    "h"
+   ],
+   "y_tokens": null,
+   "features": {
+    "len_x": 19,
+    "len_y": 0,
+    "len_out": 38,
+    "band_x": "XL",
+    "band_y": null,
+    "x_kind": "sequence",
+    "y_kind": null,
+    "x_structure": null,
+    "y_structure": null,
+    "content_class_x": "repeated",
+    "content_class_y": null,
+    "relation_class": null,
+    "template": "xx"
+   }
+  },
+  {
+   "label": "formula_x",
+   "id": "dg2-r01-004097",
+   "task": "CONCAT",
+   "round": 1,
+   "cell": "CONCAT/L/contained_xy",
+   "observation_tokens": [
+    "CONCAT",
+    "x",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "SEP",
+    "y",
+    "I"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "y_tokens": [
+    "I"
+   ],
+   "features": {
+    "len_x": 15,
+    "len_y": 1,
+    "len_out": 31,
+    "band_x": "L",
+    "band_y": "S",
+    "x_kind": "formula",
+    "y_kind": "sequence",
+    "x_structure": "left",
+    "y_structure": null,
+    "content_class_x": "chain_left",
+    "content_class_y": "uniform",
+    "relation_class": "contained_xy",
+    "template": "xyx"
+   }
+  },
+  {
+   "label": "seq",
+   "id": "dg2-r01-004131",
+   "task": "CONCAT",
+   "round": 1,
+   "cell": "CONCAT/L/contained_xy",
+   "observation_tokens": [
+    "CONCAT",
+    "x",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "SEP",
+    "y",
+    "d",
+    "b"
+   ],
+   "target_tokens": [
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "d",
+    "b",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d",
+    "b",
+    "g",
+    "f",
+    "i",
+    "d"
+   ],
+   "y_tokens": [
+    "d",
+    "b"
+   ],
+   "features": {
+    "len_x": 12,
+    "len_y": 2,
+    "len_out": 26,
+    "band_x": "L",
+    "band_y": "S",
+    "x_kind": "sequence",
+    "y_kind": "sequence",
+    "x_structure": null,
+    "y_structure": null,
+    "content_class_x": "periodic",
+    "content_class_y": "primitive",
+    "relation_class": "contained_xy",
+    "template": "xyx"
+   }
+  },
+  {
+   "label": "equal",
+   "id": "dg2-r01-004352",
+   "task": "CONCAT",
+   "round": 1,
+   "cell": "CONCAT/L/equal",
+   "observation_tokens": [
+    "CONCAT",
+    "x",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "SEP",
+    "y",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "y_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "I",
+    "h",
+    "h",
+    "b",
+    "a",
+    "b",
+    "i",
+    "j",
+    "i"
+   ],
+   "features": {
+    "len_x": 15,
+    "len_y": 15,
+    "len_out": 45,
+    "band_x": "L",
+    "band_y": "L",
+    "x_kind": "formula",
+    "y_kind": "formula",
+    "x_structure": "left",
+    "y_structure": "left",
+    "content_class_x": "chain_left",
+    "content_class_y": "chain_left",
+    "relation_class": "equal",
+    "template": "xyx"
+   }
+  },
+  {
+   "label": "balanced",
+   "id": "dg2-r01-006145",
+   "task": "AX1",
+   "round": 1,
+   "cell": "AX1/L/balanced",
+   "observation_tokens": [
+    "AX1",
+    "I",
+    "x",
+    "I",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "I",
+    "i",
+    "i",
+    "I",
+    "d",
+    "a",
+    "I",
+    "I",
+    "a",
+    "i",
+    "I",
+    "i",
+    "h",
+    "SEP",
+    "y",
+    "I",
+    "I",
+    "I",
+    "b",
+    "f",
+    "I",
+    "b",
+    "j",
+    "I",
+    "I",
+    "f",
+    "i",
+    "I",
+    "f",
+    "f"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "I",
+    "i",
+    "i",
+    "I",
+    "d",
+    "a",
+    "I",
+    "I",
+    "a",
+    "i",
+    "I",
+    "i",
+    "h",
+    "I",
+    "I",
+    "I",
+    "I",
+    "b",
+    "f",
+    "I",
+    "b",
+    "j",
+    "I",
+    "I",
+    "f",
+    "i",
+    "I",
+    "f",
+    "f",
+    "I",
+    "I",
+    "I",
+    "i",
+    "i",
+    "I",
+    "d",
+    "a",
+    "I",
+    "I",
+    "a",
+    "i",
+    "I",
+    "i",
+    "h",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "I",
+    "i",
+    "i",
+    "I",
+    "d",
+    "a",
+    "I",
+    "I",
+    "a",
+    "i",
+    "I",
+    "i",
+    "h"
+   ],
+   "y_tokens": [
+    "I",
+    "I",
+    "I",
+    "b",
+    "f",
+    "I",
+    "b",
+    "j",
+    "I",
+    "I",
+    "f",
+    "i",
+    "I",
+    "f",
+    "f"
+   ],
+   "features": {
+    "len_x": 15,
+    "len_y": 15,
+    "len_out": 47,
+    "band_x": "L",
+    "band_y": "L",
+    "x_kind": "formula",
+    "y_kind": "formula",
+    "x_structure": "balanced",
+    "y_structure": "balanced",
+    "content_class_x": "balanced",
+    "content_class_y": "balanced",
+    "relation_class": null,
+    "template": "IxIyx"
+   }
+  },
+  {
+   "label": "single",
+   "id": "dg2-r01-007531",
+   "task": "AX1",
+   "round": 1,
+   "cell": "AX1/S/single",
+   "observation_tokens": [
+    "AX1",
+    "I",
+    "x",
+    "I",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "a",
+    "a",
+    "SEP",
+    "y",
+    "I",
+    "b",
+    "I",
+    "c",
+    "I",
+    "j",
+    "a"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "a",
+    "a",
+    "I",
+    "I",
+    "b",
+    "I",
+    "c",
+    "I",
+    "j",
+    "a",
+    "I",
+    "a",
+    "a",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "a",
+    "a"
+   ],
+   "y_tokens": [
+    "I",
+    "b",
+    "I",
+    "c",
+    "I",
+    "j",
+    "a"
+   ],
+   "features": {
+    "len_x": 3,
+    "len_y": 7,
+    "len_out": 15,
+    "band_x": "S",
+    "band_y": "M",
+    "x_kind": "formula",
+    "y_kind": "formula",
+    "x_structure": "single",
+    "y_structure": "right",
+    "content_class_x": "chain_right",
+    "content_class_y": "chain_right",
+    "relation_class": null,
+    "template": "IxIyx"
+   }
+  },
+  {
+   "label": "mixed_xl",
+   "id": "dg2-r01-007905",
+   "task": "AX1",
+   "round": 1,
+   "cell": "AX1/XL/mixed",
+   "observation_tokens": [
+    "AX1",
+    "I",
+    "x",
+    "I",
+    "y",
+    "x",
+    "SEP",
+    "x",
+    "I",
+    "I",
+    "f",
+    "I",
+    "e",
+    "I",
+    "I",
+    "I",
+    "I",
+    "f",
+    "h",
+    "j",
+    "I",
+    "g",
+    "b",
+    "I",
+    "i",
+    "a",
+    "f",
+    "SEP",
+    "y",
+    "I",
+    "a",
+    "e"
+   ],
+   "target_tokens": [
+    "I",
+    "I",
+    "I",
+    "f",
+    "I",
+    "e",
+    "I",
+    "I",
+    "I",
+    "I",
+    "f",
+    "h",
+    "j",
+    "I",
+    "g",
+    "b",
+    "I",
+    "i",
+    "a",
+    "f",
+    "I",
+    "I",
+    "a",
+    "e",
+    "I",
+    "I",
+    "f",
+    "I",
+    "e",
+    "I",
+    "I",
+    "I",
+    "I",
+    "f",
+    "h",
+    "j",
+    "I",
+    "g",
+    "b",
+    "I",
+    "i",
+    "a",
+    "f",
+    "<eos>"
+   ],
+   "x_tokens": [
+    "I",
+    "I",
+    "f",
+    "I",
+    "e",
+    "I",
+    "I",
+    "I",
+    "I",
+    "f",
+    "h",
+    "j",
+    "I",
+    "g",
+    "b",
+    "I",
+    "i",
+    "a",
+    "f"
+   ],
+   "y_tokens": [
+    "I",
+    "a",
+    "e"
+   ],
+   "features": {
+    "len_x": 19,
+    "len_y": 3,
+    "len_out": 43,
+    "band_x": "XL",
+    "band_y": "S",
+    "x_kind": "formula",
+    "y_kind": "formula",
+    "x_structure": "mixed",
+    "y_structure": "single",
+    "content_class_x": "mixed",
+    "content_class_y": "chain_right",
+    "relation_class": null,
+    "template": "IxIyx"
+   }
+  }
+ ],
+ "discrepancies": [],
+ "hard_failures": [],
+ "unverified": [
+  "generator determinism / byte-identical regeneration (would require running src, forbidden here); instead the frozen determinism sha256 claim was compared with the row-stream sha computed from the shipped shards and combined file",
+  "hash-recipe equivalence with the JS implementation beyond corpus hash reproduction",
+  "generation-seed provenance (rng_stream labels are not independently recomputable)",
+  "deep-pool anchor membership itself (hash-derived instance lists are generator-internal); pool cardinality and cross-task coverage were verified from declared flags and data",
+  "learning value / model behaviour (out of scope; no sealed test exists)",
+  "the exact definition of the DESIGN 'alpha-normalised family' metric (two natural readings reported)"
+ ],
+ "nonclaims": [
+  "dev and diag panels are public correlated diagnostics; there is no sealed confirmation set",
+  "no learning-value claim is made or supported by this review",
+  "this review checks data correctness/honesty, not design goodness"
+ ],
+ "verdict": {
+  "status": "PASS",
+  "hard_failures": [],
+  "discrepancies": []
+ },
+ "before_fix": {
+  "note": "BEFORE-FIX record captured by independent reviewer dg2-reviewer before the Lead regenerated the pool to fix per-cell row ids. The old pool file was being replaced when this record was written; row-level numbers come from the independent checker run over the pre-fix data/pool/train-65536.jsonl.gz (preserved in review/core-verify.json).",
+  "captured_utc": "2026-12-13T02:43:00Z",
+  "pre_fix_combined_sha256_claim_from_old_FINAL-CORPUS.json": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b",
+  "pre_fix_row_verification": {
+   "checked": 65536,
+   "passed": 65536,
+   "failed": 0
+  },
+  "pre_fix_uniqueness": {
+   "distinct_ids": 4096,
+   "duplicate_id_rows": 61440,
+   "max_id_multiplicity": 47,
+   "duplicate_row_key_rows": 0,
+   "exact_duplicate_rows": 0,
+   "duplicate_id_examples": [
+    {
+     "id": "dg2-r01-000001",
+     "rows": 47
+    },
+    {
+     "id": "dg2-r01-000002",
+     "rows": 47
+    },
+    {
+     "id": "dg2-r01-000003",
+     "rows": 47
+    },
+    {
+     "id": "dg2-r01-000004",
+     "rows": 47
+    },
+    {
+     "id": "dg2-r01-000005",
+     "rows": 47
+    }
+   ]
+  },
+  "pre_fix_distributions": {
+   "task_rows": {
+    "COPY": 16384,
+    "REPEAT": 16384,
+    "CONCAT": 16384,
+    "AX1": 16384
+   },
+   "ax1_structure_rows": {
+    "atom": 1536,
+    "balanced": 1696,
+    "left": 4232,
+    "mixed": 2848,
+    "right": 4232,
+    "single": 1840
+   },
+   "ax1_len_x_hist": {
+    "1": 1536,
+    "3": 1840,
+    "5": 2768,
+    "7": 2121,
+    "9": 1271,
+    "11": 854,
+    "13": 886,
+    "15": 1652,
+    "17": 921,
+    "19": 907,
+    "21": 857,
+    "23": 771
+   },
+   "cells": 47,
+   "min_cell_rows": 680,
+   "kind_rows": {
+    "x:formula": 36032,
+    "x:sequence": 29504,
+    "y:formula": 18017,
+    "y:sequence": 14751
+   },
+   "x_formula_rows": {
+    "AX1": 16384,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "formula_operand_rows": {
+    "AX1": 16384,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "i_operand_rows": {
+    "AX1": 16284,
+    "CONCAT": 6528,
+    "COPY": 6560,
+    "REPEAT": 6560
+   },
+   "anchor_rows": {
+    "AX1": 9880,
+    "CONCAT": 4048,
+    "COPY": 1620,
+    "REPEAT": 1620
+   },
+   "distinct_x_content_ids": 43330,
+   "concat_relation_rows": {
+    "contained_xy": 2736,
+    "contained_yx": 2728,
+    "disjoint": 2728,
+    "equal": 2736,
+    "overlap_prefix": 2728,
+    "overlap_suffix": 2728
+   },
+   "distinct_alpha_families": 32439
+  }
+ },
+ "fixed_defect": {
+  "found_by": "dg2-reviewer independent check (this review)",
+  "description": "per-cell row-id counter produced duplicate ids within each round (dg2-r01-000001 occurred in every cell); row ids are corpus-global after fix",
+  "fix_commit": "8905cb9",
+  "before_fix": {
+   "distinct_ids": 4096,
+   "duplicate_id_rows": 61440,
+   "max_id_multiplicity": 47,
+   "duplicate_row_keys": 0,
+   "exact_duplicate_rows": 0
+  },
+  "after_fix": {
+   "distinct_ids": 65536,
+   "duplicate_id_rows": 0,
+   "max_id_multiplicity": 1
+  }
+ },
+ "metric_notes": [
+  "METRIC-LABEL: final-audit 'i_operand_rows' counts rows whose X token string contains I (AX1 14848); the any-operand reading (X or Y contains I) gives AX1 16284. Both are correct metrics; the label should say which one is used.",
+  "final-audit 'structure'/'anchor_rows' and all other counts match the independent recount exactly; the pre-fix duplicate-id defect was not reported by the pre-fix audit.",
+  "ANCHOR-SHARE: corrected PROTOCOL-V2 5.3 now states that COPY/REPEAT are at about 25% anchor share (row-uniqueness forces early anchor exhaustion) while AX1/CONCAT keep cycling at about 60-62%. Independent values are exactly 24.7% (COPY/REPEAT, 1620/6560), 62.0% (CONCAT) and 60.3% (AX1) -- consistent with the corrected text. The previously claimed '>= half of formula rows' was arithmetically impossible for COPY/REPEAT (two rows with the same X there have identical observation and target).",
+  "ALPHA-FAMILY: the declared recipe task U+001E alpha(X) U+001E alpha(Y) (alpha = first-occurrence index for content tokens, I kept, alpha(Y) empty when Y is absent) reproduces the claimed 41,124 exactly. The multiset reading gives 32,439, which is a different normalisation, not the declared metric.",
+  "DOCUMENT-LOCATION: SCHEMA-V2.md as read at audit time still contains only the old skeleton_key wording in section 9 (symbol-multiset for sequences); the declared alpha-family recipe was verified from the Lead-supplied definition. Worth landing that text in the schema.",
+  "anchor coverage: 1630/1630 by operand token-string identity (the atom pool appears as length-1 sequence operands in COPY/REPEAT/CONCAT), but only 1620/1630 by kind-prefixed formula content id outside AX1.",
+  "adapter rows carry content_anchors.y=false even where no Y operand exists (harmless metadata; anchor flags are explicitly not a correctness check per SCHEMA-V2 section 1)."
+ ]
+}

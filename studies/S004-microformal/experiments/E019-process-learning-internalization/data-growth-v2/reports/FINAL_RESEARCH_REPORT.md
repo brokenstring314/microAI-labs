@@ -50,6 +50,11 @@ that iteration.
 
 - Independent verifier: 65,536/65,536 pass (all rows, all artifacts).
 - Audit: pass (0 error, 0 warn), 1 declared info (dev content overlap).
+- A fresh independent reviewer (own implementation, not the generator) re-verified
+  **197,888/197,888 rows** across core (65,536), dev (512), diag (768), variants
+  (65,536) and adapter (65,536): PASS, 0 failures, 0 discrepancies
+  (`review/INDEPENDENT_AUDIT.md`). The reviewer also found the duplicate-row-id
+  defect in an earlier build, which was fixed and disclosed.
 - Determinism: regenerate → byte-identical row stream; match.
 - Adapter: 65,536/65,536 pass; targets and operands unchanged from DG-1.
 - Variants: each 16,384 rows, independently verified, withheld condition

@@ -1,0 +1,215 @@
+{
+ "protocol": "E019-DG-2",
+ "files": [
+  {
+   "path": "D:\\Workspace\\Lab\\AI-research-labs\\MicroAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\pool\\train-65536.jsonl.gz",
+   "checked": 65536,
+   "passed": 65536,
+   "failed": 0,
+   "failures_by_reason": {},
+   "failure_samples": [],
+   "duplicate_id_rows": 61440,
+   "distinct_ids": 4096,
+   "max_id_multiplicity": 47,
+   "duplicate_row_key_rows": 0,
+   "exact_duplicate_rows": 0,
+   "aggregates": {
+    "rows": 65536,
+    "task_rows": {
+     "COPY": 16384,
+     "REPEAT": 16384,
+     "CONCAT": 16384,
+     "AX1": 16384
+    },
+    "cell_rows": {
+     "AX1/L/balanced": 848,
+     "AX1/L/left": 848,
+     "AX1/L/mixed": 848,
+     "AX1/L/right": 848,
+     "AX1/M/balanced": 848,
+     "AX1/M/left": 848,
+     "AX1/M/mixed": 848,
+     "AX1/M/right": 848,
+     "AX1/S/atom": 1536,
+     "AX1/S/left": 1384,
+     "AX1/S/right": 1384,
+     "AX1/S/single": 1840,
+     "AX1/XL/left": 1152,
+     "AX1/XL/mixed": 1152,
+     "AX1/XL/right": 1152,
+     "CONCAT/L/contained_xy": 680,
+     "CONCAT/L/contained_yx": 680,
+     "CONCAT/L/disjoint": 680,
+     "CONCAT/L/equal": 680,
+     "CONCAT/L/overlap_prefix": 680,
+     "CONCAT/L/overlap_suffix": 680,
+     "CONCAT/M/contained_xy": 688,
+     "CONCAT/M/contained_yx": 680,
+     "CONCAT/M/disjoint": 680,
+     "CONCAT/M/equal": 688,
+     "CONCAT/M/overlap_prefix": 680,
+     "CONCAT/M/overlap_suffix": 680,
+     "CONCAT/S/contained_xy": 688,
+     "CONCAT/S/contained_yx": 688,
+     "CONCAT/S/disjoint": 688,
+     "CONCAT/S/equal": 688,
+     "CONCAT/S/overlap_prefix": 688,
+     "CONCAT/S/overlap_suffix": 688,
+     "CONCAT/XL/contained_xy": 680,
+     "CONCAT/XL/contained_yx": 680,
+     "CONCAT/XL/disjoint": 680,
+     "CONCAT/XL/equal": 680,
+     "CONCAT/XL/overlap_prefix": 680,
+     "CONCAT/XL/overlap_suffix": 680,
+     "COPY/L": 4096,
+     "COPY/M": 4096,
+     "COPY/S": 4096,
+     "COPY/XL": 4096,
+     "REPEAT/L": 4096,
+     "REPEAT/M": 4096,
+     "REPEAT/S": 4096,
+     "REPEAT/XL": 4096
+    },
+    "cells": 47,
+    "min_cell_rows": 680,
+    "band_rows": {
+     "AX1.L": 3392,
+     "AX1.M": 3392,
+     "AX1.S": 6144,
+     "AX1.XL": 3456,
+     "CONCAT.L": 4080,
+     "CONCAT.M": 4096,
+     "CONCAT.S": 4128,
+     "CONCAT.XL": 4080,
+     "COPY.L": 4096,
+     "COPY.M": 4096,
+     "COPY.S": 4096,
+     "COPY.XL": 4096,
+     "REPEAT.L": 4096,
+     "REPEAT.M": 4096,
+     "REPEAT.S": 4096,
+     "REPEAT.XL": 4096
+    },
+    "ax1_structure_rows": {
+     "atom": 1536,
+     "balanced": 1696,
+     "left": 4232,
+     "mixed": 2848,
+     "right": 4232,
+     "single": 1840
+    },
+    "ax1_band_structure_rows": {
+     "L/balanced": 848,
+     "L/left": 848,
+     "L/mixed": 848,
+     "L/right": 848,
+     "M/balanced": 848,
+     "M/left": 848,
+     "M/mixed": 848,
+     "M/right": 848,
+     "S/atom": 1536,
+     "S/left": 1384,
+     "S/right": 1384,
+     "S/single": 1840,
+     "XL/left": 1152,
+     "XL/mixed": 1152,
+     "XL/right": 1152
+    },
+    "ax1_len_x_hist": {
+     "1": 1536,
+     "3": 1840,
+     "5": 2768,
+     "7": 2121,
+     "9": 1271,
+     "11": 854,
+     "13": 886,
+     "15": 1652,
+     "17": 921,
+     "19": 907,
+     "21": 857,
+     "23": 771
+    },
+    "ax1_len_y_hist": {
+     "1": 1248,
+     "3": 1490,
+     "5": 2279,
+     "7": 2512,
+     "9": 1509,
+     "11": 798,
+     "13": 819,
+     "15": 1609,
+     "17": 1029,
+     "19": 1015,
+     "21": 1072,
+     "23": 1004
+    },
+    "concat_relation_rows": {
+     "contained_xy": 2736,
+     "contained_yx": 2728,
+     "disjoint": 2728,
+     "equal": 2736,
+     "overlap_prefix": 2728,
+     "overlap_suffix": 2728
+    },
+    "kind_rows": {
+     "x:formula": 36032,
+     "x:sequence": 29504,
+     "y:formula": 18017,
+     "y:sequence": 14751
+    },
+    "x_formula_rows": {
+     "AX1": 16384,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "formula_operand_rows": {
+     "AX1": 16384,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_operand_rows": {
+     "AX1": 16284,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_x_rows": {
+     "AX1": 14848,
+     "CONCAT": 6528,
+     "COPY": 6560,
+     "REPEAT": 6560
+    },
+    "i_y_rows": {
+     "AX1": 15136,
+     "CONCAT": 4756
+    },
+    "anchor_rows": {
+     "AX1": 9880,
+     "CONCAT": 4048,
+     "COPY": 1620,
+     "REPEAT": 1620
+    },
+    "distinct_x_content_ids": 43330,
+    "distinct_y_content_ids": 27068,
+    "distinct_x_token_strings": 43320,
+    "distinct_x_token_strings_by_task": {
+     "AX1": 7703,
+     "CONCAT": 12339,
+     "COPY": 16384,
+     "REPEAT": 16384
+    },
+    "distinct_alpha_families": 32439,
+    "distinct_alpha_families_by_task": {
+     "AX1": 12664,
+     "CONCAT": 10728,
+     "COPY": 4561,
+     "REPEAT": 4486
+    }
+   },
+   "file_sha256": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b"
+  }
+ ],
+ "status": "pass"
+}

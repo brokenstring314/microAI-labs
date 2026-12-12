@@ -84,6 +84,9 @@ moved to left/right.
 
 Anchor pools: atom 10; single 100; S left 100; S right 100; deep: M/L
 4 families x 120 = 960, XL 3 families x 120 = 360. Total **1,630 anchors**.
+All anchors appear in all four tasks. Anchor-row shares differ by task: COPY/
+REPEAT about 25% of formula rows (their rows need unique X, so anchors are
+consumed early and local instances follow), AX1/CONCAT about 60%.
 
 Coverage arithmetic (anchor + local alternation, 50% anchor share):
 - AX1: single 1,840 rows -> anchor rows 1,840 (whole pool is anchors; 18x reuse);

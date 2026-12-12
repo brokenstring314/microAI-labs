@@ -85,6 +85,18 @@ import generator code.
   len 1 -> "atom"; len 3 -> "single"; else class chain_left -> "left",
   chain_right -> "right", balanced -> "balanced", mixed -> "mixed".
 - content_class: formula class for kind=formula; sequence class for kind=sequence.
+- Derived distribution metrics used in reports and audit (not row fields):
+  - `reuse_ratio` = rows / distinct X content ids;
+  - `i_operand_rows` = rows whose **X** operand contains `I`;
+    `any_i_operand_rows` = rows where **X or Y** contains `I` (for COPY/REPEAT the
+    two coincide);
+  - `alpha_family` = task + U+001E + alpha(X) + U+001E + alpha(Y), where
+    alpha(token string) maps every content token to its first-occurrence index
+    (0,1,2,…) and keeps `I` unchanged, and alpha(Y) is empty when Y does not
+    exist. `alpha_families` is the number of distinct keys; with this exact
+    recipe the DG-2 pool has **41,124** families over 65,536 rows
+    (rows/family 1.594). Other normalisation readings (e.g. symbol-multiset
+    skeletons) give different counts and are different metrics.
 - structure_class: "-" for COPY/REPEAT; else "<x>_atomic|<y>_atomic" style using
   operand token lengths (atomic = 1).
 - relation_class: CONCAT only, DG-1 precedence: equal; contained_xy; contained_yx;

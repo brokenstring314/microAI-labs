@@ -1,0 +1,111 @@
+{
+ "note": "BEFORE-FIX record captured by independent reviewer dg2-reviewer before the Lead regenerated the pool to fix per-cell row ids. The old pool file was being replaced when this record was written; row-level numbers come from the independent checker run over the pre-fix data/pool/train-65536.jsonl.gz (preserved in review/core-verify.json).",
+ "captured_utc": "2026-12-13T02:43:00Z",
+ "pre_fix_combined_sha256_claim_from_old_FINAL-CORPUS.json": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b",
+ "pre_fix_row_verification": {
+  "checked": 65536,
+  "passed": 65536,
+  "failed": 0
+ },
+ "pre_fix_uniqueness": {
+  "distinct_ids": 4096,
+  "duplicate_id_rows": 61440,
+  "max_id_multiplicity": 47,
+  "duplicate_row_key_rows": 0,
+  "exact_duplicate_rows": 0,
+  "duplicate_id_examples": [
+   {
+    "id": "dg2-r01-000001",
+    "rows": 47
+   },
+   {
+    "id": "dg2-r01-000002",
+    "rows": 47
+   },
+   {
+    "id": "dg2-r01-000003",
+    "rows": 47
+   },
+   {
+    "id": "dg2-r01-000004",
+    "rows": 47
+   },
+   {
+    "id": "dg2-r01-000005",
+    "rows": 47
+   }
+  ]
+ },
+ "pre_fix_distributions": {
+  "task_rows": {
+   "COPY": 16384,
+   "REPEAT": 16384,
+   "CONCAT": 16384,
+   "AX1": 16384
+  },
+  "ax1_structure_rows": {
+   "atom": 1536,
+   "balanced": 1696,
+   "left": 4232,
+   "mixed": 2848,
+   "right": 4232,
+   "single": 1840
+  },
+  "ax1_len_x_hist": {
+   "1": 1536,
+   "3": 1840,
+   "5": 2768,
+   "7": 2121,
+   "9": 1271,
+   "11": 854,
+   "13": 886,
+   "15": 1652,
+   "17": 921,
+   "19": 907,
+   "21": 857,
+   "23": 771
+  },
+  "cells": 47,
+  "min_cell_rows": 680,
+  "kind_rows": {
+   "x:formula": 36032,
+   "x:sequence": 29504,
+   "y:formula": 18017,
+   "y:sequence": 14751
+  },
+  "x_formula_rows": {
+   "AX1": 16384,
+   "CONCAT": 6528,
+   "COPY": 6560,
+   "REPEAT": 6560
+  },
+  "formula_operand_rows": {
+   "AX1": 16384,
+   "CONCAT": 6528,
+   "COPY": 6560,
+   "REPEAT": 6560
+  },
+  "i_operand_rows": {
+   "AX1": 16284,
+   "CONCAT": 6528,
+   "COPY": 6560,
+   "REPEAT": 6560
+  },
+  "anchor_rows": {
+   "AX1": 9880,
+   "CONCAT": 4048,
+   "COPY": 1620,
+   "REPEAT": 1620
+  },
+  "distinct_x_content_ids": 43330,
+  "concat_relation_rows": {
+   "contained_xy": 2736,
+   "contained_yx": 2728,
+   "disjoint": 2728,
+   "equal": 2736,
+   "overlap_prefix": 2728,
+   "overlap_suffix": 2728
+  },
+  "distinct_alpha_families": 32439
+ }
+}

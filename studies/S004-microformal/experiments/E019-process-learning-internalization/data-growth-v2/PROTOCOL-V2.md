@@ -182,9 +182,14 @@ for deep families):
 | deep (band, family): M/L left/right/balanced/mixed, XL left/right/mixed | 120 each (M/L: 4 families; XL: 3 families = 1,320) | all tasks |
 | **total anchors** | **1,630** | |
 
-Every task draws at least half of its formula rows from the anchor pools
-(atom and single pools are exhausted completely; left/right alternate anchor/local).
-The plan guarantees at least one occurrence of **every** anchor in **every** task
+Every task draws its first anchor-pool rows per family from the anchor pools, so
+every anchor occurs at least once in every task. After the pool is exhausted the
+row-uniqueness constraint decides what happens next: COPY/REPEAT rows have no Y,
+so their X must be unique and they move to local instances early (about 25% of
+their formula rows are anchor rows); AX1 and CONCAT can repeat X with different
+Y, so they keep cycling anchors (about 60-62% of their formula rows are anchor
+rows). The plan guarantees at least one occurrence of **every** anchor in
+**every** task
 (see `DESIGN.md` section 3 for the arithmetic), so the four tasks share a declared
 common operand population. Non-anchor (local) instances are drawn from the same
 family/band distribution and are task-specific.

@@ -49,6 +49,9 @@ in git history and are superseded by this build. Reviewer evidence:
 - Determinism: regeneration from config + accumulated keys produces byte-identical
   JSONL (`data/manifests/reproduce-check.json`, status `match`; SHA256
   `fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d`).
+- A fresh independent reviewer (separate context, own checker) verified
+  **197,888/197,888 rows** across core, dev, diag, variants and adapter, verdict
+  PASS (0 failures, 0 discrepancies); report `review/INDEPENDENT_AUDIT.md`.
 - Coverage: 47/47 cells ≥ 680 rows; AX1 structure floors met; every one of the
   1,630 declared anchors appears in all four tasks.
 - Leakage: train↔dev exact row_key overlap 0; train↔diag 0. Dev shares X token
