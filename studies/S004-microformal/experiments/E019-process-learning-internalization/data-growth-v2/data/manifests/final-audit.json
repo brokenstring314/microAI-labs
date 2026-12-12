@@ -119,6 +119,12 @@
       "CONCAT": 6528,
       "AX1": 14848
     },
+    "any_i_operand_rows": {
+      "COPY": 6560,
+      "REPEAT": 6560,
+      "CONCAT": 6528,
+      "AX1": 16284
+    },
     "anchor_rows": {
       "COPY": 1620,
       "REPEAT": 1620,

@@ -29,6 +29,7 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
   const anchorRows = {};
   const formulaRows = {};
   const iOperandRows = {};
+  const anyIOperandRows = {};
   const xContentIds = new Map();
   const rowKeys = new Set();
   const rowIds = new Set();
@@ -122,6 +123,9 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
     if (feat.relation_class) relationCounts[feat.relation_class] = (relationCounts[feat.relation_class] || 0) + 1;
     kindCounts[feat.x_kind] = (kindCounts[feat.x_kind] || 0) + 1;
     if (x.includes(I_TOKEN)) iOperandRows[row.task] = (iOperandRows[row.task] || 0) + 1;
+    if (x.includes(I_TOKEN) || (yTokensPresent(row) && row.observation.tokens.slice(row.observation.layout.y_start, row.observation.layout.y_start + row.observation.layout.y_len).includes(I_TOKEN))) {
+      anyIOperandRows[row.task] = (anyIOperandRows[row.task] || 0) + 1;
+    }
     xContentIds.set(row.provenance.content_ids.x, (xContentIds.get(row.provenance.content_ids.x) || 0) + 1);
 
     if (rowKeys.has(feat.row_key)) { duplicateRowKeys.push(row.id); } else rowKeys.add(feat.row_key);
@@ -186,6 +190,7 @@ export function auditRows(rows, { plan = null, split = "train", expectedProtocol
     kinds: kindCounts,
     formula_rows: formulaRows,
     i_operand_rows: iOperandRows,
+    any_i_operand_rows: anyIOperandRows,
     anchor_rows: anchorRows,
     distinct_x_content_ids: xContentIds.size,
     reuse_ratio: rows.length > 0 ? round4(rows.length / Math.max(1, xContentIds.size)) : 0,
@@ -218,6 +223,9 @@ function expectedTemplateTokens(task) {
 const OBSERVATION_VALUES = new Set(["SEP", "x", "y", "I", ...ALPHABET, "COPY", "REPEAT", "CONCAT", "AX1"]);
 const TARGET_VALUES = new Set(["I", ...ALPHABET]);
 function round4(x) { return Math.round(x * 10000) / 10000; }
+function yTokensPresent(row) {
+  return row.task === "CONCAT" || row.task === "AX1";
+}
 
 
 // ---- corpus-scope audit: coverage floors, cross-task anchors, alpha families ----
