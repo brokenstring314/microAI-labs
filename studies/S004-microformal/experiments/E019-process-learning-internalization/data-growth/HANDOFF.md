@@ -71,12 +71,18 @@ extension.
 
 ## 6. Push status
 
-Per the research owner's instruction, **nothing was pushed to GitHub**. The
-branch is local; commits are staged by research stage (design/protocol, engine,
-rounds). To hand the branch over later, either push it from a machine with
-network access or produce a local bundle:
+Pushed to GitHub on 2026-12-12 after the owner confirmed the network was
+available:
 
-    git bundle create e019-data-growth.bundle research/e019-data-growth
+- Remote branch: origin/research/e019-data-growth
+- URL: https://github.com/brokenstring314/microAI-labs/tree/research/e019-data-growth
+- Commits (oldest first): 278b784 (protocol/schema/genesis), edfbab8 (engine),
+  be8576e (round 1), 3477a26 (rounds 2-8 + freeze), babc5aa (verification
+  evidence), e3de65d (final audit calibration), plus this status-update commit.
+- The push was performed commit-by-commit over HTTPS because single-request
+  pushes of the full pack timed out (HTTP 408) and SSH was reset by the network;
+  the resulting remote branch is identical to the local branch tip.
+- No branch other than research/e019-data-growth was modified; main is untouched.
 
 ## 7. Suggested next steps for the lead
 

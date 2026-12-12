@@ -137,5 +137,6 @@ Rounds: 8 x 8,192 = 65,536 accepted rows; every deviation is recorded.
   0 warnings, 6 informational). Determinism: 8/8 rounds byte-identical.
 - Dev 512 + 1,500 public diagnostic rows; inference-only and supervision export
   views in data/pool/exports/.
-- No model training was performed. Push to GitHub is deferred by the owner;
-  all commits are local on research/e019-data-growth. See HANDOFF.md.
+- No model training was performed. The branch is pushed to
+  origin/research/e019-data-growth for research-lead review (see HANDOFF.md);
+  main is untouched.
