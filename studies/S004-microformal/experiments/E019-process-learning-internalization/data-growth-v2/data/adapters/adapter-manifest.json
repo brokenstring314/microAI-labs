@@ -1,0 +1,61 @@
+{
+  "protocol": "E019-DG-2",
+  "artifact": "dg1-template-view",
+  "source_protocol": "E019-DG-1",
+  "rows": 65536,
+  "file": "data\\adapters\\dg1-template-view.jsonl.gz",
+  "sha256": "132db34d3dafab744c0b3a78c33eefbf0f0ba57ff8cae54d43a65939e1acf803",
+  "source_shards": [
+    {
+      "shard": "round-01.jsonl.gz",
+      "rows": 8192,
+      "sha256": "67454e7ba6761ab599ddb019cc4708fe4153da86e5507f9f41b2a2a1696b2159"
+    },
+    {
+      "shard": "round-02.jsonl.gz",
+      "rows": 8192,
+      "sha256": "88dea934a9af1382ad20895ff11c5672981a3e7a7225e88eca9b8e2e7cc55eba"
+    },
+    {
+      "shard": "round-03.jsonl.gz",
+      "rows": 8192,
+      "sha256": "205111b5c9e96eebf55c6a5f22d3e7e470f0cd536029d98889521ff35497b14d"
+    },
+    {
+      "shard": "round-04.jsonl.gz",
+      "rows": 8192,
+      "sha256": "faafcbe2a7e8de2ddbf21f84b08c81d2dd172545998248746d67c583ac1f02d0"
+    },
+    {
+      "shard": "round-05.jsonl.gz",
+      "rows": 8192,
+      "sha256": "13cc857993283979d35469dbaed14e17b60d77cd3312b23fc3ecda9a277b8dd0"
+    },
+    {
+      "shard": "round-06.jsonl.gz",
+      "rows": 8192,
+      "sha256": "1b70d81d4b27e6a142830fc0a2f6cf54ad9cfa2c2cd1c08a5a6af6a6d287a9ff"
+    },
+    {
+      "shard": "round-07.jsonl.gz",
+      "rows": 8192,
+      "sha256": "224a4120dd81885b1af4f6ad11b18427cbca835adf51e36841e45dccf2011651"
+    },
+    {
+      "shard": "round-08.jsonl.gz",
+      "rows": 8192,
+      "sha256": "3dc6a792bc0ce5297a873fdfde34c1742644df6c381bc2b01f376936a12d4c3b"
+    }
+  ],
+  "verifier": {
+    "status": "pass",
+    "checked": 65536,
+    "passed": 65536,
+    "failed": 0,
+    "report": "data\\adapters\\dg1-template-view.verification.json"
+  },
+  "transformation": "marker+template restoration; operands, targets, splits and ids preserved; AX1 cell ids re-derived under the v2 structure-family rule (DG-1 used a-a/a-c/c-a/c-c shapes)",
+  "config_sha256": "c383ef5a15ca5928d837839ff7e2fdc655acd0a2525976532d43dadb333e39f9",
+  "created_at_utc": "2026-12-12T18:23:44.052Z",
+  "note": "Compatibility view of the frozen DG-1 corpus under the DG-2 template convention; not a new training corpus and not merged into the DG-2 pool."
+}

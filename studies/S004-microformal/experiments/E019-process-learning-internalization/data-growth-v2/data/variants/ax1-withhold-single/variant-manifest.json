@@ -1,0 +1,106 @@
+{
+  "protocol": "E019-DG-2",
+  "variant": "ax1-withhold-single",
+  "condition": {
+    "ax1_exclude_families": [
+      "single"
+    ]
+  },
+  "rows": 16384,
+  "rows_per_task": 4096,
+  "file": "data\\variants\\ax1-withhold-single\\train-16384.jsonl.gz",
+  "sha256": "60fe524e99f57cd654d7b7ba13479d3f434ad0d8e4af42c8bb73eb214d887f8a",
+  "cell_rows": {
+    "COPY/L": 1024,
+    "COPY/M": 1024,
+    "COPY/S": 1024,
+    "COPY/XL": 1024,
+    "REPEAT/L": 1024,
+    "REPEAT/M": 1024,
+    "REPEAT/S": 1024,
+    "REPEAT/XL": 1024,
+    "CONCAT/L/contained_xy": 171,
+    "CONCAT/L/contained_yx": 171,
+    "CONCAT/L/disjoint": 170,
+    "CONCAT/L/equal": 171,
+    "CONCAT/L/overlap_prefix": 171,
+    "CONCAT/L/overlap_suffix": 170,
+    "CONCAT/M/contained_xy": 171,
+    "CONCAT/M/contained_yx": 171,
+    "CONCAT/M/disjoint": 171,
+    "CONCAT/M/equal": 171,
+    "CONCAT/M/overlap_prefix": 171,
+    "CONCAT/M/overlap_suffix": 171,
+    "CONCAT/S/contained_xy": 171,
+    "CONCAT/S/contained_yx": 171,
+    "CONCAT/S/disjoint": 171,
+    "CONCAT/S/equal": 171,
+    "CONCAT/S/overlap_prefix": 171,
+    "CONCAT/S/overlap_suffix": 171,
+    "CONCAT/XL/contained_xy": 170,
+    "CONCAT/XL/contained_yx": 170,
+    "CONCAT/XL/disjoint": 170,
+    "CONCAT/XL/equal": 170,
+    "CONCAT/XL/overlap_prefix": 170,
+    "CONCAT/XL/overlap_suffix": 170,
+    "AX1/L/balanced": 239,
+    "AX1/L/left": 239,
+    "AX1/L/mixed": 239,
+    "AX1/L/right": 239,
+    "AX1/M/balanced": 239,
+    "AX1/M/left": 239,
+    "AX1/M/mixed": 239,
+    "AX1/M/right": 239,
+    "AX1/S/atom": 432,
+    "AX1/S/left": 390,
+    "AX1/S/right": 390,
+    "AX1/XL/left": 324,
+    "AX1/XL/mixed": 324,
+    "AX1/XL/right": 324
+  },
+  "task_rows": {
+    "COPY": 4096,
+    "REPEAT": 4096,
+    "CONCAT": 4096,
+    "AX1": 4096
+  },
+  "structure_rows": {
+    "left": 2662,
+    "right": 2662,
+    "balanced": 1090,
+    "mixed": 1818,
+    "single": 344,
+    "atom": 432
+  },
+  "formula_rows": {
+    "COPY": 1640,
+    "REPEAT": 1640,
+    "CONCAT": 1632,
+    "AX1": 4096
+  },
+  "i_operand_rows": {
+    "COPY": 1640,
+    "REPEAT": 1640,
+    "CONCAT": 1632,
+    "AX1": 3664
+  },
+  "anchor_rows": {
+    "COPY": 1480,
+    "REPEAT": 1480,
+    "CONCAT": 1037,
+    "AX1": 2268
+  },
+  "core_x_overlap_rows": 8742,
+  "distinct_x_token_strings": 10757,
+  "generator_version": "dg2-gen-1.0.0",
+  "config_sha256": "c383ef5a15ca5928d837839ff7e2fdc655acd0a2525976532d43dadb333e39f9",
+  "created_at_utc": "2026-12-12T18:22:58.233Z",
+  "note": "Separate training condition, generated from the DG-2 protocol under one withheld condition; never mixed into the core pool and not evidence about learning value.",
+  "verification": {
+    "status": "pass",
+    "checked": 16384,
+    "passed": 16384,
+    "failed": 0,
+    "report": "data\\variants\\ax1-withhold-single\\train-16384.verification.json"
+  }
+}
