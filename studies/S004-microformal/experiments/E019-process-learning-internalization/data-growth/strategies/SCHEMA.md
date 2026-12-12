@@ -76,9 +76,14 @@ rounds.counts_per_task):
    round_overrides).
 2. Normalize task_shares to N_t with exact largest-remainder allocation
    (src/rng.mjs splitCounts) -> rows per strategy.
-3. For each strategy, distribute its rows over its task cells by cell_weights
-   (equal if omitted), after removing cell_excludes (wildcard '*' matches any
-   single part). Exact largest-remainder allocation again.
+3. For each strategy, distribute its rows over its task cells by cell_weights.
+   If cell_weights is ABSENT for a task, distribution is equal over all task
+   cells. If PRESENT, only the listed cells participate; cells absent from the
+   map weigh 0 (this is what DG-S06's XL-only and DG-S07's a-c-only designs
+   require). cell_excludes (exact ids or '*' wildcards) are removed first. Exact
+   largest-remainder allocation again. Coverage floors are enforced over all
+   strategies combined, so a subset strategy cannot starve a cell covered by
+   another strategy.
 4. Validate: every cell of every task gets >= growth.config.coverage
    per_round_cell_min rows in total across strategies (else warn/error);
    requested rows per cell <= capacity_guard (cell_capacity_total /
@@ -102,7 +107,25 @@ can inspect the intended distribution before/after materialization.
 - sequence.alphabet_size_range: number of distinct symbols available for the
   operand's construction (default [10,10]).
 - sequence.length_mode: balanced_in_band (even coverage across lengths in the
-  cell band), boundary_emphasis {boundary_share}, favor_lengths {values, share}.
+  cell band); boundary_emphasis {boundary_share} where boundary values per band
+  are {band.min, band.min+1, band.max-1, band.max} deduplicated, boundary_share
+  is the TOTAL mass distributed evenly over all boundary values, and the
+  remainder is distributed evenly over non-boundary values.
+  NOTE (round-1 adjudication): this 4-value set covers most S/M lengths, so a
+  separate mode edge_emphasis {boundary_share} uses only the band EDGES
+  {band.min, band.max} (2 values, total mass boundary_share, remainder over
+  interior). DG-S04 moved to edge_emphasis for round 2; boundary_emphasis stays
+  frozen so round-1 reproduction is unaffected. favor_lengths
+  {values, share}).
+- formula node bands: S 1-3, M 4-5, L 6-8, XL 9-12. boundary node counts =
+  {bandNodeMin, bandNodeMin+1, bandNodeMax-1, bandNodeMax}; boundary_share is
+  total mass over those values, distributed evenly. depth_max is 12 (the
+  protocol node cap), so chain_right/chain_left remain constructible at XL.
+- alphabet_size_range is PER OPERAND (X and Y may use different symbol pools
+  when a relation requires it); it does not force a shared pool.
+- The generator must construct CONCAT rows for the declared cell relation by
+  construction. Rows whose recomputed relation_class is mixed_overlap are
+  forbidden in the core pool (a mixed_overlap count > 0 is an audit defect).
 - formula.x_node_mode / y_node_mode: balanced_in_band | boundary_emphasis |
   fixed_atom (y atomic cells only). Node counts must be valid for the band
   (S:1-3, M:4-5, L:6-8, XL:9-12).
@@ -127,6 +150,9 @@ can inspect the intended distribution before/after materialization.
 The plan guard treats band-S sequence cells as >= 1e5 except when a strategy's
 class_mix strongly restricts content (allocator-level capacity warnings then
 cover it). AX1 cells are the only ones with tight closed-form capacity in v1.
+AX1/S/a-a has a hard round cap of 10 rows (config.coverage.cell_round_caps) and
+recovery rounds must not add a-a rows (config.coverage.recovery_rounds_cell_excludes);
+planned total is <=80 of 100 capacity.
 
 ## 3. Review and evolution
 

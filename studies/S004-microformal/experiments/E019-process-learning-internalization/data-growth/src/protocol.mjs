@@ -33,8 +33,9 @@ export const TEMPLATE_TOKENS = [I_TOKEN, X_TOKEN, I_TOKEN, Y_TOKEN, X_TOKEN];
 
 export const CAPS = Object.freeze({
   maxOperandTokens: 24,
-  maxFormulaNodes: 12,
-  maxObservationTokens: 64,
+  maxFormulaAtoms: 12,
+  maxFormulaNodes: 23, // total nodes = token length = 2*atoms-1; implied by maxFormulaAtoms
+  maxObservationTokens: 58,
   maxTargetTokens: 80,
 });
 
@@ -100,6 +101,21 @@ export function observationLayout(task, lenX, lenY) {
   throw new Error("unknown task: " + task);
 }
 
+// Canonical row-level layout object (snake_case) used inside observation.layout.
+// y_* are null for COPY/REPEAT. The independent verifier compares this exactly.
+export function canonicalLayoutObject(task, lenX, lenY) {
+  if (task === TASK.COPY || task === TASK.REPEAT) {
+    return { x_start: 3, x_len: lenX, y_start: null, y_len: null };
+  }
+  if (task === TASK.CONCAT) {
+    return { x_start: 3, x_len: lenX, y_start: 3 + lenX + 2, y_len: lenY };
+  }
+  if (task === TASK.AX1) {
+    return { x_start: 8, x_len: lenX, y_start: 8 + lenX + 2, y_len: lenY };
+  }
+  throw new Error("unknown task: " + task);
+}
+
 export function isSequenceOperand(tokens) {
   if (!Array.isArray(tokens) || tokens.length === 0) return false;
   if (tokens.length > CAPS.maxOperandTokens) return false;
@@ -138,7 +154,7 @@ export function parseFormula(tokens) {
 
 export function isWellFormedFormula(tokens) {
   if (!Array.isArray(tokens) || tokens.length === 0) return false;
-  if (tokens.length > CAPS.maxOperandTokens || tokens.length > 2 * CAPS.maxFormulaNodes - 1) return false;
+  if (tokens.length > CAPS.maxOperandTokens || tokens.length > 2 * CAPS.maxFormulaAtoms - 1) return false;
   return parseFormula(tokens) !== null;
 }
 
@@ -146,28 +162,38 @@ export function formulaClass(tokens) {
   const m = parseFormula(tokens);
   if (!m) throw new Error("malformed formula");
   if (m.nodeCount === 1) return "atom";
-  // Re-parse with structural summaries to classify spine shapes.
-  let pos2 = 0;
-  function parseInfo() {
-    const tok = tokens[pos2];
+  // Canonical bottom-up flag classification (SCHEMA.md section 1.2):
+  //   spineRight(node) = I node, left child atom, right child atom or spineRight
+  //   spineLeft(node)  = I node, right child atom, left child atom or spineLeft
+  //   balanced(node)   = every I node has |nodeCount(left)-nodeCount(right)| <= 1
+  // Precedence: chain_right, then chain_left, then balanced, else mixed.
+  let pos = 0;
+  function info() {
+    const tok = tokens[pos];
     if (ALPHABET.includes(tok)) {
-      pos2 += 1;
-      return { nodes: 1, depth: 1, spine: "atom" };
+      pos += 1;
+      return { nodes: 1, depth: 1, atom: true, spineRight: false, spineLeft: false, balanced: true };
     }
-    pos2 += 1;
-    const left = parseInfo();
-    const right = parseInfo();
-    let spine = "mixed";
-    if (left.spine === "atom" && right.spine === "chain_right") spine = "chain_right";
-    else if (left.spine === "atom" && right.spine === "atom") spine = "chain_right";
-    else if (left.spine === "chain_left" && right.spine === "atom") spine = "chain_left";
-    const balanced = Math.abs(left.nodes - right.nodes) <= 1 && left.depth <= 8 && right.depth <= 8;
-    return { nodes: 1 + left.nodes + right.nodes, depth: 1 + Math.max(left.depth, right.depth), spine, balanced };
+    pos += 1;
+    const left = info();
+    const right = info();
+    if (left === null || right === null) throw new Error("malformed formula");
+    const spineRight = Boolean(left.atom) && (Boolean(right.atom) || right.spineRight);
+    const spineLeft = Boolean(right.atom) && (Boolean(left.atom) || left.spineLeft);
+    const balanced = Boolean(left.balanced) && Boolean(right.balanced) && Math.abs(left.nodes - right.nodes) <= 1;
+    return {
+      nodes: 1 + left.nodes + right.nodes,
+      depth: 1 + Math.max(left.depth, right.depth),
+      atom: false,
+      spineRight,
+      spineLeft,
+      balanced,
+    };
   }
-  const info = parseInfo();
-  if (info.spine === "chain_right") return "chain_right";
-  if (info.spine === "chain_left") return "chain_left";
-  if (info.balanced) return "balanced";
+  const root = info();
+  if (root.spineRight) return "chain_right";
+  if (root.spineLeft) return "chain_left";
+  if (root.balanced) return "balanced";
   return "mixed";
 }
 

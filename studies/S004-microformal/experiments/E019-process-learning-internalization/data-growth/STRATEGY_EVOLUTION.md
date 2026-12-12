@@ -22,3 +22,14 @@ The library itself is the machine-readable state; this file is the human record.
 ## Pending changes
 
 (Reviewers propose, Lead adjudicates; entries appended per adjudicated round.)
+
+## Version 2 — applied for round 2 (adjudicated after round 1)
+
+- Decision: Accept round 1 (verified 9421/9421, plan-conformant, no duplicates) and apply the four review proposals for round 2: rebalance CONCAT toward disjoint, reduce XL-only mass, move DG-S04 to edge emphasis, add periodic-dominant DG-S08, and modestly raise AX1 atomic mass. All changes are library_version 2 and capacity-checked against the round-1 audit (a-a <=10/round, no mixed_overlap rows).
+- Accepted proposals: DP-1, DP-2, DP-3, DP-4
+- Rejected proposals: none
+- Strategy updates: DG-S02, DG-S06, DG-S04, DG-S07
+- New strategies: DG-S08
+- Retired: none
+- Library diff sha256: c74d1fb4c5d476501eae1224f7c0bebc10d066382699ca699ba4d96bada061cf
+- Evidence: research/round-01/packet.json (sha256 989771e5...), review.json/findings R1-F1..R1-F9, audit pass, verifier 9421/9421.

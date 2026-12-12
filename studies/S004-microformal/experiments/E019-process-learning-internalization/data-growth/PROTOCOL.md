@@ -136,9 +136,9 @@ Semantics:
 | Quantity | Cap | Rationale |
 |---|---:|---|
 | sequence operand |X|, |Y| | 24 | covered XL band; keeps all targets <= 80 tokens |
-| AX1 formula node count | 12 | token length = 2n-1 <= 23 |
-| AX1 formula token length | 24 | same cap as sequences |
-| observation tokens | 58 (AX1), 27 (single) | below the historical 80 generation cap |
+| AX1 formula atoms | 12 | total nodes = token length = 2*atoms-1 <= 23 (each atom and each I token is one node) |
+| AX1 formula token length | 23 | = 2*atoms-1 with 12 atoms; also <= the 24 operand token cap |
+| observation tokens | 58 (AX1), 53 (CONCAT), 27 (single) | binding arithmetic bounds; src/protocol.mjs CAPS.maxObservationTokens is the loose global cap 58 |
 | target tokens | 73 (CONCAT), 49 (REPEAT), 75 (AX1 bound), 25 (COPY) | all <= 80 (E8) |
 
 Length bands (used by cell design, not by the model):
@@ -172,10 +172,15 @@ Grouping rules:
 
 ## 7. Exposure tags and cross-role blanking
 
-Every row carries machine-readable exposure tags, e.g:
-'ax1.x1', 'ax1.x2', 'ax1.y', 'concat.x_first', 'concat.x_second',
-'repeat.prefix', 'repeat.suffix', 'x.length_band', 'y.length_band',
-'structure.x_class', and content classes.
+Every row carries the canonical exposure tag set defined in SCHEMA.md section
+1.2 (the only vocabulary): role tags ('ax1.x1', 'ax1.x2', 'ax1.y', 'copy.x',
+'repeat.x_prefix', 'repeat.x_suffix', 'concat.x_first', 'concat.x_last',
+'concat.y'), band tags ('x.length_band:<band>', 'y.length_band:<band>'), AX1
+route tags ('ax1.route.generate_I_required', 'ax1.route.copy_I_possible'),
+content tags ('content.x:<class>', 'content.y:<class>'), AX1 shape tags
+('structure.x_atomic', 'structure.x_compound', 'structure.y_atomic',
+'structure.y_compound'). The former 'template.collision' tag is withdrawn: it
+fires on every compound AX1 formula and is not discriminating.
 
 The blanking facility (src/eval/blanking.mjs, config/blanking/*.json)
 generates **separate, registered training variants** from the same protocol by

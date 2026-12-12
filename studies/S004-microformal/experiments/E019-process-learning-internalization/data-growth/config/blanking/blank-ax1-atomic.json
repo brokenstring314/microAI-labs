@@ -24,5 +24,10 @@
     "task_count_max_abs_deviation": 0,
     "band_count_max_abs_deviation": 0
   },
-  "status": "registered_not_generated"
+  "status": "registered_not_generated",
+  "held_out_features": {
+    "structure_class_contains": [
+      "x_atomic"
+    ]
+  }
 }

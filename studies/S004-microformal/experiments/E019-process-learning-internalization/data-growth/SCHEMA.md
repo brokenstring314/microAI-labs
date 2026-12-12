@@ -80,12 +80,19 @@ with the recorded feature is rejected.
   repeated; else -> primitive.
 - formula content class (AX1 operands): parse prefix F ::= atom | I F F and
   require exactly one complete formula (no leftovers). nodeCount: atom=1, I
-  node = 1 + left + right. depth: atom=1, I node = 1 + max(left, right).
-  class: nodeCount==1 -> atom; else chain_right if every I node has an atom as
-  left child and its right child is atom or chain_right; chain_left if every I
-  node has an atom as right child and its left child is atom or chain_left
-  (test chain_right before chain_left); else balanced if for every I node
-  |nodeCount(left) - nodeCount(right)| <= 1; else mixed.
+  node = 1 + left + right; for a prefix formula nodeCount equals the token
+  length and equals 2*atomCount-1. depth: atom=1, I node = 1 + max(left, right).
+  Compute bottom-up per-node FLAGS: atom = leaf; spineRight(node) = node is I,
+  left child is atom, and right child is atom or spineRight; spineLeft(node) =
+  node is I, right child is atom, and left child is atom or spineLeft;
+  balanced(node) = every I node in the subtree satisfies
+  |nodeCount(left) - nodeCount(right)| <= 1. Class of the whole formula:
+  atom if nodeCount==1; else chain_right if the root flag spineRight; else
+  chain_left if the root flag spineLeft; else balanced if the root flag
+  balanced; else mixed. Precedence is exactly atom > chain_right > chain_left >
+  balanced > mixed. Example: I(I(a,b),c) is chain_left under this flag rule
+  (inner I(a,b) has both spine flags, the root has spineLeft because its left
+  child has the spineLeft flag).
 - structure_class: "-" for COPY/REPEAT; otherwise two parts joined by "|"
   (X part first), each part "x_atomic"/"x_compound"/"y_atomic"/"y_compound"
   with atomic = operand token length 1 and compound = length >= 2.

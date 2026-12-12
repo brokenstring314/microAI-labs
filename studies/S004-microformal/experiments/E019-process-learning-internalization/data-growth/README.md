@@ -123,3 +123,15 @@ Rounds: 8 x 8,192 = 65,536 accepted rows; every deviation is recorded.
 - RESEARCH_LOG.md — chronological narrative of what the AI changed and why.
 - reports/ — per-round growth reports, FINAL_DATA_AUDIT.md, FINAL_RESEARCH_REPORT.md.
 - HANDOFF.md — handoff to the research lead (review guide, remaining risks).
+
+## Status snapshot (2026-12-12)
+
+- Engine complete: deterministic generator + content registry (src/gen, src/content),
+  independent Python verifier (src/verify), audit suite (src/audit), eval facility
+  (src/eval: zero-parameter baselines, dev/diag panels, blanking variants), growth
+  pipeline (src/pipeline) and reproducible tools (src/tools).
+- Round 1 (target 8,192 rows): plan 42/42 cells, 9,421 candidates, independent
+  verifier 9,421/9,421 pass, audit pass, bounded AI review packet generated.
+- Accepted pool: see data/pool/ + state/growth-state.json (grows per adjudicated round).
+- Push is deferred by the research owner; work is committed locally on
+  research/e019-data-growth only.

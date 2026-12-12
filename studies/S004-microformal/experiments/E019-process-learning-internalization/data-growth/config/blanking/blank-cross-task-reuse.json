@@ -2,9 +2,7 @@
   "config_id": "BLANK-CROSS-TASK-REUSE",
   "protocol": "E019-DG-1",
   "description": "Hold out content reused across more than one task (same canonical X/Y content in different tasks) and substitute unique-content rows matched on task and length. Tests whether cross-task content consistency helps or hides task-identity shortcuts.",
-  "held_out_tags": [
-    "content.reuse.cross_task"
-  ],
+  "held_out_tags": [],
   "task_scope": [
     "COPY",
     "REPEAT",
@@ -19,13 +17,16 @@
     "REPEAT/*",
     "CONCAT/*/*"
   ],
-  "substitute_tags_forbidden": [
-    "content.reuse.cross_task"
-  ],
+  "substitute_tags_forbidden": [],
   "size": 8192,
   "tolerance": {
     "task_count_max_abs_deviation": 0,
     "band_count_max_abs_deviation": 0
   },
-  "status": "registered_not_generated"
+  "status": "registered_not_generated",
+  "held_out_features": {
+    "derived_selector": [
+      "cross_task_content_reuse"
+    ]
+  }
 }

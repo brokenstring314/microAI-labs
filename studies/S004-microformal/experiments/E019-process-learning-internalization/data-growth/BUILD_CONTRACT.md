@@ -37,7 +37,8 @@ PROTOCOL_ID, TASKS, TOKEN_INVENTORY, ALPHABET, EOS, PAD, SEP, I_TOKEN, X_TOKEN, 
 CAPS, LENGTH_BANDS, bandOfLength(len), taskUsesY(task),
 buildObservation({task, xTokens, yTokens}) -> string[],
 buildTarget({task, xTokens, yTokens}) -> string[],
-observationLayout(task, lenX, lenY) -> {xStart, xLen, yStart, yLen},
+observationLayout(task, lenX, lenY) -> internal camelCase {taskMarkerIndex, sepIndex, regionIndex, xStart, xLen, yStart, yLen} (internal use only),
+canonicalLayoutObject(task, lenX, lenY) -> {x_start, x_len, y_start, y_len} (row observation.layout; y_* null for COPY/REPEAT),
 isSequenceOperand(tokens), isWellFormedFormula(tokens) -> boolean,
 formulaMetrics(tokens) -> {nodeCount, depth, class},
 sequenceClass(tokens) -> string, exposureTagsFor(parts) -> string[]
@@ -95,9 +96,9 @@ Command: py -3 src/verify/verify_pool.py --input <file.jsonl> --output <file.jso
 ### 2.4 Audit -- src/audit/index.mjs
 
 ~~~js
-export function auditRound({ round, newRows, poolRows, devRows, diagRows, config, contentRegistry })
-  -> auditReport;
-export function auditPool({ poolRows, devRows, diagRows, config, contentRegistry })
+export function auditRound({ round, newRows, poolRows, devRows, diagRows, config, plan, baselines })
+  -> auditReport;   // optional extras tolerated: contentRegistry, regeneratedRows
+export function auditPool({ poolRows, devRows, diagRows, config, baselines, planChain, panels })
   -> finalAuditReport;
 ~~~
 
@@ -126,10 +127,19 @@ Deterministic, no result caching that depends on call order in observable ways
 
 ### 2.6 Eval -- src/eval/* (eval-engineer)
 
-src/eval/baselines.mjs: zero-parameter policies evaluated on rows, returning
-exact/token/length metrics per task/cell: unigram, copy_shift, first_match,
-length_only, and symbolic_reference (host parser; reported separately, not a
-shortcut).
+src/eval/baselines.mjs: evaluateBaselines(rows) -> canonical shape (pinned):
+{
+  available: true,
+  policies: {
+    unigram:            { overall: {exact, token_accuracy, length_rate}, tasks: {COPY:{...},...} },
+    copy_shift:         { overall: {...}, tasks: {...} },
+    first_match:        { overall: {...}, tasks: {...} },
+    length_only:        { overall: {...}, tasks: {...} },
+    symbolic_reference: { overall: {...}, tasks: {...}, reported_as: "host computation, not a learned capability" }
+  }
+}
+Rates are in [0,1]; exact = full target sequence match. Audit normalises this
+shape defensively but the producer should emit it exactly.
 
 src/eval/panels.mjs: buildDevPanel({count, contentRegistry, config}) (512
 rows), buildDiagPanels({config}) (length-OOD via DGX-LEN-OOD, structure-OOD,

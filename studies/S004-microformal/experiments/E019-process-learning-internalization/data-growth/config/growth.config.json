@@ -39,7 +39,15 @@
       "COPY.len1": 8,
       "REPEAT.len1": 8,
       "CONCAT.x_len1": 8
-    }
+    },
+    "recovery_rounds_cell_excludes": [
+      "AX1/S/a-a"
+    ],
+    "cell_round_caps": {
+      "AX1/S/a-a": 10
+    },
+    "metric_dictionary": "research/METRIC_DICTIONARY.md",
+    "a_a_total_headroom_note": "AX1/S/a-a: capacity 100; planned 8 rounds x <=10; recovery rounds must not add a-a rows; total <= 80 (fill <= 0.80)."
   },
   "budgets": {
     "max_round_wall_seconds": 1800,

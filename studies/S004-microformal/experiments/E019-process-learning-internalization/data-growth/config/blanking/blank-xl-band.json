@@ -3,7 +3,8 @@
   "protocol": "E019-DG-1",
   "description": "Hold out the XL length band (17-24 tokens) and substitute L-band rows matched on task and structure. Tests whether explicit XL mass is necessary for any long-range behaviour versus training only to length 16 (historical F1/F3).",
   "held_out_tags": [
-    "x.length_band:XL"
+    "x.length_band:XL",
+    "y.length_band:XL"
   ],
   "task_scope": [
     "COPY",

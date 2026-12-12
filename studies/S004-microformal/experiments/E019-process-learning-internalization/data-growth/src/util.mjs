@@ -2,6 +2,7 @@
 // Node >= 18, no external dependencies. Owned by Lead.
 
 import crypto from "node:crypto";
+import { pathToFileURL } from "node:url";
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
@@ -97,6 +98,16 @@ export function readJsonlGzip(filePath) {
     if (trimmed.length > 0) rows.push(JSON.parse(trimmed));
   }
   return rows;
+}
+
+export function isMainModule(importMetaUrl) {
+  const entry = process.argv[1];
+  if (!entry) return false;
+  try {
+    return importMetaUrl === pathToFileURL(path.resolve(entry)).href;
+  } catch {
+    return false;
+  }
 }
 
 export function utcNow() {
