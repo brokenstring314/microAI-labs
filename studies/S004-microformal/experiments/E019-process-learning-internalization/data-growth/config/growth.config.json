@@ -37,7 +37,8 @@
     "final_length_value_min": 24,
     "final_single_length_floor": {
       "COPY.len1": 8,
-      "REPEAT.len1": 8
+      "REPEAT.len1": 8,
+      "CONCAT.x_len1": 0
     },
     "recovery_rounds_cell_excludes": [
       "AX1/S/a-a"
@@ -55,7 +56,8 @@
       "AX1.3": 8,
       "CONCAT.1": 0
     },
-    "final_class_floor_note": "uniform sequence content is capacity-bounded; CONCAT uniform is intentionally 0 because DG-S02's CONCAT class mix excludes the uniform class (low-value for relation tasks)."
+    "final_class_floor_note": "uniform sequence content is capacity-bounded; CONCAT uniform is intentionally 0 because DG-S02's CONCAT class mix excludes the uniform class (low-value for relation tasks).",
+    "final_single_length_note": "CONCAT x length 1 is structurally impossible for contained_xy/contained_yx relations (xLen > yLen requires xLen >= 2) and rare for the others, so the floor is deliberately 0 and disclosed by the audit's length-floor detail."
   },
   "budgets": {
     "max_round_wall_seconds": 1800,

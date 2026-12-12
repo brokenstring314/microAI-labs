@@ -4,7 +4,7 @@
     "implementation": "python",
     "version": "verify-1.0.0"
   },
-  "input_file": "D:\\Workspace\\Lab\\AI-research-labs\\microAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth\\data\\candidates\\_verify-tmp\\combined.jsonl",
+  "input_file": "D:\\Workspace\\Lab\\AI-research-labs\\microAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth\\data\\candidates\\_freeze-tmp\\train-65536.jsonl",
   "input_sha256": "ea8b2e9a06a1a08f805b201cb4f3b04875b819c4c4506e497a092b278b6d6553",
   "checked": 65536,
   "passed": 65536,
@@ -65569,7 +65569,5 @@
     "dg-r08-009418"
   ],
   "passed_ids_sha256": "77f1106a822c3e4deb83d4ff7236782ed0fc5d580e74b251871a9259eb6ed0af",
-  "status": "pass",
-  "combined_rows": 65536,
-  "rows_sha256": "ea8b2e9a06a1a08f805b201cb4f3b04875b819c4c4506e497a092b278b6d6553"
+  "status": "pass"
 }

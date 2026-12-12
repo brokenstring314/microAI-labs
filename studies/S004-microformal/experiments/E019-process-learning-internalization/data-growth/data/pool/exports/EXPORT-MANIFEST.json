@@ -18,7 +18,7 @@
       "note": "full accepted records including provenance/hashes (canonical frozen pool shard; not duplicated in exports/)"
     }
   },
-  "created_utc": "2026-12-12T13:37:37.464Z",
+  "created_utc": "2026-12-12T14:00:26.314Z",
   "non_claims": [
     "No sealed evaluation set exists.",
     "Exports are for future training experiments; this round trains nothing."

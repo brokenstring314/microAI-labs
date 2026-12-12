@@ -35,7 +35,7 @@
     }
   },
   "inputs": {
-    "config_canonical_sha256": "dcd56bd5f211cc0ba77905666d9cb72f3a83592098e681a72f009868423d1661",
+    "config_canonical_sha256": "75485bd48353b3bbe4729338ae9e740f2237a0553a731b527618ed9042a84cd2",
     "rows_sha256": {
       "new": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "pool_before": "ea8b2e9a06a1a08f805b201cb4f3b04875b819c4c4506e497a092b278b6d6553",
@@ -390,6 +390,13 @@
       "final_single_length_floor": {
         "checked_against": "recomputed len_x",
         "checks": {
+          "CONCAT.x_len1": {
+            "task": "CONCAT",
+            "spec": "x_len1",
+            "floor": 0,
+            "count": 0,
+            "met": true
+          },
           "COPY.len1": {
             "task": "COPY",
             "spec": "len1",

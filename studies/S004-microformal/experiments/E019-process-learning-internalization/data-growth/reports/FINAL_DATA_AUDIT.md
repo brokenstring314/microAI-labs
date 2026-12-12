@@ -41,7 +41,7 @@ DG-S05 11,111 / DG-S06 6,318 / DG-S07 4,112 / DG-S08 6,664 / DG-S09 2,406.
 - Cross-split operand-content-key overlaps: 298 keys (reported as info, not a
   forbidden violation): dev/diag are declared public correlated diagnostics
   (SCHEMA section 6), not a sealed test. No sealed final test set exists.
-- Structural skeleton overlap: 32.1% of dev/diag skeletons also appear in train;
+- Structural skeleton overlap: 291 shared skeleton keys (32.1% of dev/diag skeletons);
   disclosed as a correlated-diagnostic risk and not treated as independence.
 - Split groups: 8 prefix rules verified; no group crosses splits.
 
@@ -94,3 +94,21 @@ policies score ~0 and first-match copying is only partially correct on CONCAT
   reproduction of the external D3 corpus; token IDs may differ.
 - dev/diag are public correlated diagnostics, not independent confirmation.
 - No sealed final evaluation set exists for this round.
+
+## 8. Frozen-manifest reconciliation (auto-checked)
+
+- total_rows: 65536
+- combined shard sha256: 504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c
+- content sha256: ea8b2e9a06a1a08f805b201cb4f3b04875b819c4c4506e497a092b278b6d6553
+- verification: 65536 checked / 65536 passed / 0 failed
+- determinism all_match: true (rounds 8/8)
+- band shares: {"L":0.211899,"M":0.21582,"S":0.271484,"XL":0.300797}
+- relations: {"contained_xy":3030,"contained_yx":3007,"disjoint":2744,"equal":2000,"overlap_prefix":2802,"overlap_suffix":2801}
+- AX1 atomic: 6094 (0.371948)
+- cell coverage: 42/42, min 67
+- strategy rows: {"DG-S01":7702,"DG-S02":5749,"DG-S03":5184,"DG-S04":16290,"DG-S05":11111,"DG-S06":6318,"DG-S07":4112,"DG-S08":6664,"DG-S09":2406}
+- baselines: {"copy_shift":{"COPY":1,"REPEAT":0,"CONCAT":0,"AX1":0},"copy_shift_blind":{"COPY":0,"REPEAT":0,"CONCAT":0,"AX1":0},"first_match":{"COPY":1,"REPEAT":1,"CONCAT":0.353271,"AX1":0.110657},"length_only":{"COPY":0,"REPEAT":0,"CONCAT":0,"AX1":0},"unigram":{"COPY":0.000122,"REPEAT":0.000122,"CONCAT":0,"AX1":0}}
+- dev/diag rows: 512/1500
+- leakage exact/content/skeleton: 0/298/291
+- content reuse: 15878 rows (0.242279) sharing 49658 distinct X keys
+- distinct content ids: 66243 (56535 occurring once, 9708 reused)

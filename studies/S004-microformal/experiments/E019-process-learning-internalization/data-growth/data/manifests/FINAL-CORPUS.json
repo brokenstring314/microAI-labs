@@ -187,7 +187,7 @@
   },
   "final_audit": {
     "path": "data\\manifests\\final-audit.json",
-    "sha256": "38e483dfdc55be3aa35a22e7a32900623a424141d5d9f6cbb9dc4b76b9389759"
+    "sha256": "401d6fffc3cdb58d4ead7f21ebe8b4ab35f2a27d843933f530e9be1697b762c4"
   },
   "determinism": {
     "path": "data\\manifests\\final-determinism.json",
@@ -327,7 +327,7 @@
         "note": "full accepted records including provenance/hashes (canonical frozen pool shard; not duplicated in exports/)"
       }
     },
-    "created_utc": "2026-12-12T13:37:37.464Z",
+    "created_utc": "2026-12-12T14:00:26.314Z",
     "non_claims": [
       "No sealed evaluation set exists.",
       "Exports are for future training experiments; this round trains nothing."
@@ -375,13 +375,13 @@
       "note": "regenerate via reproduce tool if needed"
     }
   ],
-  "config_sha256": "a8dddba5362dd51a5e84709894ea0cc5be76df704eb9385d4337ad36540743ee",
+  "config_sha256": "c3ac1108458b7736fd759238531923eed160dd8b271f80538e2dcb82adccc836",
   "protocol_sha256": "9f7db192b235e236f0696979329ee24c80a8ed1c371b64553490f2c8945af819",
   "strategy_library_version": 3,
   "strategy_library_sha256": "10ec37a3917f133dc62557fc9d6d7b8ea49518deee265554068cb5cd3ab56ed8",
   "generator_version": "dg-gen-1.0.0",
   "verifier_version": "verify-1.0.0",
-  "created_utc": "2026-12-12T13:37:37.670Z",
+  "created_utc": "2026-12-12T14:00:26.515Z",
   "non_claims": [
     "No sealed final test set exists; dev/diag panels are public correlated diagnostics.",
     "The corpus is a declared compatible reconstruction of the external D3 protocol, not a bit-exact reproduction.",
