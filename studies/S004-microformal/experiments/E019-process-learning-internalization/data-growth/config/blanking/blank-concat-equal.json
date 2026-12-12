@@ -1,0 +1,31 @@
+{
+  "config_id": "BLANK-CONCAT-EQUAL",
+  "protocol": "E019-DG-1",
+  "description": "Hold out CONCAT equal-relation exposure (X=Y, the most copy-friendly relation); substitute overlap/disjoint relations matched on X band. Tests whether repeated-operand CONCAT rows create a copy shortcut that crowds out content comparison.",
+  "held_out_tags": [
+    "concat.equal"
+  ],
+  "task_scope": [
+    "CONCAT"
+  ],
+  "match_on": [
+    "task",
+    "band_x"
+  ],
+  "substitute_cells": [
+    "CONCAT/*/contained_xy",
+    "CONCAT/*/contained_yx",
+    "CONCAT/*/overlap_prefix",
+    "CONCAT/*/overlap_suffix",
+    "CONCAT/*/disjoint"
+  ],
+  "substitute_tags_forbidden": [
+    "concat.equal"
+  ],
+  "size": 8192,
+  "tolerance": {
+    "task_count_max_abs_deviation": 0,
+    "band_count_max_abs_deviation": 0
+  },
+  "status": "registered_not_generated"
+}

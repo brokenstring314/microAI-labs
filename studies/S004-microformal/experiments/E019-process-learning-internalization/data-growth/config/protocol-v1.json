@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "protocol": "E019-DG-1",
+  "protocol_version": "1.0.0",
+  "status": "draft_v1",
+  "created_utc": "2026-12-12T09:20:00Z",
+  "owner": "AI data researcher (Lead)",
+  "source_documents": [
+    "PROTOCOL.md",
+    "SCHEMA.md"
+  ],
+  "token_inventory": {
+    "special": [
+      "<pad>",
+      "<eos>",
+      "SEP"
+    ],
+    "tasks": [
+      "COPY",
+      "REPEAT",
+      "CONCAT",
+      "AX1"
+    ],
+    "template": [
+      "x",
+      "y"
+    ],
+    "operator": [
+      "I"
+    ],
+    "content": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j"
+    ],
+    "note": "tokens are strings; integer token IDs are protocol-local and must be frozen by consuming code (not assigned here)"
+  },
+  "layouts": {
+    "COPY": {
+      "template_tokens": [],
+      "input": [
+        "COPY",
+        "SEP",
+        "x",
+        "<X>"
+      ],
+      "x_start": 3
+    },
+    "REPEAT": {
+      "template_tokens": [],
+      "input": [
+        "REPEAT",
+        "SEP",
+        "x",
+        "<X>"
+      ],
+      "x_start": 3
+    },
+    "CONCAT": {
+      "template_tokens": [],
+      "input": [
+        "CONCAT",
+        "SEP",
+        "x",
+        "<X>",
+        "SEP",
+        "y",
+        "<Y>"
+      ],
+      "x_start": 3
+    },
+    "AX1": {
+      "template_tokens": [
+        "I",
+        "x",
+        "I",
+        "y",
+        "x"
+      ],
+      "input": [
+        "AX1",
+        "I",
+        "x",
+        "I",
+        "y",
+        "x",
+        "SEP",
+        "x",
+        "<X>",
+        "SEP",
+        "y",
+        "<Y>"
+      ],
+      "x_start": 8
+    }
+  },
+  "targets": {
+    "COPY": [
+      "<X>",
+      "<eos>"
+    ],
+    "REPEAT": [
+      "<X>",
+      "<X>",
+      "<eos>"
+    ],
+    "CONCAT": [
+      "<X>",
+      "<Y>",
+      "<X>",
+      "<eos>"
+    ],
+    "AX1": [
+      "I",
+      "<X>",
+      "I",
+      "<Y>",
+      "<X>",
+      "<eos>"
+    ]
+  },
+  "operand_semantics": {
+    "COPY": "sequence",
+    "REPEAT": "sequence",
+    "CONCAT": "sequence",
+    "AX1": "prefix_formula"
+  },
+  "caps": {
+    "max_operand_tokens": 24,
+    "max_formula_nodes": 12,
+    "max_observation_tokens": 64,
+    "max_target_tokens": 80
+  },
+  "length_bands": [
+    {
+      "name": "S",
+      "min": 1,
+      "max": 5
+    },
+    {
+      "name": "M",
+      "min": 6,
+      "max": 10
+    },
+    {
+      "name": "L",
+      "min": 11,
+      "max": 16
+    },
+    {
+      "name": "XL",
+      "min": 17,
+      "max": 24
+    }
+  ],
+  "cells": {
+    "description": "cell grid used by growth plans; see src/protocol.mjs allCells()",
+    "COPY": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "REPEAT": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "CONCAT": {
+      "bands": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "relations": [
+        "equal",
+        "contained_xy",
+        "contained_yx",
+        "overlap_prefix",
+        "overlap_suffix",
+        "disjoint"
+      ]
+    },
+    "AX1": {
+      "bands": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "shapes": [
+        "a-a",
+        "a-c",
+        "c-a",
+        "c-c"
+      ],
+      "note": "x atomic implies formula length 1 hence band S only"
+    }
+  },
+  "splits": {
+    "train": "main pool 65536",
+    "dev": "public model selection 512",
+    "diag": "internal public diagnostics ~1500",
+    "sealed": "none; out of scope"
+  },
+  "extensions": [
+    {
+      "id": "DGX-AX2",
+      "status": "reserved"
+    },
+    {
+      "id": "DGX-MP",
+      "status": "reserved"
+    },
+    {
+      "id": "DGX-ERR",
+      "status": "reserved"
+    },
+    {
+      "id": "DGX-LATENT",
+      "status": "reserved"
+    },
+    {
+      "id": "DGX-LEN-OOD",
+      "status": "diagnostic-only"
+    }
+  ],
+  "reconstruction_notes": [
+    "D3 corpus rows and generator are external archives; not reproduced bit-exactly.",
+    "AX1 layout and address indices follow B0_CE_COMMON_SHORTCUT_AUDIT.md (first template I at 1, X at 8).",
+    "Single-operand layouts and SEP region labels are inferred by analogy; documented as [INFERRED] in PROTOCOL.md."
+  ],
+  "compatibility_statement": "Same four task semantics, AX1 layout/address convention, token-alphabet convention and 80-token generation cap; not bit-exact D3 and not claiming token-ID compatibility."
+}

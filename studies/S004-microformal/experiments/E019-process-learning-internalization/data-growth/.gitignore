@@ -1,0 +1,9 @@
+# E019 data-growth -- local scratch that must not be committed.
+# Compressed artifacts (.jsonl.gz) and manifests are the committed objects.
+data/candidates/_verify-tmp/
+data/candidates/_freeze-tmp/
+data/candidates/*.tmp
+data/candidates/*.reproduced.jsonl
+data/candidates/*.candidates.jsonl
+state/snapshots/**/*.tmp
+*.tmp

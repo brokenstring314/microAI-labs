@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "protocol": "E019-DG-1",
+  "generator_version": "dg-gen-1.0.0",
+  "verifier_version": "verify-1.0.0",
+  "rng_base_seed": 20261212,
+  "rounds": {
+    "total": 8,
+    "accepted_per_round": 8192,
+    "counts_per_task": {
+      "COPY": 2048,
+      "REPEAT": 2048,
+      "CONCAT": 2048,
+      "AX1": 2048
+    },
+    "candidate_over_generation": 0.15,
+    "max_candidate_rows_per_round": 9600,
+    "recovery_rounds_allowed": 2
+  },
+  "splits": {
+    "dev_rows": 512,
+    "diag_rows_target": 1500,
+    "train_tag": "train",
+    "dev_tag": "dev",
+    "diag_tag": "diag",
+    "split_group_prefix": {
+      "train": "tr",
+      "dev": "dv",
+      "diag": "dg"
+    }
+  },
+  "coverage": {
+    "required_cells": "all",
+    "per_round_cell_min": 8,
+    "final_cell_min": 48,
+    "final_class_min_per_task": 256,
+    "final_length_value_min": 24,
+    "final_single_length_floor": {
+      "COPY.len1": 8,
+      "REPEAT.len1": 8,
+      "CONCAT.x_len1": 8
+    }
+  },
+  "budgets": {
+    "max_round_wall_seconds": 1800,
+    "max_ai_review_rows": 80,
+    "max_ai_review_packets_per_round": 1,
+    "candidate_retry_limit": 64,
+    "max_plan_capacity_fill_ratio": 0.9
+  },
+  "review": {
+    "sample_rows": 64,
+    "anomaly_rows": 16,
+    "sample_salt": "ai-review-sample-v1",
+    "required_review_fields": [
+      "findings",
+      "decisions",
+      "proposals",
+      "unresolved",
+      "non_claims"
+    ]
+  },
+  "audit": {
+    "max_cross_split_exact_collisions": 0,
+    "max_cross_split_content_collisions": 0,
+    "near_duplicate_similarity_threshold": 0.9,
+    "max_near_duplicate_pairs": 2000
+  },
+  "paths": {
+    "candidates": "data/candidates",
+    "pool": "data/pool",
+    "dev": "data/dev",
+    "diagnostics": "data/diagnostics",
+    "blanking": "data/blanking",
+    "manifests": "data/manifests",
+    "state": "state/growth-state.json",
+    "research": "research",
+    "reports": "reports"
+  },
+  "resource_policy": {
+    "device": "local CPU",
+    "node": "24.x",
+    "python": "3.13",
+    "no_network": true,
+    "no_training": true,
+    "note": "This round generates and audits data only; no model training is authorized or performed."
+  }
+}

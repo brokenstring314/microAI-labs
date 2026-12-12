@@ -1,0 +1,31 @@
+{
+  "config_id": "BLANK-XL-BAND",
+  "protocol": "E019-DG-1",
+  "description": "Hold out the XL length band (17-24 tokens) and substitute L-band rows matched on task and structure. Tests whether explicit XL mass is necessary for any long-range behaviour versus training only to length 16 (historical F1/F3).",
+  "held_out_tags": [
+    "x.length_band:XL"
+  ],
+  "task_scope": [
+    "COPY",
+    "REPEAT",
+    "CONCAT",
+    "AX1"
+  ],
+  "match_on": [
+    "task",
+    "band_x_lower"
+  ],
+  "substitute_cells": [
+    "*/L/*",
+    "*/L"
+  ],
+  "substitute_tags_forbidden": [
+    "x.length_band:XL"
+  ],
+  "size": 8192,
+  "tolerance": {
+    "task_count_max_abs_deviation": 0,
+    "band_count_max_abs_deviation": 0
+  },
+  "status": "registered_not_generated"
+}

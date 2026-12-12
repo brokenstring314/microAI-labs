@@ -1,0 +1,28 @@
+{
+  "config_id": "BLANK-AX1-ATOMIC",
+  "protocol": "E019-DG-1",
+  "description": "Hold out AX1 atomic-X exposure (the generate-I route); substitute compound-X AX1 rows matched on X length band. Tests whether atomic AX1 mass is necessary for the I-token routing route (historical F4).",
+  "held_out_tags": [
+    "structure.x_atomic"
+  ],
+  "task_scope": [
+    "AX1"
+  ],
+  "match_on": [
+    "task",
+    "band_x"
+  ],
+  "substitute_cells": [
+    "AX1/*/c-a",
+    "AX1/*/c-c"
+  ],
+  "substitute_tags_forbidden": [
+    "structure.x_atomic"
+  ],
+  "size": 8192,
+  "tolerance": {
+    "task_count_max_abs_deviation": 0,
+    "band_count_max_abs_deviation": 0
+  },
+  "status": "registered_not_generated"
+}
