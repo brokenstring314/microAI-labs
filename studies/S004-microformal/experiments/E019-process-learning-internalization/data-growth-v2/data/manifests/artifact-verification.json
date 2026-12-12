@@ -1,0 +1,78 @@
+{
+  "verified_at": "2026-12-12T18:23:18.334Z",
+  "artifacts": [
+    {
+      "artifact": "dev",
+      "file": "data\\dev\\dev-512.jsonl.gz",
+      "rows": 512,
+      "passed": 512,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\dev\\dev-512.verification.json"
+    },
+    {
+      "artifact": "diag",
+      "file": "data\\diagnostics\\ax1-balanced-heldout.jsonl.gz",
+      "rows": 256,
+      "passed": 256,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\diagnostics\\ax1-balanced-heldout.verification.json"
+    },
+    {
+      "artifact": "diag",
+      "file": "data\\diagnostics\\ax1-deep-left-heldout.jsonl.gz",
+      "rows": 256,
+      "passed": 256,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\diagnostics\\ax1-deep-left-heldout.verification.json"
+    },
+    {
+      "artifact": "diag",
+      "file": "data\\diagnostics\\ax1-right-nested-heldout.jsonl.gz",
+      "rows": 256,
+      "passed": 256,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\diagnostics\\ax1-right-nested-heldout.verification.json"
+    },
+    {
+      "artifact": "variant:ax1-no-right-nesting",
+      "file": "data\\variants\\ax1-no-right-nesting\\train-16384.jsonl.gz",
+      "rows": 16384,
+      "passed": 16384,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\variants\\ax1-no-right-nesting\\train-16384.verification.json"
+    },
+    {
+      "artifact": "variant:ax1-withhold-single",
+      "file": "data\\variants\\ax1-withhold-single\\train-16384.jsonl.gz",
+      "rows": 16384,
+      "passed": 16384,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\variants\\ax1-withhold-single\\train-16384.verification.json"
+    },
+    {
+      "artifact": "variant:no-cross-task-formula",
+      "file": "data\\variants\\no-cross-task-formula\\train-16384.jsonl.gz",
+      "rows": 16384,
+      "passed": 16384,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\variants\\no-cross-task-formula\\train-16384.verification.json"
+    },
+    {
+      "artifact": "variant:no-cross-task-sharing",
+      "file": "data\\variants\\no-cross-task-sharing\\train-16384.jsonl.gz",
+      "rows": 16384,
+      "passed": 16384,
+      "failed": 0,
+      "status": "pass",
+      "report": "data\\variants\\no-cross-task-sharing\\train-16384.verification.json"
+    }
+  ],
+  "status": "pass"
+}

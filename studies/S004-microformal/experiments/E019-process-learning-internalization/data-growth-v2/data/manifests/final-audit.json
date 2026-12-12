@@ -1,0 +1,349 @@
+{
+  "protocol": "E019-DG-2",
+  "rows": 65536,
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "info": [
+    {
+      "reason": "cross_split_content_overlap",
+      "detail": "dev 93/512 rows share an X token string with train (public correlated diagnostic)"
+    }
+  ],
+  "failures_by_reason": {},
+  "counts": {
+    "rows": 65536,
+    "tasks": {
+      "COPY": 16384,
+      "REPEAT": 16384,
+      "CONCAT": 16384,
+      "AX1": 16384
+    },
+    "cells": {
+      "COPY/L": 4096,
+      "COPY/M": 4096,
+      "COPY/S": 4096,
+      "COPY/XL": 4096,
+      "REPEAT/L": 4096,
+      "REPEAT/M": 4096,
+      "REPEAT/S": 4096,
+      "REPEAT/XL": 4096,
+      "CONCAT/L/contained_xy": 680,
+      "CONCAT/L/contained_yx": 680,
+      "CONCAT/L/disjoint": 680,
+      "CONCAT/L/equal": 680,
+      "CONCAT/L/overlap_prefix": 680,
+      "CONCAT/L/overlap_suffix": 680,
+      "CONCAT/M/contained_xy": 688,
+      "CONCAT/M/contained_yx": 680,
+      "CONCAT/M/disjoint": 680,
+      "CONCAT/M/equal": 688,
+      "CONCAT/M/overlap_prefix": 680,
+      "CONCAT/M/overlap_suffix": 680,
+      "CONCAT/S/contained_xy": 688,
+      "CONCAT/S/contained_yx": 688,
+      "CONCAT/S/disjoint": 688,
+      "CONCAT/S/equal": 688,
+      "CONCAT/S/overlap_prefix": 688,
+      "CONCAT/S/overlap_suffix": 688,
+      "CONCAT/XL/contained_xy": 680,
+      "CONCAT/XL/contained_yx": 680,
+      "CONCAT/XL/disjoint": 680,
+      "CONCAT/XL/equal": 680,
+      "CONCAT/XL/overlap_prefix": 680,
+      "CONCAT/XL/overlap_suffix": 680,
+      "AX1/L/balanced": 848,
+      "AX1/L/left": 848,
+      "AX1/L/mixed": 848,
+      "AX1/L/right": 848,
+      "AX1/M/balanced": 848,
+      "AX1/M/left": 848,
+      "AX1/M/mixed": 848,
+      "AX1/M/right": 848,
+      "AX1/S/atom": 1536,
+      "AX1/S/left": 1384,
+      "AX1/S/right": 1384,
+      "AX1/S/single": 1840,
+      "AX1/XL/left": 1152,
+      "AX1/XL/mixed": 1152,
+      "AX1/XL/right": 1152
+    },
+    "by_cell_min": 680,
+    "by_band": {
+      "COPY.L": 4096,
+      "COPY.M": 4096,
+      "COPY.S": 4096,
+      "COPY.XL": 4096,
+      "REPEAT.L": 4096,
+      "REPEAT.M": 4096,
+      "REPEAT.S": 4096,
+      "REPEAT.XL": 4096,
+      "CONCAT.L": 4080,
+      "CONCAT.M": 4096,
+      "CONCAT.S": 4128,
+      "CONCAT.XL": 4080,
+      "AX1.L": 3392,
+      "AX1.M": 3392,
+      "AX1.S": 6144,
+      "AX1.XL": 3456
+    },
+    "structure": {
+      "balanced": 1696,
+      "left": 4232,
+      "mixed": 2848,
+      "right": 4232,
+      "atom": 1536,
+      "single": 1840
+    },
+    "relations": {
+      "contained_xy": 2736,
+      "contained_yx": 2728,
+      "disjoint": 2728,
+      "equal": 2736,
+      "overlap_prefix": 2728,
+      "overlap_suffix": 2728
+    },
+    "kinds": {
+      "formula": 36032,
+      "sequence": 29504
+    },
+    "formula_rows": {
+      "COPY": 6560,
+      "REPEAT": 6560,
+      "CONCAT": 6528,
+      "AX1": 16384
+    },
+    "i_operand_rows": {
+      "COPY": 6560,
+      "REPEAT": 6560,
+      "CONCAT": 6528,
+      "AX1": 14848
+    },
+    "anchor_rows": {
+      "COPY": 1620,
+      "REPEAT": 1620,
+      "CONCAT": 4048,
+      "AX1": 9880
+    },
+    "distinct_x_content_ids": 43330,
+    "reuse_ratio": 1.5125,
+    "duplicate_row_keys": 0,
+    "templates": {
+      "mismatches": 0
+    }
+  },
+  "plan_fidelity": {
+    "planned_rows": {
+      "COPY": 16384,
+      "REPEAT": 16384,
+      "CONCAT": 16384,
+      "AX1": 16384
+    },
+    "actual_cell_rows": {
+      "AX1/L/balanced": 848,
+      "AX1/L/left": 848,
+      "AX1/L/mixed": 848,
+      "AX1/L/right": 848,
+      "AX1/M/balanced": 848,
+      "AX1/M/left": 848,
+      "AX1/M/mixed": 848,
+      "AX1/M/right": 848,
+      "AX1/S/atom": 1536,
+      "AX1/S/left": 1384,
+      "AX1/S/right": 1384,
+      "AX1/S/single": 1840,
+      "AX1/XL/left": 1152,
+      "AX1/XL/mixed": 1152,
+      "AX1/XL/right": 1152,
+      "CONCAT/L/contained_xy": 680,
+      "CONCAT/L/contained_yx": 680,
+      "CONCAT/L/disjoint": 680,
+      "CONCAT/L/equal": 680,
+      "CONCAT/L/overlap_prefix": 680,
+      "CONCAT/L/overlap_suffix": 680,
+      "CONCAT/M/contained_xy": 688,
+      "CONCAT/M/contained_yx": 680,
+      "CONCAT/M/disjoint": 680,
+      "CONCAT/M/equal": 688,
+      "CONCAT/M/overlap_prefix": 680,
+      "CONCAT/M/overlap_suffix": 680,
+      "CONCAT/S/contained_xy": 688,
+      "CONCAT/S/contained_yx": 688,
+      "CONCAT/S/disjoint": 688,
+      "CONCAT/S/equal": 688,
+      "CONCAT/S/overlap_prefix": 688,
+      "CONCAT/S/overlap_suffix": 688,
+      "CONCAT/XL/contained_xy": 680,
+      "CONCAT/XL/contained_yx": 680,
+      "CONCAT/XL/disjoint": 680,
+      "CONCAT/XL/equal": 680,
+      "CONCAT/XL/overlap_prefix": 680,
+      "CONCAT/XL/overlap_suffix": 680,
+      "COPY/L": 4096,
+      "COPY/M": 4096,
+      "COPY/S": 4096,
+      "COPY/XL": 4096,
+      "REPEAT/L": 4096,
+      "REPEAT/M": 4096,
+      "REPEAT/S": 4096,
+      "REPEAT/XL": 4096
+    },
+    "shortfalls": []
+  },
+  "baselines": {
+    "unigram": {
+      "COPY": {
+        "token": "I",
+        "tokens": 188364,
+        "correctness": 0.1821
+      },
+      "REPEAT": {
+        "token": "I",
+        "tokens": 377242,
+        "correctness": 0.1821
+      },
+      "CONCAT": {
+        "token": "I",
+        "tokens": 553289,
+        "correctness": 0.1581
+      },
+      "AX1": {
+        "token": "I",
+        "tokens": 529976,
+        "correctness": 0.4845
+      }
+    },
+    "position_copy": {
+      "COPY": {
+        "correctness": 0.1697,
+        "tokens": 188364
+      },
+      "REPEAT": {
+        "correctness": 0.1109,
+        "tokens": 377242
+      },
+      "CONCAT": {
+        "correctness": 0.1394,
+        "tokens": 553289
+      },
+      "AX1": {
+        "correctness": 0.1817,
+        "tokens": 529976
+      }
+    }
+  },
+  "coverage": {
+    "cell_floors": {
+      "floor": 500,
+      "below": []
+    },
+    "structure": {
+      "balanced": 1696,
+      "left": 4232,
+      "mixed": 2848,
+      "right": 4232,
+      "atom": 1536,
+      "single": 1840
+    },
+    "structure_floors": {
+      "atom": {
+        "floor": 1400,
+        "actual": 1536,
+        "ok": true
+      },
+      "single": {
+        "floor": 1700,
+        "actual": 1840,
+        "ok": true
+      },
+      "left": {
+        "floor": 4100,
+        "actual": 4232,
+        "ok": true
+      },
+      "right": {
+        "floor": 4100,
+        "actual": 4232,
+        "ok": true
+      },
+      "balanced": {
+        "floor": 1600,
+        "actual": 1696,
+        "ok": true
+      },
+      "mixed": {
+        "floor": 2750,
+        "actual": 2848,
+        "ok": true
+      }
+    },
+    "band": {
+      "L": 3392,
+      "M": 3392,
+      "S": 6144,
+      "XL": 3456
+    },
+    "band_floors": {
+      "S": {
+        "floor": 6000,
+        "actual": 6144,
+        "ok": true
+      },
+      "M": {
+        "floor": 3300,
+        "actual": 3392,
+        "ok": true
+      },
+      "L": {
+        "floor": 3300,
+        "actual": 3392,
+        "ok": true
+      },
+      "XL": {
+        "floor": 3300,
+        "actual": 3456,
+        "ok": true
+      }
+    },
+    "i_operand": {
+      "COPY": 6560,
+      "REPEAT": 6560,
+      "CONCAT": 6528
+    },
+    "i_operand_floor": 6000,
+    "anchor": {
+      "anchors": 1630,
+      "all_tasks": 1630,
+      "tasks_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1630
+      },
+      "missing_in": {},
+      "rows": {}
+    },
+    "alpha": {
+      "rows": 65536,
+      "families": 41124,
+      "rows_per_family": 1.5936192977336836
+    }
+  },
+  "leakage": {
+    "dev": {
+      "rows": 512,
+      "exact_row_key_overlap": 0,
+      "x_content_overlap": 93
+    },
+    "diag": {
+      "rows": 768,
+      "exact_row_key_overlap": 0,
+      "x_content_overlap": 0
+    }
+  },
+  "non_claims": [
+    "This audit verifies construction and declared distributions; it makes no claim about learning value.",
+    "Dev/diag panels are public correlated diagnostics; no sealed test set exists.",
+    "Cross-task anchor sharing is deliberate design; its effect on learning must be measured by training experiments."
+  ]
+}

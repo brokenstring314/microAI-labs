@@ -1,0 +1,104 @@
+{
+  "protocol": "E019-DG-2",
+  "rounds": 8,
+  "regenerated_rows": 65536,
+  "pool_rows": 65536,
+  "combined_rows": 65536,
+  "regenerated_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+  "pool_rows_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+  "combined_rows_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+  "combined_file_sha256": "a0691839c25251d474c2164e6514e1869758682d809431f0e528b5d1455bf71b",
+  "per_round": [
+    {
+      "round": 1,
+      "rows": 8192,
+      "sha256": "02e0da8665347fcc5225f81cc90c26e697d04313d2b9e89aeedc6a15282e77eb"
+    },
+    {
+      "round": 2,
+      "rows": 8192,
+      "sha256": "c8b2a7f06013b29f48f6ba9fa8141ce6cd477ca72255585837fc70610b0dcfb5"
+    },
+    {
+      "round": 3,
+      "rows": 8192,
+      "sha256": "0a600ac4d8eef0b60c8952d98357a43335b30e99b76c0e78197bbda4995f5630"
+    },
+    {
+      "round": 4,
+      "rows": 8192,
+      "sha256": "a8bd40d6dbf669829057ae0a602fe1896a9530985b014fb2843fa380439754a6"
+    },
+    {
+      "round": 5,
+      "rows": 8192,
+      "sha256": "94a299886be772933afa457226bec37ba5cfb24279c206d476d191db2f05a6c2"
+    },
+    {
+      "round": 6,
+      "rows": 8192,
+      "sha256": "94c6992f1ff00e219737d4d0d24bd07d128c3d0f4cfa37744e17299778411f19"
+    },
+    {
+      "round": 7,
+      "rows": 8192,
+      "sha256": "697ce441333c34feb170efe75f402ef8880716c5106253f02c863e1163aa7138"
+    },
+    {
+      "round": 8,
+      "rows": 8192,
+      "sha256": "507079ee86f6a0c63100fc281d51b65651963f37cbfdd6fedc5baba1044dcdbf"
+    }
+  ],
+  "config_sha256_current": "146ad25d28cb1e6a971db717375284c647f629d01a47832cabd54b5710f5b5aa",
+  "protocol_config_sha256_current": "1f401be90cc9e102590d5bec302c16e976ca9394e19efe5a05805582f53c1ac8",
+  "state": {
+    "config_sha256_at_build": "c383ef5a15ca5928d837839ff7e2fdc655acd0a2525976532d43dadb333e39f9",
+    "protocol_config_sha256_at_build": "cb23d5cb83747954b5fb65d41751ddb273ac785f0c0216a2163a294150113eb4",
+    "accepted_rows": 65536,
+    "pool_manifest_chain": [
+      {
+        "round": 1,
+        "rows": 8192,
+        "sha256": "186265eba2cf14ba93ad061d4d4965ce4ccb03f0bd64047d6ae0e3bdbfd8a040"
+      },
+      {
+        "round": 2,
+        "rows": 8192,
+        "sha256": "770a771593638635bf360b1ae465addbf84af038796017aa4fe9a1b50bf8013f"
+      },
+      {
+        "round": 3,
+        "rows": 8192,
+        "sha256": "123a82e6fe23537d39f61448fe6af4961af8b7d2eefac78e93710e4740b85373"
+      },
+      {
+        "round": 4,
+        "rows": 8192,
+        "sha256": "e1e3016e9661bd0fe0eda3324ae2cd7f51a92e9e91068bfe94299a24a959e7ed"
+      },
+      {
+        "round": 5,
+        "rows": 8192,
+        "sha256": "af2c5eb61365c0ad53a72c09715e968b0a1e0fc7383b0f2766bcd9405821dc01"
+      },
+      {
+        "round": 6,
+        "rows": 8192,
+        "sha256": "1266ac8c1e39dfe70153c2ff3ef26d0cd05b34184ad294c7cb2e461100224793"
+      },
+      {
+        "round": 7,
+        "rows": 8192,
+        "sha256": "77d2f2202c850e48d3cbef0915c83f35ef329c0225bf84d981aeb1874096efb2"
+      },
+      {
+        "round": 8,
+        "rows": 8192,
+        "sha256": "1dcfac2ab04621ad7ac3b6b52d721acccdc0e48c02c25ce33061ba1721f414b6"
+      }
+    ]
+  },
+  "status": "match",
+  "note": "config/design-v2.json carries post-freeze annotations (cell count and audit floors only); generation-relevant sections are unchanged, so regeneration is expected to match."
+}

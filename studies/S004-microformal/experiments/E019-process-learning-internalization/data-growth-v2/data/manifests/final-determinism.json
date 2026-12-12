@@ -1,0 +1,9 @@
+{
+  "rounds": 8,
+  "regenerated_rows": 65536,
+  "pool_rows": 65536,
+  "regenerated_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+  "pool_rows_sha256": "686b5fede69a6fd84b967c2a3a99e65aaa4f7a1654b5ab1434db920672e29d14",
+  "byte_identical_jsonl": true,
+  "status": "match"
+}

@@ -1,0 +1,23 @@
+{
+  "protocol": "E019-DG-2",
+  "split": "diag",
+  "panel": "ax1-right-nested-heldout",
+  "rows": 256,
+  "file": "data\\diagnostics\\ax1-right-nested-heldout.jsonl.gz",
+  "sha256": "5c8dbf1e7a14d434fa1d60ab58a8ab08b8e9369a757e083da13c73f4562cbcb5",
+  "heldout_rule": "X token string absent from all training pool rows",
+  "cells": [
+    "AX1/M/right",
+    "AX1/L/right",
+    "AX1/XL/right"
+  ],
+  "generator_version": "dg2-gen-1.0.0",
+  "created_at_utc": "2026-12-12T18:22:51.955Z",
+  "verification": {
+    "status": "pass",
+    "checked": 256,
+    "passed": 256,
+    "failed": 0,
+    "report": "data\\diagnostics\\ax1-right-nested-heldout.verification.json"
+  }
+}

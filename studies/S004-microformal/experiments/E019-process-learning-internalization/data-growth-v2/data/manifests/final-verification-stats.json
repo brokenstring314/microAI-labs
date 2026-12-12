@@ -1,0 +1,252 @@
+{
+  "protocol": "E019-DG-2",
+  "input_file": "D:\\Workspace\\Lab\\AI-research-labs\\microAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\data-growth-v2\\data\\pool\\train-65536.jsonl.gz",
+  "rows": 65536,
+  "rows_with_recomputed_operands": 65536,
+  "task_counts": {
+    "AX1": 16384,
+    "CONCAT": 16384,
+    "COPY": 16384,
+    "REPEAT": 16384
+  },
+  "split_counts": {
+    "train": 65536
+  },
+  "template_counts": {
+    "IxIyx": 16384,
+    "x": 16384,
+    "xx": 16384,
+    "xyx": 16384
+  },
+  "cell_counts": {
+    "AX1/L/balanced": 848,
+    "AX1/L/left": 848,
+    "AX1/L/mixed": 848,
+    "AX1/L/right": 848,
+    "AX1/M/balanced": 848,
+    "AX1/M/left": 848,
+    "AX1/M/mixed": 848,
+    "AX1/M/right": 848,
+    "AX1/S/atom": 1536,
+    "AX1/S/left": 1384,
+    "AX1/S/right": 1384,
+    "AX1/S/single": 1840,
+    "AX1/XL/left": 1152,
+    "AX1/XL/mixed": 1152,
+    "AX1/XL/right": 1152,
+    "CONCAT/L/contained_xy": 680,
+    "CONCAT/L/contained_yx": 680,
+    "CONCAT/L/disjoint": 680,
+    "CONCAT/L/equal": 680,
+    "CONCAT/L/overlap_prefix": 680,
+    "CONCAT/L/overlap_suffix": 680,
+    "CONCAT/M/contained_xy": 688,
+    "CONCAT/M/contained_yx": 680,
+    "CONCAT/M/disjoint": 680,
+    "CONCAT/M/equal": 688,
+    "CONCAT/M/overlap_prefix": 680,
+    "CONCAT/M/overlap_suffix": 680,
+    "CONCAT/S/contained_xy": 688,
+    "CONCAT/S/contained_yx": 688,
+    "CONCAT/S/disjoint": 688,
+    "CONCAT/S/equal": 688,
+    "CONCAT/S/overlap_prefix": 688,
+    "CONCAT/S/overlap_suffix": 688,
+    "CONCAT/XL/contained_xy": 680,
+    "CONCAT/XL/contained_yx": 680,
+    "CONCAT/XL/disjoint": 680,
+    "CONCAT/XL/equal": 680,
+    "CONCAT/XL/overlap_prefix": 680,
+    "CONCAT/XL/overlap_suffix": 680,
+    "COPY/L": 4096,
+    "COPY/M": 4096,
+    "COPY/S": 4096,
+    "COPY/XL": 4096,
+    "REPEAT/L": 4096,
+    "REPEAT/M": 4096,
+    "REPEAT/S": 4096,
+    "REPEAT/XL": 4096
+  },
+  "kind_counts": {
+    "x": {
+      "formula": 36032,
+      "sequence": 29504
+    },
+    "y": {
+      "formula": 18017,
+      "sequence": 14751
+    }
+  },
+  "i_operand_rows": {
+    "COPY": 6560,
+    "REPEAT": 6560,
+    "CONCAT": 6528,
+    "AX1": 16284
+  },
+  "ax1_structure_matrix": {
+    "atom": {
+      "S": 1536
+    },
+    "balanced": {
+      "L": 848,
+      "M": 848
+    },
+    "left": {
+      "L": 848,
+      "M": 848,
+      "S": 1384,
+      "XL": 1152
+    },
+    "mixed": {
+      "L": 848,
+      "M": 848,
+      "XL": 1152
+    },
+    "right": {
+      "L": 848,
+      "M": 848,
+      "S": 1384,
+      "XL": 1152
+    },
+    "single": {
+      "S": 1840
+    }
+  },
+  "relation_counts": {
+    "contained_xy": 2736,
+    "contained_yx": 2728,
+    "disjoint": 2728,
+    "equal": 2736,
+    "overlap_prefix": 2728,
+    "overlap_suffix": 2728
+  },
+  "band_matrix": {
+    "x": {
+      "AX1": {
+        "L": 3392,
+        "M": 3392,
+        "S": 6144,
+        "XL": 3456
+      },
+      "CONCAT": {
+        "L": 4080,
+        "M": 4096,
+        "S": 4128,
+        "XL": 4080
+      },
+      "COPY": {
+        "L": 4096,
+        "M": 4096,
+        "S": 4096,
+        "XL": 4096
+      },
+      "REPEAT": {
+        "L": 4096,
+        "M": 4096,
+        "S": 4096,
+        "XL": 4096
+      }
+    },
+    "y": {
+      "AX1": {
+        "L": 3226,
+        "S": 5017,
+        "XL": 4120,
+        "M": 4021
+      },
+      "CONCAT": {
+        "S": 4434,
+        "M": 4161,
+        "L": 3769,
+        "XL": 4020
+      }
+    }
+  },
+  "distinct_x_content_ids": 43330,
+  "x_content_id_rows": 65536,
+  "x_content_id_reuse_ratio": 1.5125,
+  "x_content_id_max_reuse": 154,
+  "x_content_id_top_reused": [
+    {
+      "content_id": "fml-a",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-b",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-c",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-d",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-e",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-f",
+      "rows": 154
+    },
+    {
+      "content_id": "fml-g",
+      "rows": 153
+    },
+    {
+      "content_id": "fml-h",
+      "rows": 153
+    },
+    {
+      "content_id": "fml-i",
+      "rows": 153
+    },
+    {
+      "content_id": "fml-j",
+      "rows": 153
+    },
+    {
+      "content_id": "fml-Iaa",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iab",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iac",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iad",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iae",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iaf",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iag",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iah",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iai",
+      "rows": 27
+    },
+    {
+      "content_id": "fml-Iaj",
+      "rows": 27
+    }
+  ],
+  "warnings": []
+}

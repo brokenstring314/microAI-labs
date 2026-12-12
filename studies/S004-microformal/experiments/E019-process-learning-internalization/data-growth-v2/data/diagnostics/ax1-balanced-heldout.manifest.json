@@ -1,0 +1,22 @@
+{
+  "protocol": "E019-DG-2",
+  "split": "diag",
+  "panel": "ax1-balanced-heldout",
+  "rows": 256,
+  "file": "data\\diagnostics\\ax1-balanced-heldout.jsonl.gz",
+  "sha256": "ef0a19dd9b5262daafc161c1e1cdf74380020cecfe36ce6a48304b2f145c501f",
+  "heldout_rule": "X token string absent from all training pool rows",
+  "cells": [
+    "AX1/M/balanced",
+    "AX1/L/balanced"
+  ],
+  "generator_version": "dg2-gen-1.0.0",
+  "created_at_utc": "2026-12-12T18:22:51.989Z",
+  "verification": {
+    "status": "pass",
+    "checked": 256,
+    "passed": 256,
+    "failed": 0,
+    "report": "data\\diagnostics\\ax1-balanced-heldout.verification.json"
+  }
+}

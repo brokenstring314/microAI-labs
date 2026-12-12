@@ -1,0 +1,129 @@
+{
+  "protocol": "E019-DG-2",
+  "round": 3,
+  "generator_version": "dg2-gen-1.0.0",
+  "rows": 8192,
+  "tasks": {
+    "COPY": {
+      "count": 2048,
+      "cell_rows": {
+        "COPY/S": 512,
+        "COPY/M": 512,
+        "COPY/L": 512,
+        "COPY/XL": 512
+      }
+    },
+    "REPEAT": {
+      "count": 2048,
+      "cell_rows": {
+        "REPEAT/S": 512,
+        "REPEAT/M": 512,
+        "REPEAT/L": 512,
+        "REPEAT/XL": 512
+      }
+    },
+    "CONCAT": {
+      "count": 2048,
+      "cell_rows": {
+        "CONCAT/S/equal": 86,
+        "CONCAT/S/contained_xy": 86,
+        "CONCAT/S/contained_yx": 86,
+        "CONCAT/S/overlap_prefix": 86,
+        "CONCAT/S/overlap_suffix": 86,
+        "CONCAT/S/disjoint": 86,
+        "CONCAT/M/equal": 86,
+        "CONCAT/M/contained_xy": 86,
+        "CONCAT/M/contained_yx": 85,
+        "CONCAT/M/overlap_prefix": 85,
+        "CONCAT/M/overlap_suffix": 85,
+        "CONCAT/M/disjoint": 85,
+        "CONCAT/L/equal": 85,
+        "CONCAT/L/contained_xy": 85,
+        "CONCAT/L/contained_yx": 85,
+        "CONCAT/L/overlap_prefix": 85,
+        "CONCAT/L/overlap_suffix": 85,
+        "CONCAT/L/disjoint": 85,
+        "CONCAT/XL/equal": 85,
+        "CONCAT/XL/contained_xy": 85,
+        "CONCAT/XL/contained_yx": 85,
+        "CONCAT/XL/overlap_prefix": 85,
+        "CONCAT/XL/overlap_suffix": 85,
+        "CONCAT/XL/disjoint": 85
+      }
+    },
+    "AX1": {
+      "count": 2048,
+      "cell_rows": {
+        "AX1/S/atom": 192,
+        "AX1/S/single": 230,
+        "AX1/S/left": 173,
+        "AX1/S/right": 173,
+        "AX1/M/left": 106,
+        "AX1/M/right": 106,
+        "AX1/M/balanced": 106,
+        "AX1/M/mixed": 106,
+        "AX1/L/left": 106,
+        "AX1/L/right": 106,
+        "AX1/L/balanced": 106,
+        "AX1/L/mixed": 106,
+        "AX1/XL/left": 144,
+        "AX1/XL/right": 144,
+        "AX1/XL/mixed": 144
+      }
+    }
+  },
+  "recipe": {
+    "formula_share_non_ax1": 0.4,
+    "nonax1_s_family_mix": {
+      "single": 0.35,
+      "left": 0.325,
+      "right": 0.325
+    },
+    "deep_family_mix": {
+      "left": 0.25,
+      "right": 0.25,
+      "balanced": 0.25,
+      "mixed": 0.25
+    },
+    "ax1_s_family_mix": {
+      "atom": 0.25,
+      "single": 0.3,
+      "left": 0.225,
+      "right": 0.225
+    },
+    "y_band_mix": {
+      "S": 0.3,
+      "M": 0.25,
+      "L": 0.2,
+      "XL": 0.25
+    },
+    "y_s_family_mix": {
+      "atom": 0.25,
+      "single": 0.3,
+      "left": 0.225,
+      "right": 0.225
+    },
+    "sequence_class_mix": {
+      "SM": {
+        "primitive": 0.35,
+        "repeated": 0.3,
+        "periodic": 0.2,
+        "uniform": 0.15
+      },
+      "LXL": {
+        "repeated": 0.55,
+        "periodic": 0.35,
+        "uniform": 0.1
+      }
+    },
+    "anchor": {
+      "basic": {
+        "atom": 10,
+        "single": 100,
+        "left_s": 100,
+        "right_s": 100
+      },
+      "deep_per_band_family": 120
+    }
+  }
+}

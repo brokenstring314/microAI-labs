@@ -1,0 +1,180 @@
+{
+  "protocol": "E019-DG-2",
+  "split": "dev",
+  "rows": 512,
+  "file": "data\\dev\\dev-512.jsonl.gz",
+  "sha256": "1c02150e8a33def36fc93b1bc801575a4b209d104e297ff2ff943aadf6867fb1",
+  "cells": [
+    {
+      "cell": "COPY/S",
+      "planned": 32
+    },
+    {
+      "cell": "COPY/M",
+      "planned": 32
+    },
+    {
+      "cell": "COPY/L",
+      "planned": 32
+    },
+    {
+      "cell": "COPY/XL",
+      "planned": 32
+    },
+    {
+      "cell": "REPEAT/S",
+      "planned": 32
+    },
+    {
+      "cell": "REPEAT/M",
+      "planned": 32
+    },
+    {
+      "cell": "REPEAT/L",
+      "planned": 32
+    },
+    {
+      "cell": "REPEAT/XL",
+      "planned": 32
+    },
+    {
+      "cell": "CONCAT/S/equal",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/S/contained_xy",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/S/contained_yx",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/S/overlap_prefix",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/S/overlap_suffix",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/S/disjoint",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/M/equal",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/M/contained_xy",
+      "planned": 6
+    },
+    {
+      "cell": "CONCAT/M/contained_yx",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/M/overlap_prefix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/M/overlap_suffix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/M/disjoint",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/equal",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/contained_xy",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/contained_yx",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/overlap_prefix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/overlap_suffix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/L/disjoint",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/equal",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/contained_xy",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/contained_yx",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/overlap_prefix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/overlap_suffix",
+      "planned": 5
+    },
+    {
+      "cell": "CONCAT/XL/disjoint",
+      "planned": 5
+    },
+    {
+      "cell": "AX1/S/atom",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/S/single",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/S/left",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/S/right",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/M/left",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/M/right",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/L/balanced",
+      "planned": 16
+    },
+    {
+      "cell": "AX1/XL/mixed",
+      "planned": 16
+    }
+  ],
+  "rejected_by_filter": 260,
+  "generator_version": "dg2-gen-1.0.0",
+  "created_at_utc": "2026-12-12T18:22:50.757Z",
+  "note": "Public model-selection panel; correlated with training content, not an independent confirmation set; no sealed test exists.",
+  "verification": {
+    "status": "pass",
+    "checked": 512,
+    "passed": 512,
+    "failed": 0,
+    "report": "data\\dev\\dev-512.verification.json"
+  }
+}
