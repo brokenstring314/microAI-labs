@@ -1,0 +1,153 @@
+{
+  "review_version": 1,
+  "round": 2,
+  "actor": {
+    "role": "AI-reviewer",
+    "implementation": "deepseek-harness-agent",
+    "context": "lead-integrated (round 2; round-reviewer teammate unavailable)",
+    "reviewed_packet_sha256": "70db2283e90b8cec431a36c1d4f570fa348034e4208f5afc996b96e91d4b4618"
+  },
+  "verdict": "accept_with_changes",
+  "findings": [
+    {
+      "id": "R2-F1",
+      "kind": "verified_metric",
+      "metric": "verification 9421/9421 + plan fidelity",
+      "observed": "all 9421 candidates pass independent verification; projected 8192 accepted; per-strategy accepted rows equal plan; plan identity 2de737bd...",
+      "interpretation": "Round-2 plan (library v2) materialised exactly; no verification or fidelity defects.",
+      "confidence": 0.99
+    },
+    {
+      "id": "R2-F2",
+      "kind": "verified_metric",
+      "metric": "pool.length_band_share",
+      "observed": "S 0.279, M 0.220, L 0.216, XL 0.285 (round 1: S 0.251, M 0.170, L 0.167, XL 0.412)",
+      "interpretation": "DP-2 worked: XL fell 41.2% -> 28.5% and interior M/L mass rose ~17% -> ~22%. XL is now within the genesis 25-35% band.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R2-F3",
+      "kind": "verified_metric",
+      "metric": "pool.relation_counts",
+      "observed": "equal 265, contained_xy 377, contained_yx 375, overlap_prefix 340, overlap_suffix 339, disjoint 352 (round 1: equal 343, disjoint 238)",
+      "interpretation": "DP-1 raised disjoint 11.6% -> 17.2% and lowered equal; disjoint is no longer the thinnest class. first_match CONCAT exact only fell 0.404 -> 0.359, so relation reweighting alone does not remove the first-match route (contained/prefix/suffix classes remain inherently copyable).",
+      "confidence": 0.9
+    },
+    {
+      "id": "R2-F4",
+      "kind": "verified_metric",
+      "metric": "pool.length_edge_row_share / boundary_row_share",
+      "observed": "edge 0.489, boundary 0.774",
+      "interpretation": "DG-S04 edge_emphasis is now a real lever: ~49% of rows sit at band edges (min/max) versus 38% in round 1, while the 4-value boundary metric stays high by construction. Threshold-adjacent coverage is measurably denser.",
+      "confidence": 0.85
+    },
+    {
+      "id": "R2-F5",
+      "kind": "verified_metric",
+      "metric": "class counts COPY/REPEAT + AX1 atomic",
+      "observed": "COPY periodic 704/2048 (34.4%) vs 537 (26.2%) in round 1; AX1 atomic 826/2048 = 40.3%; a-a cell still 10; AX1 mixed_overlap 0",
+      "interpretation": "DP-3 (DG-S08) and DP-4 (S07) met their intent: periodic mass 34.4% (expectation >=34%) and atomic share 40.3% (above the 32-38% target, because S03 x_node_mode restriction concentrated compound X in len5 and thus band S). Atomic share is now above the review target; the plan should cap it in round 3, and the AX1 band-S cell is heavily a-c (816 rows).",
+      "confidence": 0.9
+    },
+    {
+      "id": "R2-F6",
+      "kind": "verified_metric",
+      "metric": "AX1 length coverage / capacity disclosure",
+      "observed": "AX1 token length 3 (node2) absent from the accepted pool; AX1 S-band c-a/c-c only 16 rows each; capacity warnings: AX1/S/a-a 88.9%, CONCAT/S contained 78.2%",
+      "interpretation": "This is the disclosed capacity exception from the round-2 repair (node2 formulas have only 100 distinct contents corpus-wide; band-S compound cells use node3/len5). It is a structural limitation, not a silent drop; the final audit must record it explicitly.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R2-F7",
+      "kind": "verified_metric",
+      "metric": "shortcut baselines + uniqueness",
+      "observed": "unigram exact 0.005 overall; copy_shift 0 on REPEAT/CONCAT/AX1; first_match 1.0 COPY/REPEAT (inherent), 0.359 CONCAT, 0.110 AX1; 0 duplicate row_keys; content reuse max 1",
+      "interpretation": "Content-blind baselines remain ~0; CONCAT first_match improved modestly but is still above the 0.10 expectation; AX1 first_match 0.110 is marginally above 0.10. Both are tracked as unmet expectations rather than defects.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R2-F8",
+      "kind": "hypothesis",
+      "metric": "learning value of round-2 rebalancing",
+      "observed": "two dominant strategies now DG-S04 2092 (25.5%) + DG-S05 1451 (17.7%) + DG-S02 899 (11%); XL 28.5%; periodic 34.4%",
+      "interpretation": "The rebalancing plausibly makes attribution easier, but whether edge emphasis under weights 0.5 and periodic mass 0.55 help tiny-model generalisation is untestable until training. The next round should not chase more rebalancing without a training readout.",
+      "confidence": 0.55
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R2-D1",
+      "action": "add_strategy",
+      "target": {
+        "tasks": [
+          "COPY",
+          "REPEAT",
+          "CONCAT"
+        ]
+      },
+      "change": {
+        "new_strategy": "DG-S09 operator-relation contrast"
+      },
+      "reason": "CONCAT first_match remains 0.359 and AX1 0.110; a matched contrast family with same content under different relation classes gives the audit a sharper relation-conditioned shortcut signal.",
+      "evidence_refs": [
+        "R2-F3",
+        "R2-F7"
+      ],
+      "expected_effect": "relation-conditioned first_match CONCAT <= 0.30; adds explicit contrast pairs without changing cell coverage",
+      "confidence": 0.55
+    },
+    {
+      "id": "R2-D2",
+      "action": "reweight_cells",
+      "target": {
+        "task": "AX1"
+      },
+      "change": {
+        "DG-S07.task_shares.AX1": "0.9 -> 0.75"
+      },
+      "reason": "AX1 atomic share 40.3% overshoots the review target 32-38% and S band is dominated by a-c (816 rows).",
+      "evidence_refs": [
+        "R2-F5",
+        "R2-F6"
+      ],
+      "expected_effect": "AX1 atomic share ~0.40 -> ~0.35; S a-c ~816 -> ~700",
+      "confidence": 0.7
+    },
+    {
+      "id": "R2-D3",
+      "action": "reweight_cells",
+      "target": {
+        "task": "DG-S05"
+      },
+      "change": {
+        "DG-S05.task_shares.COPY": 1,
+        "DG-S05.task_shares.REPEAT": 1,
+        "DG-S05.task_shares.CONCAT": 1
+      },
+      "reason": "DG-S05 is now 17.7% and its expectation is met (>=8%); keep as is for round 3 (no change) but record the observed effect as met rather than reweighting blindly.",
+      "evidence_refs": [
+        "R2-F5"
+      ],
+      "expected_effect": "scarcity share stays ~0.18",
+      "confidence": 0.5
+    }
+  ],
+  "proposals": [
+    "DP-5"
+  ],
+  "unresolved": [
+    {
+      "question": "Does raising XL and edge mass help long-length exactness?",
+      "why_not_settled": "training readout required; current packet only measures coverage."
+    },
+    {
+      "question": "Is the AX1 band-S concentration (a-c 816 rows) a hidden shortcut route?",
+      "why_not_settled": "atomic X is only length 1; compound Y in S band is length 3 or 5. A per-cell AX1 baseline in round 3 would measure it."
+    }
+  ],
+  "non_claims": [
+    "This review is not evidence of improved learning; it records materialisation measurements only.",
+    "Unmet expectations (CONCAT first_match, AX1 first_match) are tracked, not hidden.",
+    "The AX1 length-3 absence is a disclosed capacity exception, not a silent drop."
+  ]
+}

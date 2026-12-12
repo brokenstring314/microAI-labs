@@ -1,0 +1,73 @@
+{
+  "protocol": "E019-DG-1",
+  "generator_version": "dg-gen-1.0.0",
+  "verifier_version": "verify-1.0.0",
+  "config_sha256": "f2043a09a6c2dafa49d7172b1dce245ad4e122e08c5e0d0819f11e8f2489da22",
+  "current_round": 1,
+  "accepted_rows": 8192,
+  "remaining_to_accepted_total": 57344,
+  "strategy_library_version": 2,
+  "strategy_library_sha256": "504de2693dc6bb0f8d89575dd81189bfdbb3e7f8a1794c98b7501faf8a31a5a1",
+  "pool_manifest_chain": [
+    {
+      "round": 1,
+      "rows": 8192,
+      "sha256": "67454e7ba6761ab599ddb019cc4708fe4153da86e5507f9f41b2a2a1696b2159",
+      "rows_sha256": "18a6dd5ae4bd6a21788b0d1645022116c04ed781fc7f1c7fe4af046b42233853",
+      "manifest_sha256": "3e084fa30e3f041201433ab95e9818f9373ac95bb73b00996322edf2e606aeec",
+      "plan_identity_sha256": "8d1255d3f6aaa3d593d545c8435daddf2d0f08da19e7e225faf6f9c6b6d41f84"
+    }
+  ],
+  "rounds": {
+    "1": {
+      "status": "accepted",
+      "candidate_sha256": "bee57b07dfef8a4baeb84fbf0c5b38c3e1a4b8a5f175f9f795a9422a85a96e1d",
+      "verification_sha256": "bb958ad3aa6f8e5011db09206b6923d4aabe32f40f2fd1dddeb3537c61554133",
+      "audit_sha256": "e1d0ee4e93735eaefcaa93318bf9916748f28b74ea3c547cf23c35c603788adc",
+      "packet_sha256": "989771e5adc2cb24f9f23cae1b8b38a2ff9c3201129554ee13db1e27b6eb7f78",
+      "plan_sha256": "66edaf94fcf60346994e72b3b15e17fe46f45d545a36f79d746bc32ddb854e60",
+      "plan_identity_sha256": "8d1255d3f6aaa3d593d545c8435daddf2d0f08da19e7e225faf6f9c6b6d41f84",
+      "library_version_used": 1,
+      "library_snapshot_sha256": "7676c4e5afc6a15292bd48662e15ec2a048eb3007ba0279667c31c102723ee14",
+      "candidates": 9421,
+      "verified": 9421,
+      "projected_accept": 8192,
+      "timings": {
+        "plan_ms": 16,
+        "generate_ms": 622,
+        "verify_ms": 1829,
+        "audit_ms": 747,
+        "total_ms": 3618
+      },
+      "updated_utc": "2026-12-12T12:47:18.484Z",
+      "accepted_rows": 8192,
+      "pool_shard_sha256": "67454e7ba6761ab599ddb019cc4708fe4153da86e5507f9f41b2a2a1696b2159",
+      "review_sha256": "240b861b33080e4609b43972f7fdc31e9ba81608b73076f35fe3102a901edcee",
+      "decision_sha256": "d0bc8abc00b51ecba012f69456015ab35440fd0dfb9734d97e0c53721030744a"
+    },
+    "2": {
+      "status": "candidates_ready",
+      "candidate_sha256": "8853ab10a609913570a5baf43a48c049797228d3b831896d7dd99103c3f8f648",
+      "verification_sha256": "0d92e3f0965e97f5f0fb8d72eb81cc1f29501fc0621a050624ccf27b58528aa2",
+      "audit_sha256": "efb770c9746af25db9298ebd036e195ae91bdf334211695b5923c765c017a4aa",
+      "packet_sha256": "70db2283e90b8cec431a36c1d4f570fa348034e4208f5afc996b96e91d4b4618",
+      "plan_sha256": "ec30b2742ad1cdc728a931a4877bba51e6eef796568adda40f37423a3ce4785e",
+      "plan_identity_sha256": "2de737bd493140fcf0f36b49ebc11ab020aa2cb5fb23da2adf7723c12b48f4cd",
+      "library_version_used": 2,
+      "library_snapshot_sha256": "11a29c97d1342853088b5dd3c56939e84e383f337b47ef5bfadb97b063b2a286",
+      "candidates": 9421,
+      "verified": 9421,
+      "projected_accept": 8192,
+      "timings": {
+        "plan_ms": 30,
+        "generate_ms": 1810,
+        "verify_ms": 1736,
+        "audit_ms": 1226,
+        "total_ms": 5458
+      },
+      "updated_utc": "2026-12-12T12:53:58.902Z"
+    }
+  },
+  "rng_base_seed": 20261212,
+  "last_updated_utc": "2026-12-12T12:53:58.902Z"
+}

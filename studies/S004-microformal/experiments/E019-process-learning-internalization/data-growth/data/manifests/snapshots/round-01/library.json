@@ -1,0 +1,592 @@
+{
+  "library_version": 1,
+  "protocol": "E019-DG-1",
+  "created_utc": "2026-12-12T09:25:00Z",
+  "updated_utc": "2026-12-12T09:25:00Z",
+  "plan_rules": {
+    "description": "See strategies/SCHEMA.md section 2.1 and 2.3. Plan is pure data derived from library + config; written to data/manifests/round-XX.plan.json before generation.",
+    "allocation": "largest-remainder, deterministic",
+    "capacity_guard": {
+      "total_cell_capacity_model": "strategies/SCHEMA.md#23",
+      "max_fill_ratio": 0.9,
+      "rounds_total": 8
+    },
+    "coverage_floor_source": "config/growth.config.json coverage.per_round_cell_min"
+  },
+  "strategies": [
+    {
+      "strategy_id": "DG-S01",
+      "version": 1,
+      "name": "Balanced core (COPY / REPEAT)",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "The 1,024-row D3 corpus concentrated most rows at short lengths and had 256 rows per task. Many architectures fit that distribution quickly and then failed on lengths and structures the data barely or never exposed. A deliberately length-balanced, content-class-balanced core provides the coverage floor that later targeted strategies can perturb.",
+      "target_capability": "exact sequential copy and exact doubling with content-dependent stopping",
+      "targeted_failure_modes": [
+        "length bias / fixed-depth termination",
+        "copy-prefix shortcut",
+        "content deficiency at longer lengths"
+      ],
+      "design_hypotheses": [
+        "Balancing lengths 1-24 with periodic/repeated content reduces the share of rows solvable by fixed-offset copying and forces length-conditional stopping."
+      ],
+      "task_shares": {
+        "COPY": 1,
+        "REPEAT": 1
+      },
+      "cell_weights": {},
+      "cell_excludes": [],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.55,
+            "repeated": 0.3,
+            "periodic": 0.15,
+            "uniform": 0.05
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        }
+      },
+      "potential_limitations": "Balanced coverage also multiplies easy short rows; content classes are only weakly controlled within a cell; the allocator may cap uniform rows because their capacity is tiny.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.length_band_share.COPY.S",
+          "expected": "between 0.15 and 0.35"
+        },
+        {
+          "metric": "pool.length_band_share.COPY.XL",
+          "expected": ">= 0.15"
+        },
+        {
+          "metric": "shortcut_baselines.unigram.COPY.exact",
+          "expected": "<= 0.02"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S02",
+      "version": 1,
+      "name": "Concat relation factorial",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "CONCAT (XYX) can be solved by a degenerate policy that copies the first matching operand and appends it. D3 mostly used unrelated X/Y strings. Constructing the full relation factorial (equal, contained both ways, prefix/suffix overlap, disjoint) forces role/content discrimination and gives the audit a measurable relation coverage.",
+      "target_capability": "role-conditioned copying and reuse of the same operand at two output positions",
+      "targeted_failure_modes": [
+        "first-match copy shortcut",
+        "operand-role confusion",
+        "position memory"
+      ],
+      "design_hypotheses": [
+        "Relation classes with genuine token overlap make a copy-by-first-match policy wrong, so a model that fits only disjoint rows must learn content comparison to fit the pool."
+      ],
+      "task_shares": {
+        "CONCAT": 1
+      },
+      "cell_weights": {
+        "CONCAT/S/equal": 1,
+        "CONCAT/S/contained_xy": 1.5,
+        "CONCAT/S/contained_yx": 1.5,
+        "CONCAT/S/overlap_prefix": 1.2,
+        "CONCAT/S/overlap_suffix": 1.2,
+        "CONCAT/S/disjoint": 1,
+        "CONCAT/M/equal": 1,
+        "CONCAT/M/contained_xy": 1.5,
+        "CONCAT/M/contained_yx": 1.5,
+        "CONCAT/M/overlap_prefix": 1.2,
+        "CONCAT/M/overlap_suffix": 1.2,
+        "CONCAT/M/disjoint": 1,
+        "CONCAT/L/equal": 1,
+        "CONCAT/L/contained_xy": 1.5,
+        "CONCAT/L/contained_yx": 1.5,
+        "CONCAT/L/overlap_prefix": 1.2,
+        "CONCAT/L/overlap_suffix": 1.2,
+        "CONCAT/L/disjoint": 1,
+        "CONCAT/XL/equal": 1,
+        "CONCAT/XL/contained_xy": 1.5,
+        "CONCAT/XL/contained_yx": 1.5,
+        "CONCAT/XL/overlap_prefix": 1.2,
+        "CONCAT/XL/overlap_suffix": 1.2,
+        "CONCAT/XL/disjoint": 1
+      },
+      "cell_excludes": [],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.6,
+            "repeated": 0.3,
+            "periodic": 0.1,
+            "uniform": 0
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        },
+        "concat_pair": {
+          "y_band_mix": {
+            "S": 0.25,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.25
+          }
+        }
+      },
+      "potential_limitations": "Contained/equal relations can be solved by substring search or by copying Y; they are still protocol-valid AX-style content but should not dominate. Y band mix is coarse.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.relation_share.<relation>",
+          "expected": "each of the six classes >= 0.10"
+        },
+        {
+          "metric": "shortcut_baselines.first_match.CONCAT.exact",
+          "expected": "<= 0.10"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S03",
+      "version": 1,
+      "name": "AX1 shape factorial",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "AX1 rows in D3 mixed atomic and compound X/Y, but the documented failures (atomic X first-token error, right-X selection) depend on the shape combination. A factorial over (X atomic/compound) x (Y atomic/compound) across all X length bands gives a controlled shape distribution instead of an accidental one.",
+      "target_capability": "uniform substitution of a formula into two AX1 roles and I-token routing",
+      "targeted_failure_modes": [
+        "atomic AX1 first-token shortcut",
+        "template address reuse",
+        "length-correlated shape bias"
+      ],
+      "design_hypotheses": [
+        "Atomic X rows (target I cannot be copied from X's first token) plus compound Y rows break the 'copy template I' route and force the generate-I step."
+      ],
+      "task_shares": {
+        "AX1": 1
+      },
+      "cell_weights": {
+        "AX1/S/a-a": 1,
+        "AX1/S/a-c": 400,
+        "AX1/S/c-a": 220,
+        "AX1/S/c-c": 220,
+        "AX1/M/c-a": 240,
+        "AX1/M/c-c": 240,
+        "AX1/L/c-a": 200,
+        "AX1/L/c-c": 200,
+        "AX1/XL/c-a": 130,
+        "AX1/XL/c-c": 130
+      },
+      "cell_excludes": [],
+      "content_rules": {
+        "formula": {
+          "x_node_mode": {
+            "mode": "balanced_in_band"
+          },
+          "y_node_mode": {
+            "mode": "balanced_in_band"
+          },
+          "y_band_mix": {
+            "S": 0.25,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.25
+          },
+          "structure_mix": {
+            "chain_right": 0.25,
+            "chain_left": 0.25,
+            "balanced": 0.25,
+            "mixed": 0.25
+          },
+          "depth_max": 12,
+          "atom_policy": "uniform"
+        }
+      },
+      "potential_limitations": "AX1 a-a capacity is only 100 rows in total; the adjudicated round guard is <=10 rows/round and recovery rounds may not add a-a rows, leaving 20 rows of headroom. Atomic mass therefore lives mostly in a-c rows (X atomic, Y compound), a restricted notion of atomic X. Formula structure mix is a coarse control.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.ax1.x_atomic_share",
+          "expected": ">= 0.20"
+        },
+        {
+          "metric": "shortcut_baselines.first_match.AX1.exact",
+          "expected": "<= 0.10"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S04",
+      "version": 1,
+      "name": "Boundary lengths and depths",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "Fixed-depth and fixed-length behaviour was observed repeatedly (stops at depth 5, length 6-10 failures, XL zero). Rows at the frozen per-band boundary values (each band min, min+1, max-1, max; formula node-count boundaries from the node bands) sharpen the transition regions where a hard-coded threshold is most visibly wrong. Boundary movement is a declared design variable measured by pool.boundary_row_share.",
+      "target_capability": "length-conditional stopping and depth-conditional propagation",
+      "targeted_failure_modes": [
+        "fixed-depth shortcut",
+        "boundary overfitting",
+        "premature/late EOS"
+      ],
+      "design_hypotheses": [
+        "Boundary emphasis makes the distance between a correct and a thresholded answer small in content-change terms, exposing threshold shortcuts to the loss."
+      ],
+      "task_shares": {
+        "COPY": 1,
+        "REPEAT": 1,
+        "CONCAT": 1,
+        "AX1": 1
+      },
+      "cell_weights": {},
+      "cell_excludes": [
+        "AX1/S/a-a"
+      ],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.5,
+            "repeated": 0.3,
+            "periodic": 0.15,
+            "uniform": 0.05
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "boundary_emphasis",
+            "boundary_share": 0.7
+          }
+        },
+        "formula": {
+          "x_node_mode": {
+            "mode": "boundary_emphasis",
+            "boundary_share": 0.7
+          },
+          "y_node_mode": {
+            "mode": "boundary_emphasis",
+            "boundary_share": 0.7
+          },
+          "y_band_mix": {
+            "S": 0.2,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.3
+          },
+          "structure_mix": {
+            "chain_right": 0.25,
+            "chain_left": 0.25,
+            "balanced": 0.25,
+            "mixed": 0.25
+          },
+          "depth_max": 12,
+          "atom_policy": "uniform"
+        },
+        "concat_pair": {
+          "y_band_mix": {
+            "S": 0.2,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.3
+          }
+        }
+      },
+      "potential_limitations": "The frozen boundary_emphasis sets are dense in S/M bands, so the realised pool.boundary_row_share (~0.69) is largely ordinary coverage; the round-1 packet flagged this and the round-2 proposal moves DG-S04 to edge_emphasis {min,max} with share 0.5. It excludes the tiny a-a cell, so atomic-atomic rows come only from DG-S03/S07.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.boundary_row_share",
+          "expected": ">= 0.15"
+        },
+        {
+          "metric": "pool.length_value_min",
+          "expected": ">= 24 for lengths 2..24"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S05",
+      "version": 1,
+      "name": "Symbol scarcity",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "With 10 symbols, a model can fit many rows by memorising symbol identities. With 2-3 symbols, the only way to fit is counting, period detection and content-indexed copying; identical-symbol probes in the frozen diagnostics (20 identical 'a' COPY) were pathological and exposed exactly this weakness.",
+      "target_capability": "symbol-identity-independent sequence structure and counting",
+      "targeted_failure_modes": [
+        "symbol memorisation",
+        "content-blind copying",
+        "length-only counting"
+      ],
+      "design_hypotheses": [
+        "Small alphabets force repeated/periodic structure; models that rely on token identity must fail on the scarcity rows, while a counting mechanism fits both."
+      ],
+      "task_shares": {
+        "COPY": 1,
+        "REPEAT": 1,
+        "CONCAT": 1
+      },
+      "cell_weights": {},
+      "cell_excludes": [
+        "CONCAT/*/disjoint"
+      ],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.1,
+            "repeated": 0.55,
+            "periodic": 0.3,
+            "uniform": 0.05
+          },
+          "alphabet_size_range": [
+            2,
+            3
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        },
+        "concat_pair": {
+          "y_band_mix": {
+            "S": 0.25,
+            "M": 0.25,
+            "L": 0.25,
+            "XL": 0.25
+          }
+        }
+      },
+      "potential_limitations": "alphabet_size_range is per-operand (X and Y may use different symbol pools when a relation requires it). DG-S05 excludes CONCAT/*/disjoint by design (not impossibility) so the scarcity family stays focused on repetition/period structure. Class capacities are tight at short lengths; the allocator caps primitive/uniform rows and reports warnings.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.scarcity_rows",
+          "expected": ">= 0.08 of pool"
+        },
+        {
+          "metric": "shortcut_baselines.unigram.COPY.exact",
+          "expected": "<= 0.02"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S06",
+      "version": 1,
+      "name": "XL density control",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "Every documented architecture was at or near zero on very-long exact counts while XL (11-20 in the historical panels) rows were rare. This strategy adds a controlled XL mass on top of the balanced core so XL is not a residual band but a deliberate, measurable design variable.",
+      "target_capability": "long-range copying and termination",
+      "targeted_failure_modes": [
+        "very-long failure",
+        "short-length prior",
+        "EOS position bias"
+      ],
+      "design_hypotheses": [
+        "Increasing XL mass by a known factor lets a future training comparison attribute XL improvement to data volume versus architecture, and tests whether any model can fit XL at all."
+      ],
+      "task_shares": {
+        "COPY": 1,
+        "REPEAT": 1,
+        "CONCAT": 1,
+        "AX1": 1
+      },
+      "cell_weights": {
+        "COPY/XL": 1,
+        "REPEAT/XL": 1,
+        "CONCAT/XL/equal": 1,
+        "CONCAT/XL/contained_xy": 1,
+        "CONCAT/XL/contained_yx": 1,
+        "CONCAT/XL/overlap_prefix": 1,
+        "CONCAT/XL/overlap_suffix": 1,
+        "CONCAT/XL/disjoint": 1,
+        "AX1/XL/c-a": 1,
+        "AX1/XL/c-c": 1
+      },
+      "cell_excludes": [],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.5,
+            "repeated": 0.3,
+            "periodic": 0.15,
+            "uniform": 0.05
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        },
+        "formula": {
+          "x_node_mode": {
+            "mode": "balanced_in_band"
+          },
+          "y_node_mode": {
+            "mode": "balanced_in_band"
+          },
+          "y_band_mix": {
+            "S": 0.15,
+            "M": 0.2,
+            "L": 0.25,
+            "XL": 0.4
+          },
+          "structure_mix": {
+            "chain_right": 0.25,
+            "chain_left": 0.25,
+            "balanced": 0.25,
+            "mixed": 0.25
+          },
+          "depth_max": 12,
+          "atom_policy": "uniform"
+        },
+        "concat_pair": {
+          "y_band_mix": {
+            "S": 0.15,
+            "M": 0.2,
+            "L": 0.25,
+            "XL": 0.4
+          }
+        }
+      },
+      "potential_limitations": "XL rows may be too hard for current tiny models, turning into dead weight; they are measurable and can be reweighted or retired later. Cell weights only touch XL cells, so this strategy cannot fix short-length shortcut problems.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.length_band_share.XL",
+          "expected": ">= 0.25"
+        },
+        {
+          "metric": "pool.strategy_band_share.DG-S06.XL",
+          "expected": "reported separately from incidental XL"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    },
+    {
+      "strategy_id": "DG-S07",
+      "version": 1,
+      "name": "AX1 atomic mass",
+      "status": "active",
+      "proposed_by": "AI-Lead-genesis",
+      "introduced_round": 1,
+      "retired_round": null,
+      "design_motivation": "The C/E frozen audits showed atomic AX1 first-token failures and a documented drop when atomic rows were reweighted; D3's own AX1 rows were about 34% atomic. Atomic X requires generating the leading I (it cannot be copied from X's first token), so atomic mass is a direct anti-template-copy lever, while compound Y keeps the row informative.",
+      "target_capability": "I-token generation and role/copy separation at AX1 output positions 0-1",
+      "targeted_failure_modes": [
+        "copy-first-two-tokens shortcut",
+        "atomic AX1 failure",
+        "template address reuse"
+      ],
+      "design_hypotheses": [
+        "A sufficient mass of atomic-X / compound-Y rows makes 'copy the token at template I' wrong at output position 0 for a large fraction of rows, penalising the shared first-two-address shortcut."
+      ],
+      "task_shares": {
+        "AX1": 1
+      },
+      "cell_weights": {
+        "AX1/S/a-a": 1,
+        "AX1/S/a-c": 59
+      },
+      "cell_excludes": [],
+      "content_rules": {
+        "formula": {
+          "x_node_mode": {
+            "mode": "fixed_atom"
+          },
+          "y_node_mode": {
+            "mode": "balanced_in_band"
+          },
+          "y_band_mix": {
+            "S": 0.3,
+            "M": 0.2,
+            "L": 0.2,
+            "XL": 0.3
+          },
+          "structure_mix": {
+            "chain_right": 0.25,
+            "chain_left": 0.25,
+            "balanced": 0.25,
+            "mixed": 0.25
+          },
+          "depth_max": 12,
+          "atom_policy": "uniform"
+        }
+      },
+      "potential_limitations": "a-c rows repeat only 10 distinct X atoms, so content reuse is high; the 100-row a-a capacity plus the <=10 rows/round guard starves the genuine atomic-atomic case. The audit must report per-atom and per-strategy reuse concentration.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.ax1.x_atomic_share",
+          "expected": ">= 0.25"
+        },
+        {
+          "metric": "pool.content_reuse_concentration.AX1",
+          "expected": "reported, not assumed"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    }
+  ],
+  "round_overrides": {},
+  "history": [
+    {
+      "library_version": 1,
+      "round": 1,
+      "change": "Genesis library: 7 strategies (balanced core, CONCAT relation factorial, AX1 shape factorial, boundary lengths, symbol scarcity, XL density, AX1 atomic mass) derived from the historical failure analysis in reports/GENESIS_ANALYSIS.md. Pre-round-1 contract corrections applied 2026-12-12 (see pre_round1_corrections).",
+      "authored_by": "AI-Lead-genesis"
+    }
+  ],
+  "pre_round1_corrections": [
+    "Contract resolution round 1 (research/CONTRACT_RESOLUTION_ROUND1.md): depth_max 8 -> 12 for formula strategies (C-08); DG-S03 a-a weight 8 -> 1 and a-a round cap <= 10 with recovery exclusion (C-10); verifiable expectations rewritten to research/METRIC_DICTIONARY.md names (C-05); DG-S05 alphabet scope and exclusion clarified (C-09); DG-S03/DG-S05/DG-S07 limitation text updated. library_version remains 1 because no round has been adjudicated yet.",
+    "Plan projection must be re-derived after these corrections; the pre-correction reviewer-side canonical plan sha 697e2c1a... is superseded.",
+    "DG-S04 design_motivation text aligned with frozen C-07 boundary-generation rule (no numeric hand-written examples).",
+    "C-07 clarification (Lead adjudication after the round-1 packet): boundary_emphasis stays the frozen 4-value set for reproduction; a new edge_emphasis mode ({min,max}) is proposed in round-2 evolution via DG-S04 mutation, not applied to version 1."
+  ]
+}

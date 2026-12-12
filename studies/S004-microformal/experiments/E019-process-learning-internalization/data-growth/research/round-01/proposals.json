@@ -1,0 +1,186 @@
+{
+  "proposals": [
+    {
+      "proposal_id": "DP-1",
+      "type": "cell_policy",
+      "status": "proposed",
+      "author": "AI-reviewer",
+      "round": 2,
+      "strategy": {
+        "strategy_id": "DG-S02",
+        "cell_weights": {
+          "CONCAT/*/disjoint": 1.8,
+          "CONCAT/*/equal": 0.6
+        }
+      },
+      "motivation": "first_match solves 40.4% of CONCAT exactly; up-weight disjoint, down-weight equal.",
+      "targeted_failure_modes": [
+        "first-match copy shortcut",
+        "operand-role confusion"
+      ],
+      "evidence_refs": [
+        "R1-F5",
+        "R1-F6"
+      ],
+      "expected_effect": "CONCAT disjoint share 0.116 -> ~0.17, equal 0.167 -> ~0.10; first_match CONCAT exact falls",
+      "risk": "disjoint construction is capacity-limited at long lengths; more rows may hit duplicate/capacity retries",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.relation_share.disjoint",
+          "expected": ">= 0.15"
+        }
+      ],
+      "capacity_check": "disjoint cells need symbol-disjoint X/Y; generator skips primitive len>=10 for disjoint; no a-a effect"
+    },
+    {
+      "proposal_id": "DP-2",
+      "type": "mutate_strategy",
+      "status": "proposed",
+      "author": "AI-reviewer",
+      "round": 2,
+      "strategy": {
+        "strategy_id": "DG-S06",
+        "task_shares": {
+          "COPY": 0.3,
+          "REPEAT": 0.3,
+          "CONCAT": 0.3,
+          "AX1": 0.3
+        }
+      },
+      "motivation": "XL share 41.2% is above genesis intent and crowds out M/L interior mass.",
+      "targeted_failure_modes": [
+        "XL dead weight",
+        "interior length starvation"
+      ],
+      "evidence_refs": [
+        "R1-F3"
+      ],
+      "expected_effect": "XL share ~0.41 -> ~0.30-0.32; interior M/L share rises",
+      "risk": "XL coverage may fall below the per-cell floor if S06 drops too far; plan guard must be checked",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.length_band_share.XL",
+          "expected": "between 0.25 and 0.35"
+        }
+      ],
+      "capacity_check": "no cell exclusions; XL floor 48 rows per cell across 8 rounds remains feasible"
+    },
+    {
+      "proposal_id": "DP-3",
+      "type": "add_strategy",
+      "status": "proposed",
+      "author": "AI-reviewer",
+      "round": 2,
+      "strategy": {
+        "strategy_id": "DG-S08",
+        "version": 1,
+        "name": "Periodic-dominant core (COPY / REPEAT)",
+        "status": "active",
+        "proposed_by": "AI-reviewer",
+        "introduced_round": 2,
+        "retired_round": null,
+        "design_motivation": "Round-1 audit shows first_match/copy-shift policies already collapse on REPEAT, but periodic content is still only ~26% of COPY/REPEAT. Periodic sequences with a short minimal period are the cheapest content family that punishes content-blind duplication and stopping: a model can fit repeated structure without modelling the period. A dedicated periodic-heavy core increases that lever across all length bands without changing the task semantics.",
+        "target_capability": "period/counting structure independent of symbol identity and fixed offset",
+        "targeted_failure_modes": [
+          "copy-prefix shortcut",
+          "fixed-depth termination",
+          "length-only counting"
+        ],
+        "design_hypotheses": [
+          "Raising periodic content inside COPY/REPEAT lowers first_match/copy_shift exact accuracy and makes fixed-offset copying wrong at every period boundary."
+        ],
+        "task_shares": {
+          "COPY": 1,
+          "REPEAT": 1
+        },
+        "cell_weights": {},
+        "cell_excludes": [],
+        "content_rules": {
+          "sequence": {
+            "class_mix": {
+              "primitive": 0.2,
+              "repeated": 0.2,
+              "periodic": 0.55,
+              "uniform": 0.05
+            },
+            "alphabet_size_range": [
+              10,
+              10
+            ],
+            "length_mode": {
+              "mode": "balanced_in_band"
+            }
+          }
+        },
+        "potential_limitations": "Periodic content capacity is tight at lengths without a non-trivial divisor (period p must satisfy p <= len/2 and repeat), so the allocator will cap and redistribute at some lengths; periodic rows are also easy for a model that learns to repeat the prefix, so this lever can backfire and must be measured.",
+        "verifiable_expectations": [
+          {
+            "metric": "pool.class_share.COPY.periodic",
+            "expected": ">= 0.34"
+          },
+          {
+            "metric": "pool.class_share.REPEAT.periodic",
+            "expected": ">= 0.34"
+          },
+          {
+            "metric": "shortcut_baselines.first_match.REPEAT.exact",
+            "expected": "reported (inherently 1.0 under the aligned-copy definition; use copy_shift_blind as the diagnostic)"
+          }
+        ],
+        "observed_effect": {
+          "round": null,
+          "metrics": {}
+        },
+        "retired_reason": null
+      },
+      "motivation": "Increase the periodic-content lever in COPY/REPEAT, which is currently only ~26%.",
+      "targeted_failure_modes": [
+        "copy-prefix shortcut",
+        "fixed-depth termination"
+      ],
+      "evidence_refs": [
+        "R1-F5",
+        "R1-F8"
+      ],
+      "expected_effect": "periodic rows ~26% -> ~34% of COPY/REPEAT rows",
+      "risk": "periodic content is prefix-repeating and could be fitted by a repeat-prefix routine; measure with copy_shift_blind",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.class_share.COPY.periodic",
+          "expected": ">= 0.34"
+        }
+      ],
+      "capacity_check": "periodic capacity is tight at prime/interior lengths; allocator caps and redistributes with warnings"
+    },
+    {
+      "proposal_id": "DP-4",
+      "type": "mutate_strategy",
+      "status": "proposed",
+      "author": "AI-reviewer",
+      "round": 2,
+      "strategy": {
+        "strategy_id": "DG-S07",
+        "task_shares": {
+          "AX1": 1.2
+        }
+      },
+      "motivation": "Atomic X share 32.8% is at the historical level; supplement a-c atomic mass modestly.",
+      "targeted_failure_modes": [
+        "atomic AX1 first-token shortcut",
+        "template address reuse"
+      ],
+      "evidence_refs": [
+        "R1-F6"
+      ],
+      "expected_effect": "AX1 atomic share ~0.33 -> ~0.35; a-a stays <=10/round",
+      "risk": "a-c content reuse rises (10 distinct X atoms); monitor pool.content_reuse_concentration.AX1",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.ax1.x_atomic_share",
+          "expected": "between 0.32 and 0.38"
+        }
+      ],
+      "capacity_check": "a-a guard 10/round enforced; a-c cell capacity 21000"
+    }
+  ]
+}

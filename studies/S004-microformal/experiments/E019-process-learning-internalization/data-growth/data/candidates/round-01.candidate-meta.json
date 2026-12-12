@@ -1,0 +1,160 @@
+{
+  "round": 1,
+  "candidates": 9421,
+  "generator_version": "dg-gen-1.0.0",
+  "generator_stats": {
+    "plan": {
+      "tasks": {
+        "COPY": 2048,
+        "REPEAT": 2048,
+        "CONCAT": 2048,
+        "AX1": 2048
+      },
+      "cell_rows": {
+        "COPY/L": 384,
+        "COPY/M": 384,
+        "COPY/S": 384,
+        "COPY/XL": 896,
+        "REPEAT/L": 384,
+        "REPEAT/M": 384,
+        "REPEAT/S": 384,
+        "REPEAT/XL": 896,
+        "CONCAT/L/contained_xy": 73,
+        "CONCAT/L/contained_yx": 72,
+        "CONCAT/L/disjoint": 38,
+        "CONCAT/L/equal": 64,
+        "CONCAT/L/overlap_prefix": 67,
+        "CONCAT/L/overlap_suffix": 67,
+        "CONCAT/M/contained_xy": 74,
+        "CONCAT/M/contained_yx": 73,
+        "CONCAT/M/disjoint": 38,
+        "CONCAT/M/equal": 65,
+        "CONCAT/M/overlap_prefix": 68,
+        "CONCAT/M/overlap_suffix": 68,
+        "CONCAT/S/contained_xy": 74,
+        "CONCAT/S/contained_yx": 74,
+        "CONCAT/S/disjoint": 39,
+        "CONCAT/S/equal": 65,
+        "CONCAT/S/overlap_prefix": 69,
+        "CONCAT/S/overlap_suffix": 69,
+        "CONCAT/XL/contained_xy": 158,
+        "CONCAT/XL/contained_yx": 157,
+        "CONCAT/XL/disjoint": 123,
+        "CONCAT/XL/equal": 149,
+        "CONCAT/XL/overlap_prefix": 152,
+        "CONCAT/XL/overlap_suffix": 152,
+        "AX1/L/c-a": 109,
+        "AX1/L/c-c": 109,
+        "AX1/M/c-a": 119,
+        "AX1/M/c-c": 119,
+        "AX1/S/a-a": 9,
+        "AX1/S/a-c": 663,
+        "AX1/S/c-a": 114,
+        "AX1/S/c-c": 114,
+        "AX1/XL/c-a": 347,
+        "AX1/XL/c-c": 345
+      },
+      "strategy_rows": {
+        "DG-S01": 1024,
+        "DG-S04": 2048,
+        "DG-S05": 1536,
+        "DG-S06": 2048,
+        "DG-S02": 512,
+        "DG-S03": 512,
+        "DG-S07": 512
+      },
+      "candidates": null
+    },
+    "candidates": {
+      "by_task": {
+        "COPY": 2367,
+        "REPEAT": 2364,
+        "CONCAT": 2358,
+        "AX1": 2332
+      },
+      "by_cell": {
+        "COPY/L": 444,
+        "COPY/M": 444,
+        "COPY/S": 444,
+        "COPY/XL": 1035,
+        "REPEAT/L": 444,
+        "REPEAT/M": 444,
+        "REPEAT/S": 444,
+        "REPEAT/XL": 1032,
+        "CONCAT/L/contained_xy": 84,
+        "CONCAT/L/contained_yx": 83,
+        "CONCAT/L/disjoint": 44,
+        "CONCAT/L/equal": 74,
+        "CONCAT/L/overlap_prefix": 77,
+        "CONCAT/L/overlap_suffix": 77,
+        "CONCAT/M/contained_xy": 85,
+        "CONCAT/M/contained_yx": 84,
+        "CONCAT/M/disjoint": 44,
+        "CONCAT/M/equal": 75,
+        "CONCAT/M/overlap_prefix": 78,
+        "CONCAT/M/overlap_suffix": 78,
+        "CONCAT/S/contained_xy": 85,
+        "CONCAT/S/contained_yx": 85,
+        "CONCAT/S/disjoint": 45,
+        "CONCAT/S/equal": 75,
+        "CONCAT/S/overlap_prefix": 79,
+        "CONCAT/S/overlap_suffix": 79,
+        "CONCAT/XL/contained_xy": 182,
+        "CONCAT/XL/contained_yx": 181,
+        "CONCAT/XL/disjoint": 142,
+        "CONCAT/XL/equal": 172,
+        "CONCAT/XL/overlap_prefix": 175,
+        "CONCAT/XL/overlap_suffix": 175,
+        "AX1/L/c-a": 126,
+        "AX1/L/c-c": 126,
+        "AX1/M/c-a": 137,
+        "AX1/M/c-c": 137,
+        "AX1/S/a-a": 10,
+        "AX1/S/a-c": 764,
+        "AX1/S/c-a": 118,
+        "AX1/S/c-c": 117,
+        "AX1/XL/c-a": 400,
+        "AX1/XL/c-c": 397
+      },
+      "by_strategy": {
+        "DG-S01": 1183,
+        "DG-S04": 2344,
+        "DG-S05": 1775,
+        "DG-S06": 2362,
+        "DG-S02": 592,
+        "DG-S03": 575,
+        "DG-S07": 590
+      }
+    },
+    "rejectedByStrategy": {
+      "DG-S05": 1
+    },
+    "capacityWarnings": [
+      "capacity: AX1/S/a-a: cumulative 72/90.0 = 80.0% of guarded capacity (9 rows/round; per-round budget 11.25) near saturation",
+      "over-generation extras dropped for 4 (cell,strategy) units (content capacity windows full): AX1/S/c-a/DG-S03(-7); AX1/S/c-a/DG-S04(-7); AX1/S/c-c/DG-S03(-7); AX1/S/c-c/DG-S04(-8)",
+      "duplicate row_key while generating COPY (COPY/XL/DG-S05)"
+    ],
+    "overGeneration": {
+      "requested": null,
+      "plan_rows": 8192,
+      "candidate_rows": 0,
+      "extras": 0,
+      "dropped_extras": 29,
+      "target": 9421,
+      "extras_requested": 1229
+    },
+    "content": {
+      "splitNames": [
+        "train"
+      ],
+      "ids": 9913,
+      "reusedContent": 4199,
+      "warnings": []
+    },
+    "plan_rows_total": 8192,
+    "candidate_rows_total": 9421,
+    "generated": 9421
+  },
+  "candidate_sha256": "bee57b07dfef8a4baeb84fbf0c5b38c3e1a4b8a5f175f9f795a9422a85a96e1d",
+  "plan_identity_sha256": "8d1255d3f6aaa3d593d545c8435daddf2d0f08da19e7e225faf6f9c6b6d41f84"
+}

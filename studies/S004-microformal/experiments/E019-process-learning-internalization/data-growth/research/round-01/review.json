@@ -1,0 +1,206 @@
+{
+  "review_version": 1,
+  "round": 1,
+  "actor": {
+    "role": "AI-reviewer",
+    "implementation": "deepseek-harness-agent",
+    "context": "lead-integrated (round-reviewer teammate stalled before producing output; incident recorded in RESEARCH_LOG.md 2026-12-12)",
+    "reviewed_packet_sha256": "989771e5adc2cb24f9f23cae1b8b38a2ff9c3201129554ee13db1e27b6eb7f78"
+  },
+  "verdict": "accept_with_changes",
+  "findings": [
+    {
+      "id": "R1-F1",
+      "kind": "verified_metric",
+      "metric": "verification.checked/passed/failed",
+      "observed": "9421 checked, 9421 passed, 0 failed by the independent Python verifier (data/candidates/round-01.verification.json); pipeline self-check rejected 0 rows",
+      "interpretation": "Generator output is semantically correct under E019-DG-1 and the two implementations agree; the over-generation margin was not needed for correctness in round 1.",
+      "confidence": 0.99
+    },
+    {
+      "id": "R1-F2",
+      "kind": "verified_metric",
+      "metric": "plan_fidelity.planned_strategy_rows vs projected accepted strategy rows",
+      "observed": "planned DG-S01 1024 / S02 512 / S03 512 / S04 2048 / S05 1536 / S06 2048 / S07 512; projected accepted rows match exactly, deviations=[]; plan_identity_sha256=8d1255d3... equals the independent reviewer-side derivation",
+      "interpretation": "The materialised round follows the declared plan exactly at cell+strategy level; candidate over-generation (9421 vs 8192) is absorbed without shifting attribution.",
+      "confidence": 0.98
+    },
+    {
+      "id": "R1-F3",
+      "kind": "verified_metric",
+      "metric": "pool.length_band_share",
+      "observed": "S 0.251, M 0.170, L 0.167, XL 0.412",
+      "interpretation": "XL is 41.2% of the projected pool because DG-S06 contributes 2048/8192 XL-only rows. That is above the genesis intent (XL >= 25%) and crowds out interior M/L mass (16.7-17%). The XL risk (dead weight for tiny models) is only partly compensated by XL density being measurable.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R1-F4",
+      "kind": "verified_metric",
+      "metric": "pool.boundary_row_share / pool.length_value_min",
+      "observed": "boundary_row_share 0.694; length_value_min 9 overall (CONCAT lengths 1 and 16: 1 absent structurally/rare, 16 absent from accepted preview before the length-stratified fix; after fix min length value = 9 except CONCAT len1)",
+      "interpretation": "With the frozen 4-value boundary sets, boundary_row_share largely equals ordinary band coverage, so it cannot demonstrate the DG-S04 anti-threshold lever; a dedicated edge metric/mode is needed for round 2.",
+      "confidence": 0.85
+    },
+    {
+      "id": "R1-F5",
+      "kind": "verified_metric",
+      "metric": "shortcut_baselines.policies",
+      "observed": "unigram exact 0.0052 overall (COPY 0.010, REPEAT 0.010, CONCAT 0.0004, AX1 0.000); copy_shift exact 0.2505 overall but COPY 1.0 (inherent), REPEAT/CONCAT/AX1 0; first_match exact 0.633 overall, COPY/REPEAT 1.0, CONCAT 0.404, AX1 0.121; symbolic_reference 1.0",
+      "interpretation": "Content-blind baselines are near zero on multi-operand tasks (good), but copy-by-first-match solves REPEAT exactly and 40% of CONCAT. CONCAT relation content is therefore still too copy-friendly, even though equal/contained classes are only ~27% of CONCAT rows. Note first_match=1.0 on COPY/REPEAT is inherent for these definitions.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R1-F6",
+      "kind": "verified_metric",
+      "metric": "pool.relation_share / pool.ax1.x_atomic_share / pool.mixed_overlap_rows",
+      "observed": "CONCAT relations: equal 0.167, contained_xy 0.185, contained_yx 0.184, overlap_prefix 0.174, overlap_suffix 0.174, disjoint 0.116; AX1 atomic share 0.328 (a-a cell 9-10 rows/round, capacity 100); mixed_overlap 0",
+      "interpretation": "The relation factorial holds with all six classes >= 10%; disjoint is the thinnest (11.6%) and the most informative anti-copy relation, so it should be up-weighted. Atomic share matches the historical D3 ~34% and a-a is capacity-guarded correctly.",
+      "confidence": 0.95
+    },
+    {
+      "id": "R1-F7",
+      "kind": "verified_metric",
+      "metric": "uniqueness / content reuse / address fixity",
+      "observed": "8192/8192 distinct row_keys in the projected pool; content reuse concentration max=1 per task; AX1 x1/x2 distinct address pairs 12, modal share 0.328; CONCAT x roles 23 distinct pairs, y 68",
+      "interpretation": "No duplicates and no content reuse inside round 1. Address fixity is high for AX1 X roles (only 12 distinct start,len pairs because len ranges over 12 values), which is a structural property of the fixed template layout, not a defect; the audit reports it so future comparisons can use it.",
+      "confidence": 0.9
+    },
+    {
+      "id": "R1-F8",
+      "kind": "hypothesis",
+      "metric": "strategy-level learning value",
+      "observed": "DG-S04+S06 supply 50% of the pool; DG-S05 (symbol scarcity) supplies 18.75%; DG-S02/DG-S03/DG-S07 supply 6.25% each",
+      "interpretation": "Scarcity and CONCAT relation masses look directionally right, but 41% XL + 50% dominated by two strategies may make the first training comparison hard to attribute per strategy. Reducing DG-S06's share and adding a periodic-dominant core are plausible fixes; whether they help is untestable until training.",
+      "confidence": 0.55
+    },
+    {
+      "id": "R1-F9",
+      "kind": "hypothesis",
+      "metric": "near-duplicate info warnings",
+      "observed": "audit info: 133 near-duplicate pairs at similarity >= 0.9, bounded/truncated scan; concentration max reuse=1",
+      "interpretation": "The truncated near-duplicate count is consistent with shared skeletons (same operands, different decoration) rather than duplicates; it is a diagnostic to revisit at the final audit with a full scan, not a round-1 defect.",
+      "confidence": 0.6
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R1-D1",
+      "action": "reweight_cells",
+      "target": {
+        "task": "CONCAT",
+        "relation": "disjoint"
+      },
+      "change": {
+        "DG-S02.cell_weights[CONCAT/*/disjoint]": "1.0 -> 1.8",
+        "DG-S02.cell_weights[CONCAT/*/equal]": "1.0 -> 0.6"
+      },
+      "reason": "first_match solves 40.4% of CONCAT exactly and disjoint is the thinnest relation (11.6%); the copy-friendly classes dominate.",
+      "evidence_refs": [
+        "R1-F5",
+        "R1-F6"
+      ],
+      "expected_effect": "disjoint share roughly 0.116 -> 0.17, equal share 0.167 -> 0.10, content-blind and first-match CONCAT exact accuracy falls",
+      "confidence": 0.7
+    },
+    {
+      "id": "R1-D2",
+      "action": "reweight_cells",
+      "target": {
+        "task": "XL"
+      },
+      "change": {
+        "DG-S06.task_shares.COPY": "1 -> 0.3",
+        "DG-S06.task_shares.REPEAT": "1 -> 0.3",
+        "DG-S06.task_shares.CONCAT": "1 -> 0.3",
+        "DG-S06.task_shares.AX1": "1 -> 0.3"
+      },
+      "reason": "XL share 41.2% is above the genesis intent and crowds out interior M/L; reduce the XL-only strategy share and let balanced/boundary strategies keep natural XL coverage.",
+      "evidence_refs": [
+        "R1-F3"
+      ],
+      "expected_effect": "XL share ~0.41 -> ~0.30-0.32; M/L shares rise toward ~0.19-0.21",
+      "confidence": 0.75
+    },
+    {
+      "id": "R1-D3",
+      "action": "modify_cell_policy",
+      "target": {
+        "task": "DG-S04"
+      },
+      "change": {
+        "DG-S04.content_rules.sequence.length_mode": "boundary_emphasis(0.7) -> edge_emphasis(0.5)",
+        "DG-S04.content_rules.formula.x_node_mode": "boundary_emphasis(0.7) -> edge_emphasis(0.5)",
+        "DG-S04.content_rules.formula.y_node_mode": "boundary_emphasis(0.7) -> edge_emphasis(0.5)"
+      },
+      "reason": "Frozen 4-value boundary sets cover most S/M lengths, so boundary_row_share (0.694) is not discriminative. Edge-only emphasis makes the anti-threshold lever measurable (edge share target 0.35-0.45 instead of 0.69).",
+      "evidence_refs": [
+        "R1-F4"
+      ],
+      "expected_effect": "pool.length_edge_row_share ~0.38 -> ~0.45; boundary_row_share drops; interior lengths still covered by DG-S01/S05/S06",
+      "confidence": 0.7
+    },
+    {
+      "id": "R1-D4",
+      "action": "add_strategy",
+      "target": {
+        "tasks": [
+          "COPY",
+          "REPEAT"
+        ]
+      },
+      "change": {
+        "new_strategy": "DG-S08 periodic-dominant core"
+      },
+      "reason": "Round 1 periodic share is 26.3% (COPY), and periodic content is the cheapest way to penalise content-blind stopping/duplication. A dedicated periodic-heavy core increases that lever without changing length/band coverage.",
+      "evidence_refs": [
+        "R1-F5",
+        "R1-F8"
+      ],
+      "expected_effect": "periodic rows ~26% -> ~34% of COPY/REPEAT; identical-symbol/periodic content increases",
+      "confidence": 0.55
+    },
+    {
+      "id": "R1-D5",
+      "action": "reweight_cells",
+      "target": {
+        "task": "AX1",
+        "shape": "a-c"
+      },
+      "change": {
+        "DG-S07.task_shares.AX1": "1 -> 1.2"
+      },
+      "reason": "Atomic X share 32.8% is at the historical level but a-c is the only capacity-feasible carrier; a modest increase keeps round-2 drift visible without saturating a-a.",
+      "evidence_refs": [
+        "R1-F6"
+      ],
+      "expected_effect": "AX1 atomic share ~0.33 -> ~0.35; a-a stays <=10/round",
+      "confidence": 0.5
+    }
+  ],
+  "proposals": [
+    "DP-1",
+    "DP-2",
+    "DP-3",
+    "DP-4"
+  ],
+  "unresolved": [
+    {
+      "question": "Does the 41% XL mass help or hurt learning at <=100K parameters?",
+      "why_not_settled": "requires a training experiment with a matched non-XL corpus; the packet only measures coverage."
+    },
+    {
+      "question": "Is first_match=0.404 on CONCAT reducible to <=0.10 by relation reweighting alone?",
+      "why_not_settled": "needs round-2 audit after the proposal; equal/contained classes remain structurally copyable."
+    },
+    {
+      "question": "Do near-duplicate skeleton pairs matter at the final scale of 65,536 rows?",
+      "why_not_settled": "the round-1 scan is bounded/truncated; final audit must run the full scan."
+    }
+  ],
+  "non_claims": [
+    "This review is not evidence that the corpus improves reasoning or any capability; only a training experiment can test that.",
+    "Met materialisation expectations are coverage checks, not learning-value claims.",
+    "The protocol is a declared compatible reconstruction, not a bit-exact D3 reproduction.",
+    "AI review decisions are judgements; every metric cited is recomputable from the packet."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "round": 1,
+  "adjudicated_by": "Lead-adjudicator (AI data researcher)",
+  "rationale": "Accept round 1 (verified 9421/9421, plan-conformant, no duplicates) and apply the four review proposals for round 2: rebalance CONCAT toward disjoint, reduce XL-only mass, move DG-S04 to edge emphasis, add periodic-dominant DG-S08, and modestly raise AX1 atomic mass. All changes are library_version 2 and capacity-checked against the round-1 audit (a-a <=10/round, no mixed_overlap rows).",
+  "accepted_proposals": [
+    "DP-1",
+    "DP-2",
+    "DP-3",
+    "DP-4"
+  ],
+  "rejected_proposals": [],
+  "evolution_summary": "Round-1 adjudication: CONCAT disjoint up-weight (1.0->1.8) and equal down-weight (1.0->0.6); DG-S06 task shares 1->0.3 (XL 41.2%->~31%); DG-S04 boundary_emphasis(0.7)->edge_emphasis(0.5); new DG-S08 periodic-dominant core (COPY/REPEAT, periodic .55); DG-S07 AX1 share 1->1.2 (atomic .328->~.35).",
+  "evidence_note": "research/round-01/packet.json (sha256 989771e5...), review.json/findings R1-F1..R1-F9, audit pass, verifier 9421/9421.",
+  "strategy_updates": [
+    {
+      "strategy_id": "DG-S02",
+      "set": {
+        "version": 2,
+        "cell_weights.CONCAT/S/equal": 0.6,
+        "cell_weights.CONCAT/M/equal": 0.6,
+        "cell_weights.CONCAT/L/equal": 0.6,
+        "cell_weights.CONCAT/XL/equal": 0.6,
+        "cell_weights.CONCAT/S/disjoint": 1.8,
+        "cell_weights.CONCAT/M/disjoint": 1.8,
+        "cell_weights.CONCAT/L/disjoint": 1.8,
+        "cell_weights.CONCAT/XL/disjoint": 1.8
+      },
+      "append_note": "Round-1 review: first_match CONCAT exact 0.404; up-weight disjoint (strongest anti-copy class), down-weight equal."
+    },
+    {
+      "strategy_id": "DG-S06",
+      "set": {
+        "version": 2,
+        "task_shares": {
+          "COPY": 0.3,
+          "REPEAT": 0.3,
+          "CONCAT": 0.3,
+          "AX1": 0.3
+        }
+      },
+      "append_note": "Round-1 review: XL share 41.2% above genesis intent; reduced S06 share so XL falls toward 30-32%."
+    },
+    {
+      "strategy_id": "DG-S04",
+      "set": {
+        "version": 2,
+        "content_rules.sequence.length_mode": {
+          "mode": "edge_emphasis",
+          "boundary_share": 0.5
+        },
+        "content_rules.formula.x_node_mode": {
+          "mode": "edge_emphasis",
+          "boundary_share": 0.5
+        },
+        "content_rules.formula.y_node_mode": {
+          "mode": "edge_emphasis",
+          "boundary_share": 0.5
+        }
+      },
+      "append_note": "Round-1 review: frozen 4-value boundary set gave boundary_row_share 0.694 (non-discriminative); move to edge emphasis {min,max} share 0.5 so the anti-threshold lever is measurable. Round-1 generation kept the frozen v1 mode for reproduction."
+    },
+    {
+      "strategy_id": "DG-S07",
+      "set": {
+        "version": 2,
+        "task_shares": {
+          "AX1": 1.2
+        }
+      },
+      "append_note": "Round-1 review: atomic share 0.328; modest increase while a-a stays <=10/round."
+    }
+  ],
+  "new_strategies": [
+    {
+      "strategy_id": "DG-S08",
+      "version": 1,
+      "name": "Periodic-dominant core (COPY / REPEAT)",
+      "status": "active",
+      "proposed_by": "AI-reviewer",
+      "introduced_round": 2,
+      "retired_round": null,
+      "design_motivation": "Round-1 audit shows first_match/copy-shift policies already collapse on REPEAT, but periodic content is still only ~26% of COPY/REPEAT. Periodic sequences with a short minimal period are the cheapest content family that punishes content-blind duplication and stopping: a model can fit repeated structure without modelling the period. A dedicated periodic-heavy core increases that lever across all length bands without changing the task semantics.",
+      "target_capability": "period/counting structure independent of symbol identity and fixed offset",
+      "targeted_failure_modes": [
+        "copy-prefix shortcut",
+        "fixed-depth termination",
+        "length-only counting"
+      ],
+      "design_hypotheses": [
+        "Raising periodic content inside COPY/REPEAT lowers first_match/copy_shift exact accuracy and makes fixed-offset copying wrong at every period boundary."
+      ],
+      "task_shares": {
+        "COPY": 1,
+        "REPEAT": 1
+      },
+      "cell_weights": {},
+      "cell_excludes": [],
+      "content_rules": {
+        "sequence": {
+          "class_mix": {
+            "primitive": 0.2,
+            "repeated": 0.2,
+            "periodic": 0.55,
+            "uniform": 0.05
+          },
+          "alphabet_size_range": [
+            10,
+            10
+          ],
+          "length_mode": {
+            "mode": "balanced_in_band"
+          }
+        }
+      },
+      "potential_limitations": "Periodic content capacity is tight at lengths without a non-trivial divisor (period p must satisfy p <= len/2 and repeat), so the allocator will cap and redistribute at some lengths; periodic rows are also easy for a model that learns to repeat the prefix, so this lever can backfire and must be measured.",
+      "verifiable_expectations": [
+        {
+          "metric": "pool.class_share.COPY.periodic",
+          "expected": ">= 0.34"
+        },
+        {
+          "metric": "pool.class_share.REPEAT.periodic",
+          "expected": ">= 0.34"
+        },
+        {
+          "metric": "shortcut_baselines.first_match.REPEAT.exact",
+          "expected": "reported (inherently 1.0 under the aligned-copy definition; use copy_shift_blind as the diagnostic)"
+        }
+      ],
+      "observed_effect": {
+        "round": null,
+        "metrics": {}
+      },
+      "retired_reason": null
+    }
+  ],
+  "retire_strategies": [],
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Round 2 plan must be re-derived from library v2 (round_overrides empty); check a-a <=10/round, XL share 0.25-0.35, all 42 cells >= floor before generation.",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value; only training experiments can test that."
+  ]
+}

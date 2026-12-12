@@ -1,0 +1,102 @@
+{
+  "proposals": [
+    {
+      "proposal_id": "DP-5",
+      "type": "add_strategy",
+      "status": "proposed",
+      "author": "AI-reviewer",
+      "round": 3,
+      "strategy": {
+        "strategy_id": "DG-S09",
+        "version": 1,
+        "name": "Operator-relation contrast (CONCAT)",
+        "status": "active",
+        "proposed_by": "AI-reviewer",
+        "introduced_round": 3,
+        "retired_round": null,
+        "design_motivation": "first_match still solves ~36% of CONCAT even after relation reweighting because a copy-first-window policy is correct for many equal/contained/prefix rows. A matched contrast family fixes the same X content across relation classes so only relation information distinguishes the rows; it is a deliberate anti-shortcut family, not extra volume.",
+        "target_capability": "relation-conditioned copying (compare X and Y before emitting)",
+        "targeted_failure_modes": [
+          "first-match copy shortcut",
+          "relation-blind repetition"
+        ],
+        "design_hypotheses": [
+          "Matched same-content relation contrasts make a relation-blind policy wrong on a known fraction of rows; a model that learns relation comparison should separate classes it cannot separate by content identity."
+        ],
+        "task_shares": {
+          "CONCAT": 1
+        },
+        "cell_weights": {
+          "CONCAT/S/equal": 0.5,
+          "CONCAT/S/overlap_prefix": 1,
+          "CONCAT/M/equal": 0.5,
+          "CONCAT/M/overlap_prefix": 1,
+          "CONCAT/L/equal": 0.5,
+          "CONCAT/L/overlap_prefix": 1,
+          "CONCAT/XL/equal": 0.5,
+          "CONCAT/XL/overlap_prefix": 1
+        },
+        "cell_excludes": [],
+        "content_rules": {
+          "sequence": {
+            "class_mix": {
+              "primitive": 0.6,
+              "repeated": 0.3,
+              "periodic": 0.1,
+              "uniform": 0
+            },
+            "alphabet_size_range": [
+              10,
+              10
+            ],
+            "length_mode": {
+              "mode": "balanced_in_band"
+            }
+          },
+          "concat_pair": {
+            "y_band_mix": {
+              "S": 0.25,
+              "M": 0.25,
+              "L": 0.25,
+              "XL": 0.25
+            },
+            "contrast_pairs": true
+          }
+        },
+        "potential_limitations": "Contrast pairing needs the generator's pair mode (same X, two relation classes); if it is not implemented the strategy degenerates to ordinary relation sampling. Contrast rows could also teach pair identity rather than relation computation; the audit should check first_match per relation.",
+        "verifiable_expectations": [
+          {
+            "metric": "shortcut_baselines.first_match.CONCAT.exact",
+            "expected": "<= 0.35"
+          },
+          {
+            "metric": "pool.relation_share.equal",
+            "expected": "between 0.08 and 0.14"
+          }
+        ],
+        "observed_effect": {
+          "round": null,
+          "metrics": {}
+        },
+        "retired_reason": null
+      },
+      "motivation": "Sharpen the relation-conditioned shortcut signal after CONCAT first_match 0.359.",
+      "targeted_failure_modes": [
+        "first-match copy shortcut"
+      ],
+      "evidence_refs": [
+        "R2-F3",
+        "R2-F7"
+      ],
+      "expected_effect": "same-content relation contrasts; first_match.CONCAT <= 0.35",
+      "risk": "needs a generator contrast-pair mode; otherwise it is ordinary sampling under a new name",
+      "verifiable_expectations": [
+        {
+          "metric": "shortcut_baselines.first_match.CONCAT.exact",
+          "expected": "<= 0.35"
+        }
+      ],
+      "capacity_check": "equal cells are copy-friendly but capacity is fine; no a-a effect"
+    }
+  ]
+}

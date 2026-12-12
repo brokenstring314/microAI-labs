@@ -1,0 +1,473 @@
+{
+  "round": 1,
+  "tasks": {
+    "COPY": {
+      "count": 2048,
+      "strategy_rows": {
+        "DG-S01": 512,
+        "DG-S04": 512,
+        "DG-S05": 512,
+        "DG-S06": 512
+      },
+      "cell_rows": {
+        "COPY/L": 384,
+        "COPY/M": 384,
+        "COPY/S": 384,
+        "COPY/XL": 896
+      },
+      "strategy_cell_rows": {
+        "DG-S01": {
+          "COPY/S": 128,
+          "COPY/M": 128,
+          "COPY/L": 128,
+          "COPY/XL": 128
+        },
+        "DG-S04": {
+          "COPY/S": 128,
+          "COPY/M": 128,
+          "COPY/L": 128,
+          "COPY/XL": 128
+        },
+        "DG-S05": {
+          "COPY/S": 128,
+          "COPY/M": 128,
+          "COPY/L": 128,
+          "COPY/XL": 128
+        },
+        "DG-S06": {
+          "COPY/XL": 512
+        }
+      },
+      "cell_sources": {
+        "COPY/L": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "COPY/M": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "COPY/S": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "COPY/XL": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128,
+          "DG-S06": 512
+        }
+      }
+    },
+    "REPEAT": {
+      "count": 2048,
+      "strategy_rows": {
+        "DG-S01": 512,
+        "DG-S04": 512,
+        "DG-S05": 512,
+        "DG-S06": 512
+      },
+      "cell_rows": {
+        "REPEAT/L": 384,
+        "REPEAT/M": 384,
+        "REPEAT/S": 384,
+        "REPEAT/XL": 896
+      },
+      "strategy_cell_rows": {
+        "DG-S01": {
+          "REPEAT/S": 128,
+          "REPEAT/M": 128,
+          "REPEAT/L": 128,
+          "REPEAT/XL": 128
+        },
+        "DG-S04": {
+          "REPEAT/S": 128,
+          "REPEAT/M": 128,
+          "REPEAT/L": 128,
+          "REPEAT/XL": 128
+        },
+        "DG-S05": {
+          "REPEAT/S": 128,
+          "REPEAT/M": 128,
+          "REPEAT/L": 128,
+          "REPEAT/XL": 128
+        },
+        "DG-S06": {
+          "REPEAT/XL": 512
+        }
+      },
+      "cell_sources": {
+        "REPEAT/L": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "REPEAT/M": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "REPEAT/S": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128
+        },
+        "REPEAT/XL": {
+          "DG-S01": 128,
+          "DG-S04": 128,
+          "DG-S05": 128,
+          "DG-S06": 512
+        }
+      }
+    },
+    "CONCAT": {
+      "count": 2048,
+      "strategy_rows": {
+        "DG-S02": 512,
+        "DG-S04": 512,
+        "DG-S05": 512,
+        "DG-S06": 512
+      },
+      "cell_rows": {
+        "CONCAT/L/contained_xy": 73,
+        "CONCAT/L/contained_yx": 72,
+        "CONCAT/L/disjoint": 38,
+        "CONCAT/L/equal": 64,
+        "CONCAT/L/overlap_prefix": 67,
+        "CONCAT/L/overlap_suffix": 67,
+        "CONCAT/M/contained_xy": 74,
+        "CONCAT/M/contained_yx": 73,
+        "CONCAT/M/disjoint": 38,
+        "CONCAT/M/equal": 65,
+        "CONCAT/M/overlap_prefix": 68,
+        "CONCAT/M/overlap_suffix": 68,
+        "CONCAT/S/contained_xy": 74,
+        "CONCAT/S/contained_yx": 74,
+        "CONCAT/S/disjoint": 39,
+        "CONCAT/S/equal": 65,
+        "CONCAT/S/overlap_prefix": 69,
+        "CONCAT/S/overlap_suffix": 69,
+        "CONCAT/XL/contained_xy": 158,
+        "CONCAT/XL/contained_yx": 157,
+        "CONCAT/XL/disjoint": 123,
+        "CONCAT/XL/equal": 149,
+        "CONCAT/XL/overlap_prefix": 152,
+        "CONCAT/XL/overlap_suffix": 152
+      },
+      "strategy_cell_rows": {
+        "DG-S02": {
+          "CONCAT/S/equal": 17,
+          "CONCAT/S/contained_xy": 26,
+          "CONCAT/S/contained_yx": 26,
+          "CONCAT/S/overlap_prefix": 21,
+          "CONCAT/S/overlap_suffix": 21,
+          "CONCAT/S/disjoint": 17,
+          "CONCAT/M/equal": 17,
+          "CONCAT/M/contained_xy": 26,
+          "CONCAT/M/contained_yx": 26,
+          "CONCAT/M/overlap_prefix": 21,
+          "CONCAT/M/overlap_suffix": 21,
+          "CONCAT/M/disjoint": 17,
+          "CONCAT/L/equal": 17,
+          "CONCAT/L/contained_xy": 26,
+          "CONCAT/L/contained_yx": 26,
+          "CONCAT/L/overlap_prefix": 21,
+          "CONCAT/L/overlap_suffix": 21,
+          "CONCAT/L/disjoint": 17,
+          "CONCAT/XL/equal": 17,
+          "CONCAT/XL/contained_xy": 26,
+          "CONCAT/XL/contained_yx": 26,
+          "CONCAT/XL/overlap_prefix": 21,
+          "CONCAT/XL/overlap_suffix": 21,
+          "CONCAT/XL/disjoint": 17
+        },
+        "DG-S04": {
+          "CONCAT/S/equal": 22,
+          "CONCAT/S/contained_xy": 22,
+          "CONCAT/S/contained_yx": 22,
+          "CONCAT/S/overlap_prefix": 22,
+          "CONCAT/S/overlap_suffix": 22,
+          "CONCAT/S/disjoint": 22,
+          "CONCAT/M/equal": 22,
+          "CONCAT/M/contained_xy": 22,
+          "CONCAT/M/contained_yx": 21,
+          "CONCAT/M/overlap_prefix": 21,
+          "CONCAT/M/overlap_suffix": 21,
+          "CONCAT/M/disjoint": 21,
+          "CONCAT/L/equal": 21,
+          "CONCAT/L/contained_xy": 21,
+          "CONCAT/L/contained_yx": 21,
+          "CONCAT/L/overlap_prefix": 21,
+          "CONCAT/L/overlap_suffix": 21,
+          "CONCAT/L/disjoint": 21,
+          "CONCAT/XL/equal": 21,
+          "CONCAT/XL/contained_xy": 21,
+          "CONCAT/XL/contained_yx": 21,
+          "CONCAT/XL/overlap_prefix": 21,
+          "CONCAT/XL/overlap_suffix": 21,
+          "CONCAT/XL/disjoint": 21
+        },
+        "DG-S05": {
+          "CONCAT/S/equal": 26,
+          "CONCAT/S/contained_xy": 26,
+          "CONCAT/S/contained_yx": 26,
+          "CONCAT/S/overlap_prefix": 26,
+          "CONCAT/S/overlap_suffix": 26,
+          "CONCAT/M/equal": 26,
+          "CONCAT/M/contained_xy": 26,
+          "CONCAT/M/contained_yx": 26,
+          "CONCAT/M/overlap_prefix": 26,
+          "CONCAT/M/overlap_suffix": 26,
+          "CONCAT/L/equal": 26,
+          "CONCAT/L/contained_xy": 26,
+          "CONCAT/L/contained_yx": 25,
+          "CONCAT/L/overlap_prefix": 25,
+          "CONCAT/L/overlap_suffix": 25,
+          "CONCAT/XL/equal": 25,
+          "CONCAT/XL/contained_xy": 25,
+          "CONCAT/XL/contained_yx": 25,
+          "CONCAT/XL/overlap_prefix": 25,
+          "CONCAT/XL/overlap_suffix": 25
+        },
+        "DG-S06": {
+          "CONCAT/XL/equal": 86,
+          "CONCAT/XL/contained_xy": 86,
+          "CONCAT/XL/contained_yx": 85,
+          "CONCAT/XL/overlap_prefix": 85,
+          "CONCAT/XL/overlap_suffix": 85,
+          "CONCAT/XL/disjoint": 85
+        }
+      },
+      "cell_sources": {
+        "CONCAT/L/contained_xy": {
+          "DG-S02": 26,
+          "DG-S04": 21,
+          "DG-S05": 26
+        },
+        "CONCAT/L/contained_yx": {
+          "DG-S02": 26,
+          "DG-S04": 21,
+          "DG-S05": 25
+        },
+        "CONCAT/L/disjoint": {
+          "DG-S02": 17,
+          "DG-S04": 21
+        },
+        "CONCAT/L/equal": {
+          "DG-S02": 17,
+          "DG-S04": 21,
+          "DG-S05": 26
+        },
+        "CONCAT/L/overlap_prefix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 25
+        },
+        "CONCAT/L/overlap_suffix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 25
+        },
+        "CONCAT/M/contained_xy": {
+          "DG-S02": 26,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/M/contained_yx": {
+          "DG-S02": 26,
+          "DG-S04": 21,
+          "DG-S05": 26
+        },
+        "CONCAT/M/disjoint": {
+          "DG-S02": 17,
+          "DG-S04": 21
+        },
+        "CONCAT/M/equal": {
+          "DG-S02": 17,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/M/overlap_prefix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 26
+        },
+        "CONCAT/M/overlap_suffix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 26
+        },
+        "CONCAT/S/contained_xy": {
+          "DG-S02": 26,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/S/contained_yx": {
+          "DG-S02": 26,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/S/disjoint": {
+          "DG-S02": 17,
+          "DG-S04": 22
+        },
+        "CONCAT/S/equal": {
+          "DG-S02": 17,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/S/overlap_prefix": {
+          "DG-S02": 21,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/S/overlap_suffix": {
+          "DG-S02": 21,
+          "DG-S04": 22,
+          "DG-S05": 26
+        },
+        "CONCAT/XL/contained_xy": {
+          "DG-S02": 26,
+          "DG-S04": 21,
+          "DG-S05": 25,
+          "DG-S06": 86
+        },
+        "CONCAT/XL/contained_yx": {
+          "DG-S02": 26,
+          "DG-S04": 21,
+          "DG-S05": 25,
+          "DG-S06": 85
+        },
+        "CONCAT/XL/disjoint": {
+          "DG-S02": 17,
+          "DG-S04": 21,
+          "DG-S06": 85
+        },
+        "CONCAT/XL/equal": {
+          "DG-S02": 17,
+          "DG-S04": 21,
+          "DG-S05": 25,
+          "DG-S06": 86
+        },
+        "CONCAT/XL/overlap_prefix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 25,
+          "DG-S06": 85
+        },
+        "CONCAT/XL/overlap_suffix": {
+          "DG-S02": 21,
+          "DG-S04": 21,
+          "DG-S05": 25,
+          "DG-S06": 85
+        }
+      }
+    },
+    "AX1": {
+      "count": 2048,
+      "strategy_rows": {
+        "DG-S03": 512,
+        "DG-S04": 512,
+        "DG-S06": 512,
+        "DG-S07": 512
+      },
+      "cell_rows": {
+        "AX1/L/c-a": 109,
+        "AX1/L/c-c": 109,
+        "AX1/M/c-a": 119,
+        "AX1/M/c-c": 119,
+        "AX1/S/a-a": 9,
+        "AX1/S/a-c": 663,
+        "AX1/S/c-a": 114,
+        "AX1/S/c-c": 114,
+        "AX1/XL/c-a": 347,
+        "AX1/XL/c-c": 345
+      },
+      "strategy_cell_rows": {
+        "DG-S03": {
+          "AX1/S/a-a": 0,
+          "AX1/S/a-c": 103,
+          "AX1/S/c-a": 57,
+          "AX1/S/c-c": 57,
+          "AX1/M/c-a": 62,
+          "AX1/M/c-c": 62,
+          "AX1/L/c-a": 52,
+          "AX1/L/c-c": 52,
+          "AX1/XL/c-a": 34,
+          "AX1/XL/c-c": 33
+        },
+        "DG-S04": {
+          "AX1/S/a-c": 57,
+          "AX1/S/c-a": 57,
+          "AX1/S/c-c": 57,
+          "AX1/M/c-a": 57,
+          "AX1/M/c-c": 57,
+          "AX1/L/c-a": 57,
+          "AX1/L/c-c": 57,
+          "AX1/XL/c-a": 57,
+          "AX1/XL/c-c": 56
+        },
+        "DG-S06": {
+          "AX1/XL/c-a": 256,
+          "AX1/XL/c-c": 256
+        },
+        "DG-S07": {
+          "AX1/S/a-a": 9,
+          "AX1/S/a-c": 503
+        }
+      },
+      "cell_sources": {
+        "AX1/L/c-a": {
+          "DG-S03": 52,
+          "DG-S04": 57
+        },
+        "AX1/L/c-c": {
+          "DG-S03": 52,
+          "DG-S04": 57
+        },
+        "AX1/M/c-a": {
+          "DG-S03": 62,
+          "DG-S04": 57
+        },
+        "AX1/M/c-c": {
+          "DG-S03": 62,
+          "DG-S04": 57
+        },
+        "AX1/S/a-a": {
+          "DG-S03": 0,
+          "DG-S07": 9
+        },
+        "AX1/S/a-c": {
+          "DG-S03": 103,
+          "DG-S04": 57,
+          "DG-S07": 503
+        },
+        "AX1/S/c-a": {
+          "DG-S03": 57,
+          "DG-S04": 57
+        },
+        "AX1/S/c-c": {
+          "DG-S03": 57,
+          "DG-S04": 57
+        },
+        "AX1/XL/c-a": {
+          "DG-S03": 34,
+          "DG-S04": 57,
+          "DG-S06": 256
+        },
+        "AX1/XL/c-c": {
+          "DG-S03": 33,
+          "DG-S04": 56,
+          "DG-S06": 256
+        }
+      }
+    }
+  },
+  "capacity_warnings": [
+    "capacity: AX1/S/a-a: cumulative 72/90.0 = 80.0% of guarded capacity (9 rows/round; per-round budget 11.25) near saturation"
+  ],
+  "coverage_warnings": []
+}

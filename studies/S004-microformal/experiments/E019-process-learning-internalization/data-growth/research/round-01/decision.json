@@ -1,0 +1,32 @@
+{
+  "decision_version": 1,
+  "round": 1,
+  "decided_by": "Lead-adjudicator (AI data researcher)",
+  "review_sha256": "240b861b33080e4609b43972f7fdc31e9ba81608b73076f35fe3102a901edcee",
+  "proposals_sha256": "c2c8739ca5af8d0e22b0d0bfd7e4a4b93bb2c6a14ceedb4f32e9215e95d23921",
+  "reduced_review_reason": null,
+  "accepted_proposals": [
+    "DP-1",
+    "DP-2",
+    "DP-3",
+    "DP-4"
+  ],
+  "rejected_proposals": [],
+  "library_version_before": 1,
+  "library_version_after": 2,
+  "config_changes": [],
+  "config_diff_sha256": "c74d1fb4c5d476501eae1224f7c0bebc10d066382699ca699ba4d96bada061cf",
+  "acceptance": {
+    "reject_cells": [],
+    "reject_strategy_ids": [],
+    "reject_ids": []
+  },
+  "next_round_plan_note": "Round 2 plan must be re-derived from library v2 (round_overrides empty); check a-a <=10/round, XL share 0.25-0.35, all 42 cells >= floor before generation.",
+  "rationale": "Accept round 1 (verified 9421/9421, plan-conformant, no duplicates) and apply the four review proposals for round 2: rebalance CONCAT toward disjoint, reduce XL-only mass, move DG-S04 to edge emphasis, add periodic-dominant DG-S08, and modestly raise AX1 atomic mass. All changes are library_version 2 and capacity-checked against the round-1 audit (a-a <=10/round, no mixed_overlap rows).",
+  "patch_sha256": "187713c7ba33e8ee978a9cb7f1aad343057e426058b76b8153ed2661a0dd8f8f",
+  "created_utc": "2026-12-12T12:47:06.409Z",
+  "non_claims": [
+    "AI adjudication is not evidence of learning value; only training experiments can test that."
+  ],
+  "applied_capacity_correction": "DG-S07 task_shares.AX1 1.2 -> 0.9 after round-2 plan preview (a-a would be 12/round > cap 10). Decision rationale remains DP-4; the corrected value is what library_version 2 records."
+}
