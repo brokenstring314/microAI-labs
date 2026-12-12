@@ -1,0 +1,24 @@
+{
+  "protocol": "E019-DG-2",
+  "version": "2.0.0",
+  "templates": { "COPY": ["x"], "REPEAT": ["x", "x"], "CONCAT": ["x", "y", "x"], "AX1": ["I", "x", "I", "y", "x"] },
+  "template_strings": { "COPY": "x", "REPEAT": "xx", "CONCAT": "xyx", "AX1": "IxIyx" },
+  "token_inventory": {
+    "special": ["<pad>", "<eos>", "SEP"],
+    "tasks": ["COPY", "REPEAT", "CONCAT", "AX1"],
+    "template": ["x", "y"],
+    "operator": ["I"],
+    "content": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"]
+  },
+  "caps": {
+    "max_operand_tokens": 24,
+    "max_formula_atoms": 12,
+    "max_formula_tokens": 23,
+    "max_observation_tokens_by_task": { "COPY": 28, "REPEAT": 29, "CONCAT": 56, "AX1": 58 },
+    "max_target_tokens_by_task": { "COPY": 25, "REPEAT": 49, "CONCAT": 73, "AX1": 75 },
+    "max_free_running_tokens": 80
+  },
+  "length_bands": { "S": [1, 5], "M": [6, 10], "L": [11, 16], "XL": [17, 24] },
+  "cells": 47,
+  "splits": { "train": 65536, "dev": 512, "diag": 768 }
+}

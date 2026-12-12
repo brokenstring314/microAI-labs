@@ -1,0 +1,163 @@
+{
+  "protocol": "E019-DG-2",
+  "generator_version": "dg2-gen-1.0.0",
+  "rng_base_seed": 20261213,
+  "corpus": {
+    "rounds": 8,
+    "rows_per_round": 8192,
+    "rows_per_task_per_round": 2048,
+    "rows_per_task": 16384,
+    "rows": 65536
+  },
+  "cell_weights": {
+    "COPY": {
+      "S": 1,
+      "M": 1,
+      "L": 1,
+      "XL": 1
+    },
+    "REPEAT": {
+      "S": 1,
+      "M": 1,
+      "L": 1,
+      "XL": 1
+    },
+    "CONCAT_band": {
+      "S": 1,
+      "M": 1,
+      "L": 1,
+      "XL": 1
+    },
+    "CONCAT_relation": {
+      "equal": 1,
+      "contained_xy": 1,
+      "contained_yx": 1,
+      "overlap_prefix": 1,
+      "overlap_suffix": 1,
+      "disjoint": 1
+    },
+    "AX1": {
+      "S/atom": 1536,
+      "S/single": 1840,
+      "S/left": 1384,
+      "S/right": 1384,
+      "M/left": 848,
+      "M/right": 848,
+      "M/balanced": 848,
+      "M/mixed": 848,
+      "L/left": 848,
+      "L/right": 848,
+      "L/balanced": 848,
+      "L/mixed": 848,
+      "XL/left": 1152,
+      "XL/right": 1152,
+      "XL/mixed": 1152
+    }
+  },
+  "formula_share_non_ax1": 0.4,
+  "nonax1_s_family_mix": {
+    "single": 0.35,
+    "left": 0.325,
+    "right": 0.325
+  },
+  "deep_family_mix": {
+    "left": 0.25,
+    "right": 0.25,
+    "balanced": 0.25,
+    "mixed": 0.25
+  },
+  "ax1_s_family_mix": {
+    "atom": 0.25,
+    "single": 0.3,
+    "left": 0.225,
+    "right": 0.225
+  },
+  "y_band_mix": {
+    "S": 0.3,
+    "M": 0.25,
+    "L": 0.2,
+    "XL": 0.25
+  },
+  "y_s_family_mix": {
+    "atom": 0.25,
+    "single": 0.3,
+    "left": 0.225,
+    "right": 0.225
+  },
+  "sequence_class_mix": {
+    "SM": {
+      "primitive": 0.35,
+      "repeated": 0.3,
+      "periodic": 0.2,
+      "uniform": 0.15
+    },
+    "LXL": {
+      "repeated": 0.55,
+      "periodic": 0.35,
+      "uniform": 0.1
+    }
+  },
+  "anchor": {
+    "basic": {
+      "atom": 10,
+      "single": 100,
+      "left_s": 100,
+      "right_s": 100
+    },
+    "deep_per_band_family": 120
+  },
+  "coverage": {
+    "min_cell_rows": 500,
+    "ax1_structure_floors": {
+      "atom": 1400,
+      "single": 1700,
+      "left": 4100,
+      "right": 4100,
+      "balanced": 1600,
+      "mixed": 2750
+    },
+    "ax1_band_floors": {
+      "S": 6000,
+      "M": 3300,
+      "L": 3300,
+      "XL": 3300
+    },
+    "nonax1_i_operand_min": 6000,
+    "anchor_coverage_min_tasks": 4
+  },
+  "splits": {
+    "dev_rows": 512,
+    "diag_rows": 768
+  },
+  "variant_rows_per_task": 4096,
+  "paths": {
+    "candidates": "data/candidates",
+    "pool": "data/pool",
+    "dev": "data/dev",
+    "diagnostics": "data/diagnostics",
+    "variants": "data/variants",
+    "adapters": "data/adapters",
+    "manifests": "data/manifests",
+    "state": "state",
+    "reports": "reports"
+  },
+  "variants": {
+    "no-cross-task-formula": {
+      "formula_share_non_ax1": 0
+    },
+    "ax1-no-right-nesting": {
+      "ax1_exclude_families": [
+        "right"
+      ]
+    },
+    "ax1-withhold-single": {
+      "ax1_exclude_families": [
+        "single"
+      ]
+    },
+    "no-cross-task-sharing": {
+      "anchors": false
+    }
+  },
+  "cells": 47
+}
