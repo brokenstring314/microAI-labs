@@ -96,3 +96,7 @@ available:
 4. If long-length behaviour is the target, compare the frozen 30% XL corpus
    against an XL-shortened variant using the blanking facility rather than
    retuning the main pool.
+
+## 8. Independent lead audit (2026-12-13)
+
+See [LEAD_INDEPENDENT_AUDIT_2026-12-13.md](reports/LEAD_INDEPENDENT_AUDIT_2026-12-13.md) and the local reproduction port [lead_audit_v1.py](research/lead_audit_v1.py). Core frozen data integrity independently passed; universal training-set acceptance is withheld. This review corrects the aggregate length-3 absence claim above (11 AX1 X and 111 AX1 Y occurrences). No data or model changes and no training or merge. Historical D3/D6 assets, full metadata/quota/replay checks, and matched donor/role protocol remain blockers. The reproduction port has not yet been run locally against the full corpus; actual audit used independent connector-side decompression and statistics.
