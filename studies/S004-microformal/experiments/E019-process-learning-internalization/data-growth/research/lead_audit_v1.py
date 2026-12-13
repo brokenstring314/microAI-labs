@@ -29,7 +29,7 @@ def formula(a):
     if k!=len(a): raise ValueError("extra formula tokens")
     return s,d
 
-def parse(row):
+def parse(row, enforce_caps=True):
     o=row["observation"]["tokens"]; t=row["task"]
     if t not in TASKS: raise ValueError("unknown task")
     prefix=[t,"I","x","I","y","x","SEP","x"] if t=="AX1" else [t,"SEP","x"]
@@ -41,9 +41,9 @@ def parse(row):
         x,y=rem[:j],rem[j+2:]
         if not y: raise ValueError("empty Y")
     else: x,y=rem,[]
-    if not x or len(x)>24 or len(y)>24: raise ValueError("operand length")
+    if not x or (enforce_caps and (len(x)>24 or len(y)>24)): raise ValueError("operand length")
     if t=="AX1":
-        if max(len(x),len(y))>23: raise ValueError("formula cap")
+        if enforce_caps and max(len(x),len(y))>23: raise ValueError("formula cap")
         formula(x); formula(y)
     elif not set(x+y)<=ATOM: raise ValueError("bad sequence")
     target={"COPY":x,"REPEAT":x+x,"CONCAT":x+y+x,"AX1":["I"]+x+["I"]+y+x}[t]+["<eos>"]
@@ -118,7 +118,7 @@ def main():
         uniq={k:set() for k in keys}; affected=Counter(); n=0
         with gzip.open(ROOT/rel,"rt",encoding="utf-8") as f:
             for line in f:
-                r=json.loads(line); *_,k=parse(r); n+=1
+                r=json.loads(line); *_,k=parse(r, enforce_caps=False); n+=1
                 for name in keys:
                     uniq[name].update(k[name]); shared=k[name]&train[name]
                     if shared: affected[name]+=1; union[name].update(shared)
