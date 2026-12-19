@@ -1,0 +1,178 @@
+{
+  "checkpoint": "microAI-labs/studies/S004-microformal/experiments/E019-process-learning-internalization/runs/R053/artifacts/ckpt_0512.pt",
+  "update": 512,
+  "panels": {
+    "dev-512": {
+      "panel": "dev-512",
+      "n": 512,
+      "exact": 280,
+      "exact_rate": 0.5469,
+      "tf_token_acc": 0.9569,
+      "tf_correct": 11914,
+      "tf_total": 12450,
+      "by_task": {
+        "COPY": {
+          "exact": 128,
+          "n": 128
+        },
+        "REPEAT": {
+          "exact": 55,
+          "n": 128
+        },
+        "CONCAT": {
+          "exact": 50,
+          "n": 128
+        },
+        "AX1": {
+          "exact": 47,
+          "n": 128
+        }
+      },
+      "by_band": {
+        "S": {
+          "exact": 130,
+          "n": 164
+        },
+        "M": {
+          "exact": 74,
+          "n": 128
+        },
+        "L": {
+          "exact": 41,
+          "n": 110
+        },
+        "XL": {
+          "exact": 35,
+          "n": 110
+        }
+      },
+      "by_structure": {
+        "-": {
+          "exact": 183,
+          "n": 256
+        },
+        "x_compound|y_compound": {
+          "exact": 83,
+          "n": 222
+        },
+        "x_compound|y_atomic": {
+          "exact": 6,
+          "n": 18
+        },
+        "x_atomic|y_compound": {
+          "exact": 8,
+          "n": 16
+        }
+      },
+      "t": 5.4
+    },
+    "ax1-balanced-heldout": {
+      "panel": "ax1-balanced-heldout",
+      "n": 256,
+      "exact": 50,
+      "exact_rate": 0.1953,
+      "tf_token_acc": 0.946,
+      "tf_correct": 8503,
+      "tf_total": 8988,
+      "by_task": {
+        "AX1": {
+          "exact": 50,
+          "n": 256
+        }
+      },
+      "by_band": {
+        "M": {
+          "exact": 49,
+          "n": 144
+        },
+        "L": {
+          "exact": 1,
+          "n": 112
+        }
+      },
+      "by_structure": {
+        "x_compound|y_compound": {
+          "exact": 49,
+          "n": 242
+        },
+        "x_compound|y_atomic": {
+          "exact": 1,
+          "n": 14
+        }
+      },
+      "t": 4.3
+    },
+    "ax1-deep-left-heldout": {
+      "panel": "ax1-deep-left-heldout",
+      "n": 256,
+      "exact": 7,
+      "exact_rate": 0.0273,
+      "tf_token_acc": 0.9198,
+      "tf_correct": 12831,
+      "tf_total": 13950,
+      "by_task": {
+        "AX1": {
+          "exact": 7,
+          "n": 256
+        }
+      },
+      "by_band": {
+        "XL": {
+          "exact": 7,
+          "n": 256
+        }
+      },
+      "by_structure": {
+        "x_compound|y_compound": {
+          "exact": 7,
+          "n": 241
+        },
+        "x_compound|y_atomic": {
+          "exact": 0,
+          "n": 15
+        }
+      },
+      "t": 6.7
+    },
+    "ax1-right-nested-heldout": {
+      "panel": "ax1-right-nested-heldout",
+      "n": 256,
+      "exact": 45,
+      "exact_rate": 0.1758,
+      "tf_token_acc": 0.9421,
+      "tf_correct": 9178,
+      "tf_total": 9742,
+      "by_task": {
+        "AX1": {
+          "exact": 45,
+          "n": 256
+        }
+      },
+      "by_band": {
+        "M": {
+          "exact": 37,
+          "n": 108
+        },
+        "L": {
+          "exact": 7,
+          "n": 110
+        },
+        "XL": {
+          "exact": 1,
+          "n": 38
+        }
+      },
+      "by_structure": {
+        "x_compound|y_compound": {
+          "exact": 43,
+          "n": 238
+        },
+        "x_compound|y_atomic": {
+          "exact": 2,
+          "n": 18
+        }
+      },
+      "t": 5.0
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "checkpoint": "microAI-labs\\studies\\S004-microformal\\experiments\\E019-process-learning-internalization\\runs\\R053\\artifacts\\ckpt_0384.pt",
+  "update": 384,
+  "panels": {
+    "dev-512": {
+      "panel": "dev-512",
+      "n": 512,
+      "exact": 255,
+      "exact_rate": 0.498,
+      "tf_token_acc": 0.9569,
+      "tf_correct": 11914,
+      "tf_total": 12450,
+      "by_task": {
+        "COPY": {
+          "exact": 106,
+          "n": 128
+        },
+        "REPEAT": {
+          "exact": 45,
+          "n": 128
+        },
+        "CONCAT": {
+          "exact": 43,
+          "n": 128
+        },
+        "AX1": {
+          "exact": 61,
+          "n": 128
+        }
+      },
+      "by_band": {
+        "S": {
+          "exact": 123,
+          "n": 164
+        },
+        "M": {
+          "exact": 76,
+          "n": 128
+        },
+        "L": {
+          "exact": 32,
+          "n": 110
+        },
+        "XL": {
+          "exact": 24,
+          "n": 110
+        }
+      },
+      "by_structure": {
+        "-": {
+          "exact": 151,
+          "n": 256
+        },
+        "x_compound|y_compound": {
+          "exact": 86,
+          "n": 222
+        },
+        "x_compound|y_atomic": {
+          "exact": 8,
+          "n": 18
+        },
+        "x_atomic|y_compound": {
+          "exact": 10,
+          "n": 16
+        }
+      },
+      "t": 8.1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+loaded microAI-labs/studies/S004-microformal/experiments/E019-process-learning-internalization/runs/R052/artifacts/ckpt_0512.pt update 512
+dev-512 512 exact 159 tf 0.8356 t 7.3
+length-ood 180 exact 31 tf 0.7807 t 5.8
+shape-control 600 exact 10 tf 0.8617 t 13.1
+structure-ood 360 exact 7 tf 0.8399 t 8.2
+template-collision 360 exact 126 tf 0.938 t 1.8
+done

@@ -1,0 +1,38 @@
+{
+  "note": "Post-hoc controls; not used to select the checkpoint.",
+  "oracle": {
+    "dev-512": {
+      "exact": 512,
+      "n": 512
+    },
+    "ax1-balanced-heldout": {
+      "exact": 256,
+      "n": 256
+    },
+    "ax1-deep-left-heldout": {
+      "exact": 256,
+      "n": 256
+    },
+    "ax1-right-nested-heldout": {
+      "exact": 256,
+      "n": 256
+    }
+  },
+  "untrained": {
+    "dev-512": {
+      "exact": 0,
+      "n": 512,
+      "tf_correct": 225,
+      "tf_total": 12450,
+      "seed": 42
+    }
+  },
+  "train_fit": {
+    "update_512": {
+      "exact": 602,
+      "n": 1024,
+      "tf_correct": 25902,
+      "tf_total": 26764
+    }
+  }
+}

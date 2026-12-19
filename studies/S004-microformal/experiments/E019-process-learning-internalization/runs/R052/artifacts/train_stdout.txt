@@ -1,0 +1,19 @@
+rows 65536 train 1024 updates 512
+{'update': 1, 'epoch': 0.03, 'loss': 3.87052583694458, 'elapsed_s': 0.17}
+{'update': 32, 'epoch': 1.0, 'loss': 1.1242867708206177, 'elapsed_s': 5.25}
+{'update': 64, 'epoch': 2.0, 'loss': 0.7667418718338013, 'elapsed_s': 10.44}
+{'update': 96, 'epoch': 3.0, 'loss': 0.6760971546173096, 'elapsed_s': 15.78}
+{'update': 128, 'epoch': 4.0, 'loss': 0.6128746867179871, 'elapsed_s': 21.09}
+{'update': 160, 'epoch': 5.0, 'loss': 0.7284328937530518, 'elapsed_s': 26.43}
+{'update': 192, 'epoch': 6.0, 'loss': 0.6083007454872131, 'elapsed_s': 31.74}
+{'update': 224, 'epoch': 7.0, 'loss': 0.437814325094223, 'elapsed_s': 37.2}
+{'update': 256, 'epoch': 8.0, 'loss': 0.44757339358329773, 'elapsed_s': 42.47}
+{'update': 288, 'epoch': 9.0, 'loss': 0.41043978929519653, 'elapsed_s': 47.75}
+{'update': 320, 'epoch': 10.0, 'loss': 0.45090243220329285, 'elapsed_s': 53.0}
+{'update': 352, 'epoch': 11.0, 'loss': 0.37164047360420227, 'elapsed_s': 58.32}
+{'update': 384, 'epoch': 12.0, 'loss': 0.4287107586860657, 'elapsed_s': 63.69}
+{'update': 416, 'epoch': 13.0, 'loss': 0.2741357088088989, 'elapsed_s': 68.92}
+{'update': 448, 'epoch': 14.0, 'loss': 0.34923356771469116, 'elapsed_s': 74.17}
+{'update': 480, 'epoch': 15.0, 'loss': 0.2906424403190613, 'elapsed_s': 79.47}
+{'update': 512, 'epoch': 16.0, 'loss': 0.32299748063087463, 'elapsed_s': 84.75}
+done 84.8 s

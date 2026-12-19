@@ -1,5 +1,7 @@
 # E019 — Process learning and reasoning internalization
 
+**Latest data-growth / RelD pilot update (2026-12-20):** the first neural training on the frozen data-growth corpora is recorded in [R052_R053_DG_RELD_PILOT_REPORT.md](R052_R053_DG_RELD_PILOT_REPORT.md): R052 (DG-1) and R053 (DG-2), same reconstructed 1,040,022-parameter RelD recipe, seed 42, 1024 sampled rows, 512 updates. These are parameter-count-matched reimplementations, not the recovered historical checkpoint; single seed, public panels, no sealed test. See `runs/R052/README.md`, `runs/R053/README.md` and `data-growth/research/lead_audit_v1_local_run_2026-12-20.json` (local execution of the lead's independent DG-1 audit port). DG-1 and DG-2 remain frozen; historical D3 assets remain unrecovered.
+
 **Latest D8 update:** All active A–G near-100K arms now at epoch48. D/E/F/G separately continued and committed; [current handoff and asset registry](B_PHASE_HANDOFF.md). H/I deferred. External ZIP assets are not binary-published in git. No new training budget authorized.
 
 **Current session handoff (2026-12-06):** [Read this first for continuation](B_PHASE_HANDOFF.md). [Compute audit](B0_COMPUTE_AUDIT.md); [H/I diagnostics](B0_HI_DIAGNOSTICS.md). Owner deferred H/I; active A–G only, latest expanded A/B/C epoch48 and D/E/F/G epoch32. No next training budget authorized. Exact training assets are external ZIPs; see handoff hash registry.

@@ -1,0 +1,77 @@
+{
+  "run_id": "R053",
+  "experiment_id": "E019",
+  "study_id": "S004",
+  "status": "planned",
+  "title": "DG-2 second condition: reconstructed 1M RelD pilot (seed 42, 512 updates)",
+  "hypothesis": "Same reconstructed 1M RelD, seed, data sampling and optimizer as R052, but trained on the frozen DG-2 corpus (template-restored, structure-balanced). Compare with R052 (DG-1) as a matched second data condition, not a multi-seed or sealed claim.",
+  "registered_before_training": "2026-12-20",
+  "source_commit_at_registration": "6b18603",
+  "paired_with": "R052 (DG-1), identical architecture/seed/optimizer/update budget; only the training corpus and its panels differ",
+  "model": {
+    "name": "RelD-reconstruction-1M",
+    "provenance": "Same file and recipe as R052; NOT historical source. Parameter-count fingerprint 1,040,022 (w=160), and 96,982 for w=48.",
+    "width": 160,
+    "ff": 320,
+    "heads": 4,
+    "head_dim": 40,
+    "enc_layers": 2,
+    "dec_layers": 2,
+    "vocab_size": 22,
+    "vocab": "19 corpus tokens + <pad> + <bos> + <unk>",
+    "normalization": "post-LN, LayerNorm with affine bias, no final LayerNorm, output linear has bias",
+    "activation": "GELU",
+    "dropout": 0,
+    "trainable_parameters": 1040022,
+    "init": "torch.manual_seed(42); Linear xavier_uniform_; Embedding N(0,0.02); LN ones/zeros"
+  },
+  "data": {
+    "condition": "DG-2",
+    "path": "data-growth-v2/data/pool/train-65536.jsonl.gz",
+    "sha256": "1bffd16e8857012bc961dd5533aa47159c7a074ca46816800cac61fb1a8353b3",
+    "content_sha256": "fa6b624fe9cea2d4097db6fc82de04a1aa28b7e5a1f65d51b2692be5a326375d",
+    "rows_total": 65536,
+    "rows_used": 1024,
+    "sampling": "random.Random(42).shuffle(range(65536)); take first 1024; reshuffle each epoch with random.Random(43)",
+    "batch": 32,
+    "epochs": 16,
+    "updates": 512
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "grad_clip": 1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8
+  },
+  "compute": {
+    "device": "cpu",
+    "threads": 4,
+    "dtype": "float32",
+    "platform": "Windows, Python 3.12.12, torch 2.15.0+cpu",
+    "deterministic": false
+  },
+  "evaluation": {
+    "checkpoint": "final (update 512)",
+    "panels": [
+      "dev-512",
+      "ax1-balanced-heldout",
+      "ax1-deep-left-heldout",
+      "ax1-right-nested-heldout"
+    ],
+    "metrics": [
+      "greedy exact match incl <eos> (output capped 80)",
+      "teacher-forced token accuracy over valid target tokens incl <eos>"
+    ],
+    "caveat": "DG-2 dev and structure-OOD panels are public, correlated diagnostics; not a sealed test."
+  },
+  "scope": "Exploratory single-seed paired second condition only. No DG-2 variants, no adapter view, no multi-seed, no sealed test, no claim of historical-compatible checkpoint or H1.",
+  "exclusions": [
+    "DG-2 transfer variants and DG-1 template adapter not trained",
+    "historical D3 data.json / checkpoint not recovered"
+  ]
+}

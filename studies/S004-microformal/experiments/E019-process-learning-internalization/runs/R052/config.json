@@ -1,0 +1,76 @@
+{
+  "run_id": "R052",
+  "experiment_id": "E019",
+  "study_id": "S004",
+  "status": "planned",
+  "title": "DG-1 first condition: reconstructed 1M RelD pilot (seed 42, 512 updates)",
+  "hypothesis": "A 1,040,022-parameter reconstructed RelD-style encoder-decoder can learn the frozen DG-1 65,536-row endpoint corpus at the historical D3-scale budget (1024 rows, 512 updates) and its public dev/diagnostic panels; the DG-1 corpus is the first condition before DG-2.",
+  "registered_before_training": "2026-12-20",
+  "source_commit_at_registration": "6b18603",
+  "model": {
+    "name": "RelD-reconstruction-1M",
+    "provenance": "NOT historical source. Reconstructed from published counts (width 160, FF 320, 4 heads, 2 enc + 2 dec layers, adjacent-pair RoPE base 10000, 1,040,022 trainable) and matching a 96,982-param 48-width variant under the same recipe.",
+    "width": 160,
+    "ff": 320,
+    "heads": 4,
+    "head_dim": 40,
+    "enc_layers": 2,
+    "dec_layers": 2,
+    "vocab_size": 22,
+    "vocab": "19 corpus tokens + <pad> + <bos> + <unk>",
+    "normalization": "post-LN, LayerNorm with affine bias, no final LayerNorm, output linear has bias",
+    "activation": "GELU",
+    "dropout": 0,
+    "trainable_parameters": 1040022,
+    "init": "torch.manual_seed(42); Linear xavier_uniform_; Embedding N(0,0.02); LN ones/zeros"
+  },
+  "data": {
+    "condition": "DG-1",
+    "path": "data-growth/data/pool/train-65536.jsonl.gz",
+    "sha256": "504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c",
+    "rows_total": 65536,
+    "rows_used": 1024,
+    "sampling": "random.Random(42).shuffle(range(65536)); take first 1024; reshuffle each epoch with random.Random(43)",
+    "batch": 32,
+    "epochs": 16,
+    "updates": 512
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "grad_clip": 1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8
+  },
+  "compute": {
+    "device": "cpu",
+    "threads": 4,
+    "dtype": "float32",
+    "platform": "Windows, Python 3.12.12, torch 2.15.0+cpu",
+    "deterministic": false
+  },
+  "evaluation": {
+    "checkpoint": "final (update 512)",
+    "panels": [
+      "dev-512",
+      "length-ood",
+      "shape-control",
+      "structure-ood",
+      "template-collision"
+    ],
+    "metrics": [
+      "greedy exact match incl <eos> (output capped 80)",
+      "teacher-forced token accuracy over valid target tokens incl <eos>"
+    ],
+    "caveat": "dev and diagnostics are public, correlated panels; not a sealed test."
+  },
+  "scope": "Exploratory single-seed pilot, first condition only. No DG-2 condition, no variants, no multi-seed, no sealed test, no claim of historical-compatible checkpoint or H1.",
+  "exclusions": [
+    "historical D3 data.json / checkpoint not recovered",
+    "DG-2 / adapters / variants not trained in R052"
+  ]
+}

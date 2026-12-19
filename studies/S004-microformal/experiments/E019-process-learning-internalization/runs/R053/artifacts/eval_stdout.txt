@@ -1,0 +1,6 @@
+loaded microAI-labs/studies/S004-microformal/experiments/E019-process-learning-internalization/runs/R053/artifacts/ckpt_0512.pt update 512
+dev-512 512 exact 280 tf 0.9569 t 5.4
+ax1-balanced-heldout 256 exact 50 tf 0.946 t 4.3
+ax1-deep-left-heldout 256 exact 7 tf 0.9198 t 6.7
+ax1-right-nested-heldout 256 exact 45 tf 0.9421 t 5.0
+done

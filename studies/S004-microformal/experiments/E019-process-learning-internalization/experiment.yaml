@@ -1,7 +1,7 @@
 id: E019
 study_id: S004
 title: Process learning and reasoning internalization
-status: planned
+status: exploratory
 opened: "2026-12-04"
 predecessor: E018
 hypothesis: Verified process supervision can improve reusable computation and endpoint transfer relative to final-result-only supervision; explicit process competence may later support latent recurrent computation.
@@ -23,6 +23,9 @@ resource_budget:
   device_preference: cpu
   exact_training_budget: pending_protocol
 planned_comparisons: [endpoint_only, explicit_process, process_pretraining, process_to_latent]
-current_gate: dataset_and_task_design
-runs_executed: 0
+current_gate: first_reconstructed_1M_pilots_on_DG-1_and_DG-2
+data_status: DG-1 frozen, DG-2 frozen (both independently audited; universal training-set acceptance still withheld by lead audit)
+runs_executed: 2
+active_runs: [R052, R053]
+latest_report: R052_R053_DG_RELD_PILOT_REPORT.md
 design: DESIGN.md

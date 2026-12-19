@@ -1,0 +1,230 @@
+{
+  "checkpoint": "microAI-labs/studies/S004-microformal/experiments/E019-process-learning-internalization/runs/R052/artifacts/ckpt_0512.pt",
+  "update": 512,
+  "panels": {
+    "dev-512": {
+      "panel": "dev-512",
+      "n": 512,
+      "exact": 159,
+      "exact_rate": 0.3105,
+      "tf_token_acc": 0.8356,
+      "tf_correct": 10617,
+      "tf_total": 12706,
+      "by_task": {
+        "COPY": {
+          "exact": 124,
+          "n": 128
+        },
+        "REPEAT": {
+          "exact": 14,
+          "n": 128
+        },
+        "CONCAT": {
+          "exact": 5,
+          "n": 128
+        },
+        "AX1": {
+          "exact": 16,
+          "n": 128
+        }
+      },
+      "by_band": {
+        "S": {
+          "exact": 61,
+          "n": 147
+        },
+        "M": {
+          "exact": 33,
+          "n": 122
+        },
+        "L": {
+          "exact": 33,
+          "n": 122
+        },
+        "XL": {
+          "exact": 32,
+          "n": 121
+        }
+      },
+      "by_structure": {
+        "-": {
+          "exact": 138,
+          "n": 256
+        },
+        "x_compound|y_compound": {
+          "exact": 4,
+          "n": 166
+        },
+        "x_atomic|y_atomic": {
+          "exact": 0,
+          "n": 4
+        },
+        "x_compound|y_atomic": {
+          "exact": 3,
+          "n": 63
+        },
+        "x_atomic|y_compound": {
+          "exact": 14,
+          "n": 23
+        }
+      },
+      "t": 7.3
+    },
+    "length-ood": {
+      "panel": "length-ood",
+      "n": 180,
+      "exact": 31,
+      "exact_rate": 0.1722,
+      "tf_token_acc": 0.7807,
+      "tf_correct": 7246,
+      "tf_total": 9282,
+      "by_task": {
+        "COPY": {
+          "exact": 31,
+          "n": 60
+        },
+        "REPEAT": {
+          "exact": 0,
+          "n": 60
+        },
+        "CONCAT": {
+          "exact": 0,
+          "n": 60
+        }
+      },
+      "by_band": {
+        "OOD": {
+          "exact": 31,
+          "n": 180
+        }
+      },
+      "by_structure": {
+        "-": {
+          "exact": 31,
+          "n": 120
+        },
+        "x_compound|y_compound": {
+          "exact": 0,
+          "n": 60
+        }
+      },
+      "t": 5.8
+    },
+    "shape-control": {
+      "panel": "shape-control",
+      "n": 600,
+      "exact": 10,
+      "exact_rate": 0.0167,
+      "tf_token_acc": 0.8617,
+      "tf_correct": 19847,
+      "tf_total": 23032,
+      "by_task": {
+        "AX1": {
+          "exact": 10,
+          "n": 600
+        }
+      },
+      "by_band": {
+        "S": {
+          "exact": 8,
+          "n": 152
+        },
+        "M": {
+          "exact": 2,
+          "n": 152
+        },
+        "L": {
+          "exact": 0,
+          "n": 148
+        },
+        "XL": {
+          "exact": 0,
+          "n": 148
+        }
+      },
+      "by_structure": {
+        "x_compound|y_compound": {
+          "exact": 10,
+          "n": 600
+        }
+      },
+      "t": 13.1
+    },
+    "structure-ood": {
+      "panel": "structure-ood",
+      "n": 360,
+      "exact": 7,
+      "exact_rate": 0.0194,
+      "tf_token_acc": 0.8399,
+      "tf_correct": 11632,
+      "tf_total": 13850,
+      "by_task": {
+        "AX1": {
+          "exact": 7,
+          "n": 360
+        }
+      },
+      "by_band": {
+        "XL": {
+          "exact": 0,
+          "n": 110
+        },
+        "S": {
+          "exact": 7,
+          "n": 69
+        },
+        "M": {
+          "exact": 0,
+          "n": 51
+        },
+        "L": {
+          "exact": 0,
+          "n": 130
+        }
+      },
+      "by_structure": {
+        "x_compound|y_compound": {
+          "exact": 7,
+          "n": 360
+        }
+      },
+      "t": 8.2
+    },
+    "template-collision": {
+      "panel": "template-collision",
+      "n": 360,
+      "exact": 126,
+      "exact_rate": 0.35,
+      "tf_token_acc": 0.938,
+      "tf_correct": 6123,
+      "tf_total": 6528,
+      "by_task": {
+        "AX1": {
+          "exact": 126,
+          "n": 360
+        }
+      },
+      "by_band": {
+        "S": {
+          "exact": 126,
+          "n": 360
+        }
+      },
+      "by_structure": {
+        "x_atomic|y_compound": {
+          "exact": 107,
+          "n": 180
+        },
+        "x_compound|y_atomic": {
+          "exact": 1,
+          "n": 23
+        },
+        "x_compound|y_compound": {
+          "exact": 18,
+          "n": 157
+        }
+      },
+      "t": 1.8
+    }
+  }
+}

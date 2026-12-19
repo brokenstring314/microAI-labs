@@ -1,0 +1,42 @@
+{
+  "note": "Post-hoc controls; not used to select the checkpoint.",
+  "oracle": {
+    "dev-512": {
+      "exact": 512,
+      "n": 512
+    },
+    "length-ood": {
+      "exact": 180,
+      "n": 180
+    },
+    "shape-control": {
+      "exact": 600,
+      "n": 600
+    },
+    "structure-ood": {
+      "exact": 360,
+      "n": 360
+    },
+    "template-collision": {
+      "exact": 360,
+      "n": 360
+    }
+  },
+  "untrained": {
+    "dev-512": {
+      "exact": 0,
+      "n": 512,
+      "tf_correct": 279,
+      "tf_total": 12706,
+      "seed": 42
+    }
+  },
+  "train_fit": {
+    "update_512": {
+      "exact": 494,
+      "n": 1024,
+      "tf_correct": 24266,
+      "tf_total": 26048
+    }
+  }
+}
