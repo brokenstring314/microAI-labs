@@ -1,0 +1,362 @@
+{
+  "bad": 0,
+  "bands": {
+    "L": 13887,
+    "M": 14144,
+    "S": 17792,
+    "XL": 19713
+  },
+  "cells": {
+    "AX1/L/c-a": 1353,
+    "AX1/L/c-c": 1353,
+    "AX1/M/c-a": 1476,
+    "AX1/M/c-c": 1476,
+    "AX1/S/a-a": 67,
+    "AX1/S/a-c": 6027,
+    "AX1/S/c-a": 232,
+    "AX1/S/c-c": 232,
+    "AX1/XL/c-a": 2091,
+    "AX1/XL/c-c": 2077,
+    "CONCAT/L/contained_xy": 695,
+    "CONCAT/L/contained_yx": 694,
+    "CONCAT/L/disjoint": 630,
+    "CONCAT/L/equal": 442,
+    "CONCAT/L/overlap_prefix": 644,
+    "CONCAT/L/overlap_suffix": 644,
+    "CONCAT/M/contained_xy": 702,
+    "CONCAT/M/contained_yx": 695,
+    "CONCAT/M/disjoint": 630,
+    "CONCAT/M/equal": 443,
+    "CONCAT/M/overlap_prefix": 645,
+    "CONCAT/M/overlap_suffix": 645,
+    "CONCAT/S/contained_xy": 714,
+    "CONCAT/S/contained_yx": 702,
+    "CONCAT/S/disjoint": 631,
+    "CONCAT/S/equal": 449,
+    "CONCAT/S/overlap_prefix": 646,
+    "CONCAT/S/overlap_suffix": 646,
+    "CONCAT/XL/contained_xy": 919,
+    "CONCAT/XL/contained_yx": 916,
+    "CONCAT/XL/disjoint": 853,
+    "CONCAT/XL/equal": 666,
+    "CONCAT/XL/overlap_prefix": 867,
+    "CONCAT/XL/overlap_suffix": 866,
+    "COPY/L": 3716,
+    "COPY/M": 3716,
+    "COPY/S": 3723,
+    "COPY/XL": 5229,
+    "REPEAT/L": 3716,
+    "REPEAT/M": 3716,
+    "REPEAT/S": 3723,
+    "REPEAT/XL": 5229
+  },
+  "cross_task_contents": 5865,
+  "cross_task_formulas": 0,
+  "depths": {
+    "X:1": 6094,
+    "X:10": 975,
+    "X:11": 846,
+    "X:12": 778,
+    "X:2": 11,
+    "X:3": 879,
+    "X:4": 1514,
+    "X:5": 1527,
+    "X:6": 1088,
+    "X:7": 987,
+    "X:8": 789,
+    "X:9": 896,
+    "Y:1": 5219,
+    "Y:10": 734,
+    "Y:11": 628,
+    "Y:12": 589,
+    "Y:2": 111,
+    "Y:3": 3014,
+    "Y:4": 1507,
+    "Y:5": 1531,
+    "Y:6": 1094,
+    "Y:7": 1006,
+    "Y:8": 498,
+    "Y:9": 453
+  },
+  "duplicate_ids": 0,
+  "duplicate_inputs": 0,
+  "errors": [],
+  "left5": {
+    "X": 250,
+    "Y": 1297
+  },
+  "matches_frozen_hashes": true,
+  "mean_target_excluding_eos": 24.490219116210938,
+  "mean_x": 11.459197998046875,
+  "operand_contents": 66233,
+  "panels": {
+    "data/dev/dev-512.jsonl.gz": {
+      "group": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 36
+      },
+      "input": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 512
+      },
+      "operand": {
+        "affected_rows": 174,
+        "shared": 112,
+        "unique": 657
+      },
+      "rename": {
+        "affected_rows": 236,
+        "shared": 134,
+        "unique": 404
+      },
+      "role": {
+        "affected_rows": 122,
+        "shared": 69,
+        "unique": 699
+      },
+      "rows": 512,
+      "shape": {
+        "affected_rows": 398,
+        "shared": 148,
+        "unique": 253
+      }
+    },
+    "data/diagnostics/length-ood.jsonl.gz": {
+      "group": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 8
+      },
+      "input": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 180
+      },
+      "operand": {
+        "affected_rows": 10,
+        "shared": 5,
+        "unique": 149
+      },
+      "rename": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 148
+      },
+      "role": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 209
+      },
+      "rows": 180,
+      "shape": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 32
+      }
+    },
+    "data/diagnostics/shape-control.jsonl.gz": {
+      "group": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 300
+      },
+      "input": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 600
+      },
+      "operand": {
+        "affected_rows": 186,
+        "shared": 136,
+        "unique": 868
+      },
+      "rename": {
+        "affected_rows": 10,
+        "shared": 7,
+        "unique": 591
+      },
+      "role": {
+        "affected_rows": 113,
+        "shared": 90,
+        "unique": 885
+      },
+      "rows": 600,
+      "shape": {
+        "affected_rows": 358,
+        "shared": 143,
+        "unique": 235
+      }
+    },
+    "data/diagnostics/structure-ood.jsonl.gz": {
+      "group": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 20
+      },
+      "input": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 360
+      },
+      "operand": {
+        "affected_rows": 132,
+        "shared": 139,
+        "unique": 681
+      },
+      "rename": {
+        "affected_rows": 10,
+        "shared": 3,
+        "unique": 346
+      },
+      "role": {
+        "affected_rows": 103,
+        "shared": 100,
+        "unique": 694
+      },
+      "rows": 360,
+      "shape": {
+        "affected_rows": 192,
+        "shared": 90,
+        "unique": 143
+      }
+    },
+    "data/diagnostics/template-collision.jsonl.gz": {
+      "group": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 180
+      },
+      "input": {
+        "affected_rows": 0,
+        "shared": 0,
+        "unique": 360
+      },
+      "operand": {
+        "affected_rows": 310,
+        "shared": 110,
+        "unique": 406
+      },
+      "rename": {
+        "affected_rows": 101,
+        "shared": 64,
+        "unique": 298
+      },
+      "role": {
+        "affected_rows": 252,
+        "shared": 87,
+        "unique": 434
+      },
+      "rows": 360,
+      "shape": {
+        "affected_rows": 182,
+        "shared": 21,
+        "unique": 43
+      }
+    }
+  },
+  "relations": {
+    "contained_xy": 3030,
+    "contained_yx": 3007,
+    "disjoint": 2744,
+    "equal": 2000,
+    "overlap_prefix": 2802,
+    "overlap_suffix": 2801
+  },
+  "renaming_classes": 39152,
+  "renaming_extra_rows": {
+    "AX1": 4496,
+    "CONCAT": 4902,
+    "COPY": 8492,
+    "REPEAT": 8494
+  },
+  "right5": {
+    "X": 203,
+    "Y": 1339
+  },
+  "role_lengths": {
+    "X:1": 6094,
+    "X:11": 948,
+    "X:13": 868,
+    "X:15": 890,
+    "X:17": 959,
+    "X:19": 1158,
+    "X:21": 1074,
+    "X:23": 977,
+    "X:3": 11,
+    "X:5": 453,
+    "X:7": 1488,
+    "X:9": 1464,
+    "Y:1": 5219,
+    "Y:11": 985,
+    "Y:13": 927,
+    "Y:15": 471,
+    "Y:17": 375,
+    "Y:19": 942,
+    "Y:21": 896,
+    "Y:23": 890,
+    "Y:3": 111,
+    "Y:5": 2636,
+    "Y:7": 1433,
+    "Y:9": 1499
+  },
+  "rounds": {
+    "1": 8192,
+    "2": 8192,
+    "3": 8192,
+    "4": 8192,
+    "5": 8192,
+    "6": 8192,
+    "7": 8192,
+    "8": 8192
+  },
+  "rows": 65536,
+  "sha256": [
+    "504620dd67d9858957a77e8be77c55eccd2f0901b41567fc10bdd542b121609c",
+    "ea8b2e9a06a1a08f805b201cb4f3b04875b819c4c4506e497a092b278b6d6553"
+  ],
+  "short_by_round": {
+    "1:X": 11,
+    "1:Y": 66,
+    "2:Y": 7,
+    "3:Y": 3,
+    "4:Y": 5,
+    "5:Y": 8,
+    "6:Y": 9,
+    "7:Y": 4,
+    "8:Y": 9
+  },
+  "task": {
+    "AX1": 16384,
+    "CONCAT": 16384,
+    "COPY": 16384,
+    "REPEAT": 16384
+  },
+  "task_bands": {
+    "AX1:L": 2706,
+    "AX1:M": 2952,
+    "AX1:S": 6558,
+    "AX1:XL": 4168,
+    "CONCAT:L": 3749,
+    "CONCAT:M": 3760,
+    "CONCAT:S": 3788,
+    "CONCAT:XL": 5087,
+    "COPY:L": 3716,
+    "COPY:M": 3716,
+    "COPY:S": 3723,
+    "COPY:XL": 5229,
+    "REPEAT:L": 3716,
+    "REPEAT:M": 3716,
+    "REPEAT:S": 3723,
+    "REPEAT:XL": 5229
+  },
+  "union_shared": {
+    "group": 0,
+    "input": 0,
+    "operand": 404,
+    "rename": 200,
+    "role": 289,
+    "shape": 337
+  }
+}

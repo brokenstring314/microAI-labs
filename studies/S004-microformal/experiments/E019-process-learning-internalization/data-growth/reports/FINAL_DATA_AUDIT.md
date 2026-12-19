@@ -69,11 +69,14 @@ policies score ~0 and first-match copying is only partially correct on CONCAT
   AX1 atomic content ("fml:d" ×647, "fml:g" ×629, ...) which is a **declared
   consequence** of the atomic-X design and the capacity-limited atom space
   (10 atoms). No exact row duplicates exist.
-- Known structural limitations (disclosed, not defects): AX1 token length 3
-  (node2 formulas) absent from the corpus because only 100 distinct node2
-  formulas exist corpus-wide (capacity repair, library v2 history); CONCAT
-  x-length 1 is structurally impossible/rare and is excluded from the length
-  floor; AX1/S/a-a is capacity-starved by design (67 rows total).
+- Known structural limitations (disclosed, not defects): **CORRECTED 2026-12-20 —**
+  the original text said AX1 token length 3 (node2 formulas) is absent from the
+  corpus. That is false at aggregate level: the independent lead audit counts
+  11 AX1 X and 111 AX1 Y length-3 occurrences (X only in round 1, Y in every
+  round). Only 100 distinct node2 formulas exist corpus-wide (capacity repair,
+  library v2 history). CONCAT x-length 1 is structurally impossible/rare and is
+  excluded from the length floor; AX1/S/a-a is capacity-starved by design
+  (67 rows total).
 
 ## 6. Dev / diagnostic panels
 

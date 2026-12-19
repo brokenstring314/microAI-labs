@@ -54,8 +54,10 @@ model capability.
 
 ## Known limitations (do not treat as defects)
 
-- [ ] AX1 token length 3 (node2 formulas) absent: only 100 distinct node2 formulas
-      exist corpus-wide; disclosed capacity repair in library v2 history.
+- [ ] AX1 token length 3 (node2 formulas) NOT absent: 11 AX1 X and 111 AX1 Y
+      occurrences (lead audit 2026-12-13; X round 1 only). Only 100 distinct node2
+      formulas exist corpus-wide; disclosed capacity repair in library v2 history.
+      Original "absent" wording corrected 2026-12-20.
 - [ ] CONCAT x length 1 structurally impossible/rare; excluded from length floor.
 - [ ] AX1/S/a-a capacity-starved by design (67/100 rows).
 - [ ] Near-duplicate final scan is bounded/truncated; full scan is future work.
