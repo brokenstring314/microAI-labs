@@ -85,3 +85,7 @@ E004-G001: [R047](runs/R047/README.md), 20 plies, next Black 21. Copy its game.j
 ## Game snapshot update — R048
 
 E004-G001: [R048](runs/R048/README.md), 24 plies, next Black 25. Continue at 64 simulations and 5 threads from a writable copy of its game.json and game.sgf. Preserve older snapshots.
+
+## Game snapshot update — R049
+
+E004-G001: [R049](runs/R049/README.md), 32 plies, next Black 33. Continue from a writable copy at 64 simulations and 5 threads.
