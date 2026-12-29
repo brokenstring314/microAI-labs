@@ -1,0 +1,21 @@
+{
+  "game_id": "E004-G001",
+  "status": "in_progress",
+  "moves": 48,
+  "new_plies": 8,
+  "next_player": "black",
+  "next_move": 49,
+  "winner": null,
+  "black_stones": 20,
+  "white_stones": 23,
+  "white_simulations_per_new_move": 64,
+  "white_search_seconds": [
+    3.5891,
+    4.228,
+    3.0676,
+    3.1289
+  ],
+  "white_search_seconds_total": 14.0136,
+  "configured_new_mcts_iterations": 256,
+  "formal_validated": false
+}

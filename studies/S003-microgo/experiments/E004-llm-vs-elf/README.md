@@ -93,3 +93,7 @@ E004-G001: [R049](runs/R049/README.md), 32 plies, next Black 33. Continue from a
 ## Game snapshot update — R050
 
 E004-G001: [R050](runs/R050/README.md), 40 plies, next Black 41. Continue from a writable copy at 64 simulations and 5 threads.
+
+## Game snapshot update — R051
+
+E004-G001: [R051](runs/R051/README.md), 48 plies, next Black 49. Continue from a writable copy at 64 simulations and 5 threads.
