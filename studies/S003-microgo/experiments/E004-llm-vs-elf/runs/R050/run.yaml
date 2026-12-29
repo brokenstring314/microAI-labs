@@ -1,0 +1,31 @@
+schema_version: 1
+id: R050
+experiment_id: E004
+status: exploratory
+created_utc: "2026-12-29T19:52:30.487552+00:00"
+game_id: E004-G001
+parent_run: R049
+source:
+  commit: "345f25b40c64753f99c947c935b91f094919cfcd"
+  engine_sha256: e79343b9818eab32716cb2fe9b2455014e0683a540e335c9840e7bb97def3554
+  notes: "play.py with R005 source (extra trailing newline), CPU torch 2.10.0."
+environment:
+  os: Linux chat sandbox
+  hardware: CPU, 5 torch threads
+  precision: FP32 ELF
+resources:
+  frozen_parameters: 24021352
+  steps: 8
+  configured_mcts_iterations: 256
+  elf_search_seconds: 18.0162
+  wall_time_seconds: null
+evaluation:
+  metrics_file: metrics.json
+artifacts:
+  - path: game.json
+    sha256: 368ff8ab629530d78de0a9ff424659228b049d3d04a503b7cc2a6ea5edaa483a
+  - path: game.sgf
+    sha256: c0de7ade0c43b9c6d6bf8ac8e9ed964adbdb25cd9db8fed35180b6142c5ad923
+  - path: "external:pretrained-go-19x19-v2.bin"
+    sha256: b28dc0551f2b83bc43619f954d37f4d85a628448f7aacf3a62945d06d96be29f
+notes: "Game incomplete; original CPU port not validated against official implementation. Same 64 iterations as R049."
